@@ -1,180 +1,144 @@
 <!DOCTYPE html>
-<html lang="de">
-<head>
-<meta charset="utf-8"><script src="../auth.js"></script><script>if(!window.DMM||!DMM.has("B1"))location.replace("../index.html#login")</script>
-
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Spektrum B1 – Prüfungstraining</title>
-<meta name="claude:search" content="Farbiges, interaktives Prüfungstraining zu Spektrum Deutsch B1+ mit zwölf illustrierten Kapiteltests im Format des Goethe-Zertifikats B1. Jedes Kapitel hat Grammatik, Lesen, Hören, Schreiben und Sprechen mit automatischer Korrektur und Erklärungen. Wie ein Online-Probetest oder Übungsprüfung für Deutsch als Fremdsprache.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Atkinson+Hyperlegible:wght@400;700&family=Cairo:wght@400;600&display=swap" rel="stylesheet">
+<html lang="de"><head><meta charset="utf-8"><script src="../auth.js"></script><script>if(!window.DMM||!DMM.has("B2"))location.replace("../index.html#login")</script>
+<title>B2-Prüfungen nach Kapiteln</title>
+<meta name="claude:search" content="Zwölf interaktive Deutschprüfungen auf Niveau B2 zu Spektrum, Kapitel 1 bis 12: Zeit, Beruf, Konsum, Stadt, Gesundheit, Studium, Reisen, Ernährung, Wirtschaft, Träume, Natur, Medien. Grammatik, Lesen, Hören mit Ton, Schreiben und Sprechen mit sofortiger Auswertung.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;800&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#f6f4ef,#121417);--panel:light-dark(#fff,#1c1f24);--ink:light-dark(#16181c,#eceae4);--mute:light-dark(#5d6168,#a3a7ae);--line:light-dark(#dcd8cf,#30343b);--main:light-dark(#14324a,#1d4466);--acc:#d6402b;--gold:light-dark(#e9b949,#e9b949);--ok:light-dark(#1d7a46,#5fd08f);--okbg:light-dark(#e6f4ec,#173324);--bad:light-dark(#b3261e,#ff8a80);--badbg:light-dark(#fbeae8,#3a1c1a)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#14151c);--ink:light-dark(#17181f,#eff0f6);--soft:light-dark(#f3f3f7,#1e202a);--line:light-dark(#c9cad6,#444859);--ok:light-dark(#0a6a3a,#86e3ae);--okb:light-dark(#d9f4e4,#143a29);--no:light-dark(#ad1a2b,#ffa3ad);--nob:light-dark(#fde4e7,#481b24);--c:#3130a8;--t:light-dark(#3130a8,#b3b5ff);--a:#ffd84a}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Archivo,system-ui,sans-serif;line-height:1.08;margin:0}
-button,select,input,textarea{font:inherit;color:inherit}
-button{cursor:pointer;min-height:44px;border-radius:10px;border:1.5px solid var(--line);background:var(--panel);padding:8px 16px}
-button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,label:focus-within{outline:3px solid var(--gold);outline-offset:2px}
-.ar{direction:rtl;text-align:right;font-family:Cairo,sans-serif;font-size:15px}
-.wrap{max-width:1240px;margin:0 auto;padding-inline:20px}
-[hidden]{display:none!important}
+[data-k="2"]{--c:#a63a12;--t:light-dark(#a63a12,#ffb08f);--a:#ffe08a}[data-k="3"]{--c:#8a1a5a;--t:light-dark(#8a1a5a,#ffaad6);--a:#ffc4dd}[data-k="4"]{--c:#075e80;--t:light-dark(#075e80,#8bdcff);--a:#ffcf5c}[data-k="5"]{--c:#a31d2e;--t:light-dark(#a31d2e,#ffb3bb);--a:#ffd84a}[data-k="6"]{--c:#5a2d91;--t:light-dark(#5a2d91,#d9bcff);--a:#ffd84a}[data-k="7"]{--c:#00655c;--t:light-dark(#00655c,#7fe3d6);--a:#ffcf5c}[data-k="8"]{--c:#4a6410;--t:light-dark(#4a6410,#cfe88a);--a:#ffe08a}[data-k="9"]{--c:#37474f;--t:light-dark(#37474f,#b9cdd6);--a:#ffd84a}[data-k="10"]{--c:#1d3a7a;--t:light-dark(#1d3a7a,#a9c4ff);--a:#ffe08a}[data-k="11"]{--c:#1b6b34;--t:light-dark(#1b6b34,#93e5ac);--a:#ffcf5c}[data-k="12"]{--c:#7d3f00;--t:light-dark(#7d3f00,#ffc48a);--a:#ffd84a}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1080px;margin:auto;padding-inline:max(16px,4vw)}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(34px,6vw,52px);line-height:1.05;font-weight:800;text-wrap:balance}h2{font-size:clamp(27px,4vw,36px);line-height:1.12;font-weight:800}h3{font-size:21px;line-height:1.25}
+button,input,textarea{font:inherit;color:inherit}
+.b{min-height:48px;padding:10px 22px;border:0;border-radius:8px;background:var(--c);color:#fff;font-weight:600;cursor:pointer}.b.s{background:none;color:var(--t);box-shadow:inset 0 0 0 2px var(--t)}
+:focus-visible{outline:3px solid var(--a);outline-offset:2px;box-shadow:0 0 0 2px #17181f}[hidden]{display:none!important}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
-</head>
-<body>
+</style></head><body>
 <style>.pbar{background:#070b16;color:#eef1f8;font:600 15px/1.4 "IBM Plex Sans Arabic",system-ui,sans-serif;border-bottom:2px solid #ffcc00;position:relative;z-index:50}.pbar .pw{max-width:1200px;margin:auto;padding:0 max(16px,4vw);display:flex;gap:12px;align-items:center;min-height:46px;flex-wrap:wrap}.pbar a{color:#ffcc00;font-weight:800;text-decoration:none}.pbar span{margin-inline-start:auto}</style>
 <div class="pbar" dir="rtl"><div class="pw"><a href="../index.html#levels">→ رجوع لمستوياتي</a><span id="pbar-me"></span></div></div>
 <script>{const u=DMM.current();if(u)document.getElementById("pbar-me").textContent=u.name}</script>
 
-
 <style>
-header{background:var(--main);color:#fff}
-header .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between;padding-top:28px;padding-bottom:22px}
-header h1{font-size:clamp(30px,5vw,48px);font-weight:800}
-header h1 span{color:var(--gold)}
-header p{margin:6px 0 0;opacity:.85}
-.mode{display:flex;gap:6px;align-items:center;font-size:15px}
-.mode button{background:transparent;color:#fff;border-color:#ffffff55;min-height:40px;padding:6px 12px}
-.mode button[aria-pressed=true]{background:#fff;color:var(--main);border-color:#fff}
+#start{background:#17181f;color:#fff}.top{padding-block:28px 24px}.top p{margin-top:10px;max-width:60ch}
+.ks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.ks a{display:grid;grid-template-rows:1fr auto;background:var(--c);color:#fff;text-decoration:none;padding:24px max(16px,3vw) 0;gap:14px}.ks a:hover h2{text-decoration:underline}.ks svg,.hero svg{display:block;width:100%;height:auto}.ks p{margin-top:6px}.ks b{display:inline-block;margin-top:12px;padding:9px 16px;border-radius:8px;background:var(--a);color:#17181f;font-weight:600}
+@media(max-width:620px){.ks{grid-template-columns:minmax(0,1fr)}}
+.hero{background:var(--c);color:#fff}.hero .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:12px 36px;align-items:end}.hero .x{padding-block:28px}.hero p{margin-top:10px}.hero a{color:#fff;display:inline-block;min-height:44px;padding-top:8px}.hero label{display:block;font-weight:600;margin-top:16px}.hero input{display:block;width:100%;max-width:360px;height:48px;margin-top:6px;border:0;border-radius:8px;padding:0 14px;background:#fff;color:#17181f}
+@media(max-width:720px){.hero .w{grid-template-columns:minmax(0,1fr)}.hero .x{padding-bottom:0}.hero svg{max-height:190px}}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--ink)}nav .w{position:relative;display:flex;overflow-x:auto;gap:4px;scrollbar-width:none}
+nav button{flex:none;min-height:60px;padding:8px 14px;border:0;background:none;cursor:pointer;font-weight:600;font-size:16px;line-height:1.25;text-align:left}nav button span{display:block;font-weight:400;font-size:13px}nav button[aria-current=true]{background:var(--a);color:#17181f}
+.part{padding-block:34px}.part+.part{border-top:2px solid var(--ink)}.lead{margin:8px 0 18px;max-width:70ch}.intro{padding-top:30px}
+.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px 44px;align-items:start}@media(max-width:800px){.two{grid-template-columns:minmax(0,1fr)}}
+.txt p{margin-top:12px;max-width:68ch}.txt h3+p{margin-top:8px}.who{margin-top:18px}.who b{display:inline-grid;place-items:center;width:30px;height:30px;margin-right:8px;border-radius:6px;background:var(--c);color:#fff}
+.gap{display:inline-block;padding:0 9px;border-radius:5px;background:var(--a);color:#17181f;font-weight:600}
+.list{margin:14px 0 0;padding:0;list-style:none}.list li{padding:8px 0 8px 34px;border-bottom:1px solid var(--line);position:relative}.list b{position:absolute;left:4px;color:var(--t)}
+.q{border:0;margin:0;padding:16px 0;border-bottom:1px solid var(--line)}.q legend{float:left;width:100%;padding:0;margin-bottom:10px;font-weight:500}.q legend b{margin-right:6px}
+.o{clear:both;display:grid;gap:8px}.o.g{grid-template-columns:repeat(4,minmax(0,1fr))}.o.l{display:flex;flex-wrap:wrap}.o.r{grid-template-columns:repeat(2,minmax(0,160px))}@media(max-width:620px){.o.g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.o label{position:relative;display:flex;align-items:center;min-height:48px;padding:8px 12px;border-radius:8px;box-shadow:inset 0 0 0 1.5px var(--line);background:var(--bg);cursor:pointer;line-height:1.3;touch-action:manipulation}.o.l label{min-width:44px;justify-content:center}
+.o input{position:absolute;opacity:0}.o label:has(:checked){background:var(--a);color:#17181f;box-shadow:inset 0 0 0 2px #17181f;font-weight:600}.o label:has(:focus-visible){outline:3px solid var(--t);outline-offset:2px}
+.done .o label{cursor:default}.done .o label.no{background:var(--nob);color:var(--no);box-shadow:inset 0 0 0 2px var(--no)}.done .o label.ok{background:var(--okb);color:var(--ok);box-shadow:inset 0 0 0 2px var(--ok);font-weight:600}
+.e{margin-top:10px;padding:10px 14px;border-radius:8px}.e.ok{background:var(--okb);color:var(--ok)}.e.no{background:var(--nob);color:var(--ink)}.e strong{display:block}.e.no strong{color:var(--no)}
+audio{display:block;width:100%;max-width:600px;margin:10px 0 4px}.cnt{font-size:15px}details{margin-top:12px}summary{cursor:pointer;min-height:44px;padding:10px 0;font-weight:600;color:var(--t)}
+.act{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding-block:24px 50px;border-top:2px solid var(--ink)}.sc{font-weight:800;font-size:25px}
+.task{margin:10px 0 0;padding-left:22px}.task li{margin-top:6px}textarea{width:100%;min-height:270px;padding:14px;border:2px solid var(--line);border-radius:8px;background:var(--bg);line-height:1.6;resize:vertical}
+.ck{border:0;margin:14px 0 0;padding:0}.ck legend{font-weight:600;padding:0}.ck label{display:flex;gap:12px;align-items:center;min-height:44px}.ck input{flex:none;width:22px;height:22px;accent-color:var(--c)}.mod{margin-top:16px;padding:18px;border-radius:8px;background:var(--okb)}.mod p{white-space:pre-line;margin-top:8px}
+.tm{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-top:14px}.clock{min-width:80px;font-weight:800;font-size:24px;font-variant-numeric:tabular-nums}
+.res{background:var(--c);color:#fff;padding-block:40px 56px}.bar{display:grid;grid-template-columns:104px minmax(0,1fr) 74px;gap:12px;align-items:center;margin-top:16px}.bar i{height:20px;border-radius:4px;background:#ffffff38;overflow:hidden}.bar i b{display:block;height:100%;background:var(--a)}.bar span:last-child{text-align:right;font-variant-numeric:tabular-nums}.res .act{border:0;padding-bottom:0}.res .b{background:var(--a);color:#17181f}.res .b.s{background:none;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+footer{padding-block:26px 40px}footer i{display:block;width:60px;height:26px;margin-bottom:10px;background:linear-gradient(#000 33.3%,#d00 0 66.6%,#fc0 0);box-shadow:0 0 0 1px var(--line)}
 </style>
-<header><div class="wrap">
-  <div><h1>Spektrum B1<span>+</span> · Prüfungstraining</h1>
-  <p>12 Kapiteltests im Format Goethe-Zertifikat B1 · Herr Mohamed Abdelhalim</p></div>
-  <div class="mode" role="group" aria-label="Modus">Hören: <button id="mPr" aria-pressed="true">Prüfungsmodus</button><button id="mUe" aria-pressed="false">Übungsmodus</button></div>
-</div></header>
-
-<style>
-#home{padding-block:28px 48px}
-.intro{max-width:820px;margin-bottom:26px}
-@media(max-width:760px){.intro{grid-template-columns:minmax(0,1fr)}}
-.intro h2{font-size:clamp(26px,3.4vw,36px)}
-.parts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.parts span{background:var(--panel);border:1px solid var(--line);border-radius:99px;padding:4px 12px;font-size:15px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
-.kc{display:flex;flex-direction:column;text-decoration:none;color:inherit;background:var(--panel);border:2px solid var(--k);border-radius:16px;overflow:hidden;transition:transform .15s}
-.kc:hover{transform:translateY(-3px);box-shadow:0 8px 22px -10px var(--k)}
-.band{background:var(--k);color:var(--ki);display:flex;align-items:center;justify-content:space-between;padding:12px 16px;min-height:112px;background-image:radial-gradient(circle at 85% 20%,#ffffff33 0 30%,transparent 31%)}
-.band b{font-family:Archivo;font-size:56px;font-weight:800;line-height:1}
-.band .ic{width:110px;height:74px}
-.kb{padding:12px 16px 16px}
-.kc h3{font-size:20px;margin:0 0 2px;color:var(--kt)}
-:root[data-theme=dark] .kc h3{color:var(--ink)}
-@media (prefers-color-scheme:dark){.kc h3{color:var(--ink)}}
-.kb .ar{font-size:14px;color:var(--mute);margin-bottom:6px}
-.kc small{color:var(--mute);font-size:14px;display:block}
-.bar{height:8px;border-radius:9px;background:var(--line);margin-top:10px;overflow:hidden}
-.bar i{display:block;height:100%;background:var(--ok)}
-</style>
-<main id="home" class="wrap" hidden>
-  <div class="intro">
-    <div><h2>Wählen Sie ein Kapitel.</h2>
-    <p>Jeder Test hat die fünf Teile der Goethe-Prüfung B1 plus 15 Grammatikaufgaben zu den Strukturen des Kapitels. Nach der Abgabe wird sofort korrigiert: Jede falsche Antwort zeigt die richtige Lösung und eine Erklärung.</p>
-    <div class="parts"><span>Grammatik · 15</span><span>Lesen · 5 Teile</span><span>Hören · 4 Teile</span><span>Schreiben · 3 Teile</span><span>Sprechen · 3 Teile</span></div></div>
-  </div>
-  <div class="grid" id="kgrid"></div>
-</main>
-
-<style>
-#kap{padding-block:22px 60px}
-.khead{display:flex;gap:16px;align-items:center;justify-content:space-between;background:var(--k);color:var(--ki);border-radius:18px;padding:18px 22px;background-image:radial-gradient(circle at 92% 30%,#ffffff2e 0 22%,transparent 23%)}
-.khead a{color:var(--ki);opacity:.9}
-.khead h2{font-size:clamp(26px,4vw,40px);margin-top:6px}
-.khead .ar{text-align:start;opacity:.9;margin-top:2px}
-.khead .big{width:150px;height:100px;flex:none}
-@media(max-width:600px){.khead .big{width:90px;height:60px}}
-.struk{font-size:15px;margin:8px 0 0;opacity:.9}
-#kap .tabs button[aria-selected=true]{background:var(--k);color:var(--ki)}
-#kap .tabs{border-bottom-color:var(--k)}
-#kap .sec h3{color:var(--kt)}
-:root[data-theme=dark] #kap .sec h3{color:var(--ink)}
-#kap .txt{border-left-color:var(--k)}
-#kap .q .n{color:var(--kt)}
-.tabs{display:flex;gap:6px;overflow-x:auto;margin:18px 0;padding-bottom:4px;border-bottom:2px solid var(--line)}
-.tabs button{flex:none;border:0;border-radius:10px 10px 0 0;background:transparent;font-weight:700}
-.tabs button[aria-selected=true]{background:var(--main);color:#fff}
-.tabs button .sc{font-weight:400;font-size:13px;opacity:.8;margin-left:6px}
-.sec{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:16px}
-.sec h3{font-size:22px;margin-bottom:4px}
-.sec .ins{color:var(--mute);margin:2px 0 12px}
-.txt{white-space:pre-line;background:var(--bg);border-left:4px solid var(--gold);padding:14px 16px;border-radius:6px;margin:10px 0 16px;max-width:75ch}
-.txt h4{font-family:Archivo;font-size:19px;margin:0 0 6px}
-.it{padding:12px 0;border-top:1px dashed var(--line)}
-.it:first-of-type{border-top:0}
-.q{font-weight:700;margin-bottom:6px}
-.q .n{color:var(--acc);margin-right:6px}
-.opts{display:flex;flex-wrap:wrap;gap:8px}
-.opts label{display:flex;gap:8px;align-items:center;border:1.5px solid var(--line);border-radius:10px;padding:8px 12px;min-height:44px;cursor:pointer;background:var(--panel)}
-.opts label:has(input:checked){border-color:var(--main);background:light-dark(#e8eef4,#1d2c3b)}
-.opts.col{flex-direction:column;align-items:stretch}
-input[type=text],select{border:1.5px solid var(--line);border-radius:10px;padding:8px 12px;min-height:44px;background:var(--panel);font-size:16px}
-.fb{margin-top:8px;padding:8px 12px;border-radius:8px;font-size:15px}
-.fb.ok{background:var(--okbg);color:var(--ok)}
-.fb.bad{background:var(--badbg);color:var(--ink)}
-.fb.bad b{color:var(--bad)}
-.fb .ar{margin-top:4px}
-.done label{cursor:default}
-.actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:6px}
-.pri{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:700}
-.res{font-family:Archivo;font-size:20px}
-.res.pass{color:var(--ok)}.res.fail{color:var(--bad)}
-.ads{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px;margin:10px 0 16px}
-.ads div{border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;font-size:15px;background:var(--bg)}
-.ads b{font-family:Archivo;color:var(--acc);font-size:20px;margin-right:6px}
-.op{background:var(--bg);border-radius:8px;padding:10px 14px;margin:8px 0;max-width:75ch}
-.op b{display:block;font-size:14px;color:var(--mute)}
-.play{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:8px 0 14px}
-.play .cnt{color:var(--mute);font-size:15px}
-.trans{display:none;background:var(--bg);border-radius:8px;padding:10px 14px;margin-top:10px;font-size:15px}
-.trans p{margin:4px 0}
-.showtr .trans{display:block}
-textarea{width:100%;min-height:180px;border:1.5px solid var(--line);border-radius:10px;padding:12px;background:var(--panel);font-size:16px;resize:vertical}
-.wc{font-size:14px;color:var(--mute)}
-.pts{margin:6px 0 10px;padding-left:22px}
-.ai{margin-top:12px}
-.crit{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin:8px 0}
-.crit div{background:var(--bg);border-radius:8px;padding:8px 10px;font-size:14px}
-.crit b{display:block;font-family:Archivo;font-size:22px}
-.err{border-left:4px solid var(--bad);padding:6px 10px;margin:6px 0;background:var(--badbg);border-radius:4px;font-size:15px}
-.err s{color:var(--bad)}.err ins{text-decoration:none;color:var(--ok);font-weight:700}
-.chat{display:flex;flex-direction:column;gap:8px;margin:10px 0;max-height:420px;overflow:auto}
-.msg{max-width:82%;padding:8px 12px;border-radius:12px;font-size:16px}
-.msg.me{align-self:flex-end;background:var(--main);color:#fff}
-.msg.ki{align-self:flex-start;background:var(--bg);border:1px solid var(--line)}
-.folien{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin:10px 0}
-.folie{border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--bg)}
-.folie small{color:var(--acc);font-weight:700}
-.folie p{margin:4px 0 0;font-size:14px;color:var(--mute)}
-.note{font-size:14px;color:var(--mute)}
-details.muster{margin-top:12px;border:1.5px dashed var(--k,var(--line));border-radius:10px;padding:6px 12px}
-details.muster summary{cursor:pointer;font-weight:700;min-height:36px;display:flex;align-items:center;color:var(--kt,var(--ink))}
-.dlg p{margin:4px 0}
-table.sum{width:100%;border-collapse:collapse;margin-top:8px}
-.sum td,.sum th{padding:10px;border-bottom:1px solid var(--line);text-align:left}
-.sum th{font-size:14px;color:var(--mute)}
-.mic[aria-pressed=true]{background:var(--acc);color:#fff;border-color:var(--acc)}
-</style>
-<main id="kap" class="wrap" hidden></main>
-
-<script>window.KAP=[];</script>
-<script src="data/grammar.js"></script>
-<script src="data/k01.js"></script>
-<script src="data/k02.js"></script>
-<script src="data/k03.js"></script>
-<script src="data/k04.js"></script>
-<script src="data/k05.js"></script>
-<script src="data/k06.js"></script>
-<script src="data/k07.js"></script>
-<script src="data/k08.js"></script>
-<script src="data/k09.js"></script>
-<script src="data/k10.js"></script>
-<script src="data/k11.js"></script>
-<script src="data/k12.js"></script>
-<script src="data/muster1.js"></script>
-<script src="data/muster2.js"></script>
-<script src="data/muster3.js"></script>
-<script src="theme.js"></script>
-<script src="app.js"></script>
-</body>
-</html>
+<div id="start"><div class="w top"><h1>B2-Prüfungen nach Kapiteln</h1><p>Wählen Sie ein Kapitel. Jede Prüfung hat fünf Module: Grammatik, Lesen, Hören, Schreiben und Sprechen. Nach dem Auswerten sehen Sie sofort, was richtig ist.</p></div><div class="ks" id="ks"></div></div>
+<div id="ex" hidden><div class="hero"><div class="w"><div class="x"><a href="#start" id="back">← Alle Kapitel</a><h1 id="ht"></h1><p>Übungsprüfung nach dem Aufbau des Goethe-Zertifikats B2, dazu ein Modul Grammatik. Pro Modul 100 Punkte, ab 60 bestanden.</p><label for="name">Ihr Name</label><input id="name" autocomplete="name"></div><div id="hp"></div></div></div>
+<nav aria-label="Module"><div class="w" id="nav"></div></nav><main id="main"></main></div>
+<footer><div class="w"><i role="img" aria-label="Deutsche Flagge"></i>Zusammengestellt und gestaltet von Herr Mohamed Abdelhalim<br>Telefon 01223579953<br>Übungstexte und Personen sind erfunden. Kein offizielles Material des Goethe-Instituts.</div></footer>
+<script src="daten.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),AB='abcdefgh';
+const PIC={"1": "\u003csvg viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"Wecker, Bücherstapel und Lampe auf einem Tisch\">\u003ccircle cx=\"350\" cy=\"62\" r=\"44\" fill=\"#ffd84a\" opacity=\".28\"/>\u003cpath d=\"M0 184h440v16H0z\" fill=\"#17181f\"/>\u003cpath d=\"M70 40l26-18M172 22l26 18\" stroke=\"#ff7a59\" stroke-width=\"16\" stroke-linecap=\"round\"/>\u003cpath d=\"M92 168l-14 18M176 168l14 18\" stroke=\"#fff\" stroke-width=\"10\" stroke-linecap=\"round\"/>\u003ccircle cx=\"134\" cy=\"104\" r=\"78\" fill=\"#ff7a59\"/>\u003ccircle cx=\"134\" cy=\"104\" r=\"62\" fill=\"#fff\"/>\u003cg stroke=\"#17181f\" stroke-width=\"5\" stroke-linecap=\"round\">\u003cpath d=\"M134 50v8M134 150v8M80 104h8M180 104h8\"/>\u003cpath d=\"M134 104V68M134 104l26 16\" stroke-width=\"7\"/>\u003c/g>\u003cpath d=\"M238 158h116v26H238z\" fill=\"#ffd84a\"/>\u003cpath d=\"M250 134h100v24H250z\" fill=\"#8fe0ff\"/>\u003cpath d=\"M234 110h108v24H234z\" fill=\"#fff\"/>\u003cpath d=\"M252 110h12v24h-12zM266 134h10v24h-10zM256 158h12v26h-12z\" fill=\"#17181f\"/>\u003cpath d=\"M372 184h50M397 184V92l-34-32\" fill=\"none\" stroke=\"#fff\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\u003cpath d=\"M330 74l28-42 34 34z\" fill=\"#ffd84a\"/>\u003c/svg>", "2": "\u003csvg viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"Schreibtisch mit Bildschirm, Aktentasche und Werkzeugkasten\">\u003cpath d=\"M0 184h440v16H0z\" fill=\"#17181f\"/>\u003cpath d=\"M40 28h170v112H40z\" fill=\"#17181f\"/>\u003cpath d=\"M50 38h150v92H50z\" fill=\"#fff\"/>\u003cpath d=\"M66 112V88h20v24zM96 112V72h20v40zM126 112V80h20v32zM156 112V54h20v58z\" fill=\"#ffb347\"/>\u003cpath d=\"M112 140h26v28h-26zM84 168h82v16H84z\" fill=\"#e9d9d0\"/>\u003cpath d=\"M262 84v-14a10 10 0 0 1 10-10h36a10 10 0 0 1 10 10v14\" fill=\"none\" stroke=\"#17181f\" stroke-width=\"9\"/>\u003cpath d=\"M228 84h124v100H228z\" fill=\"#6b2208\"/>\u003cpath d=\"M228 124h124v8H228z\" fill=\"#ffe08a\"/>\u003cpath d=\"M280 116h20v24h-20z\" fill=\"#fff\"/>\u003cpath d=\"M366 122h62v62h-62z\" fill=\"#2aa7c9\"/>\u003cpath d=\"M366 142h62v8h-62z\" fill=\"#17181f\"/>\u003cpath d=\"M384 122V70h10v52z\" fill=\"#ffe08a\"/>\u003cpath d=\"M372 52h36v20h-36z\" fill=\"#e9d9d0\"/>\u003cpath d=\"M412 122V86l8-14 6 14v36z\" fill=\"#fff\"/>\u003c/svg>", "3": "\u003csvg viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"Einkaufstaschen, Pakete und eine volle Mülltonne\">\u003cpath d=\"M0 184h440v16H0z\" fill=\"#17181f\"/>\u003cpath d=\"M58 70v-16a26 26 0 0 1 52 0v16\" fill=\"none\" stroke=\"#fff\" stroke-width=\"7\"/>\u003cpath d=\"M26 66h116l10 118H16z\" fill=\"#ffd84a\"/>\u003cpath d=\"M58 100h52v44H58z\" fill=\"#8a1a5a\"/>\u003cpath d=\"M66 122l14 12 24-24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"7\"/>\u003cpath d=\"M160 102v-12a20 20 0 0 1 40 0v12\" fill=\"none\" stroke=\"#fff\" stroke-width=\"6\"/>\u003cpath d=\"M138 100h84l6 84h-96z\" fill=\"#49c5d8\"/>\u003cpath d=\"M236 128h84v56h-84z\" fill=\"#d79a5b\"/>\u003cpath d=\"M246 80h66v48h-66z\" fill=\"#efb97a\"/>\u003cpath d=\"M270 128h16v24h-16zM272 80h14v20h-14z\" fill=\"#fff\"/>\u003cpath d=\"M346 84h78l-8 100h-62z\" fill=\"#3c4152\"/>\u003cpath d=\"M338 72h94v14h-94z\" fill=\"#5b6177\"/>\u003cpath d=\"M362 100l4 70M385 100v70M408 100l-4 70\" stroke=\"#8a90a8\" stroke-width=\"5\"/>\u003cpath d=\"M352 72l8-34 24 10-6 24zM386 72l4-46h16v46zM408 72l6-24 14 6-6 18z\" fill=\"#ffc4dd\"/>\u003c/svg>", "4": "\u003csvg viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"Stadt mit Hochhaus, Altbau, Turm und Straßenbahn\">\u003ccircle cx=\"392\" cy=\"40\" r=\"24\" fill=\"#ffcf5c\"/>\u003cpath d=\"M0 184V120h50V92h40v30h70V84h60v40h60V96h50v32h60v-20h50v76z\" fill=\"#0b7ba6\"/>\u003cpath d=\"M34 184V26h70v158z\" fill=\"#fff\"/>\u003cpath d=\"M46 40h18v14H46zm28 0h18v14H74zM46 66h18v14H46zm28 26h18v14H74zM46 118h18v14H46z\" fill=\"#ffcf5c\"/>\u003cpath d=\"M74 66h18v14H74zM46 92h18v14H46zm28 26h18v14H74z\" fill=\"#075e80\"/>\u003cpath d=\"M122 184V92l46-34 46 34v92z\" fill=\"#ff8a65\"/>\u003cpath d=\"M114 94l54-42 54 42-6 8-48-36-48 36z\" fill=\"#17181f\"/>\u003cpath d=\"M138 104h18v24h-18zm40 0h18v24h-18z\" fill=\"#fff\"/>\u003cpath d=\"M156 146h24v38h-24z\" fill=\"#17181f\"/>\u003cpath d=\"M252 184l8-110h22l8 110z\" fill=\"#cfe9f5\"/>\u003cpath d=\"M248 58h46v18h-46z\" fill=\"#fff\"/>\u003cpath d=\"M269 14h4v44h-4z\" fill=\"#fff\"/>\u003cpath d=\"M306 130h122a8 8 0 0 1 8 8v36H298v-36a8 8 0 0 1 8-8z\" fill=\"#ffcf5c\"/>\u003cpath d=\"M308 140h26v18h-26zm34 0h26v18h-26zm34 0h26v18h-26z\" fill=\"#075e80\"/>\u003cpath d=\"M340 130l14-18h18\" fill=\"none\" stroke=\"#17181f\" stroke-width=\"4\"/>\u003ccircle cx=\"326\" cy=\"177\" r=\"8\" fill=\"#17181f\"/>\u003ccircle cx=\"408\" cy=\"177\" r=\"8\" fill=\"#17181f\"/>\u003cpath d=\"M0 184h440v16H0z\" fill=\"#17181f\"/>\u003c/svg>", "5": "\u003csvg viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"Arzttasche, Medikamentenflasche, Tabletten und ein Herz\">\u003cpath d=\"M62 78v-14a12 12 0 0 1 12-12h52a12 12 0 0 1 12 12v14\" fill=\"none\" stroke=\"#17181f\" stroke-width=\"10\"/>\u003crect x=\"24\" y=\"76\" width=\"152\" height=\"108\" rx=\"10\" fill=\"#fff\"/>\u003cpath d=\"M24 116h152v8H24z\" fill=\"#ffb3bb\"/>\u003ccircle cx=\"100\" cy=\"128\" r=\"30\" fill=\"#e8384f\"/>\u003cpath d=\"M93 110h14v11h11v14h-11v11H93v-11H82v-14h11z\" fill=\"#fff\"/>\u003cpath d=\"M206 66h56v22h-56z\" fill=\"#17181f\"/>\u003cpath d=\"M200 88h68v96h-68z\" fill=\"#ff9f45\"/>\u003cpath d=\"M200 112h68v44h-68z\" fill=\"#fff\"/>\u003cpath d=\"M210 122h48v6h-48zm0 12h48v6h-48zm0 12h30v5h-30z\" fill=\"#a31d2e\"/>\u003cg transform=\"rotate(-24 318 168)\">\u003crect x=\"288\" y=\"156\" width=\"60\" height=\"24\" rx=\"12\" fill=\"#ffd84a\"/>\u003cpath d=\"M318 156h18a12 12 0 0 1 0 24h-18z\" fill=\"#fff\"/>\u003c/g>\u003ccircle cx=\"372\" cy=\"173\" r=\"11\" fill=\"#8fe0ff\"/>\u003ccircle cx=\"398\" cy=\"173\" r=\"11\" fill=\"#fff\"/>\u003cpath d=\"M362 118C320 90 322 44 350 44c10 0 14 8 16 14 2-6 8-14 18-14 28 0 28 46-22 74z\" fill=\"#ff6b7d\"/>\u003cpath d=\"M296 82h34l10-20 14 42 12-26h54\" fill=\"none\" stroke=\"#fff\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\u003cpath d=\"M0 184h440v16H0z\" fill=\"#17181f\"/>\u003c/svg>", "6": "\u003csvg viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"Tafel mit Formeln, Doktorhut auf Büchern und ein Globus\">\u003cpath d=\"M20 26h176v114H20z\" fill=\"#17181f\"/>\u003cpath d=\"M30 36h156v94H30z\" fill=\"#1f6f55\"/>\u003cpath d=\"M46 60h40M46 78h64M46 96h30\" stroke=\"#fff\" stroke-width=\"5\" stroke-linecap=\"round\"/>\u003cpath d=\"M124 108l24-46 24 46z\" fill=\"none\" stroke=\"#ffd84a\" stroke-width=\"5\" stroke-linejoin=\"round\"/>\u003cpath d=\"M50 140l-14 44M166 140l14 44\" stroke=\"#e9d9d0\" stroke-width=\"9\" stroke-linecap=\"round\"/>\u003cpath d=\"M212 160h104v24H212z\" fill=\"#ff8a65\"/>\u003cpath d=\"M220 136h92v24h-92z\" fill=\"#fff\"/>\u003cpath d=\"M214 112h96v24h-96z\" fill=\"#49c5d8\"/>\u003cpath d=\"M230 112h10v24h-10zm8 24h10v24h-10zm-8 24h10v24h-10z\" fill=\"#17181f\"/>\u003cpath d=\"M234 82h56v26c-14 10-42 10-56 0z\" fill=\"#ffd84a\"/>\u003cpath d=\"M262 52l62 24-62 24-62-24z\" fill=\"#17181f\"/>\u003cpath d=\"M262 76l46 8v24\" fill=\"none\" stroke=\"#ffd84a\" stroke-width=\"4\"/>\u003ccircle cx=\"308\" cy=\"110\" r=\"6\" fill=\"#ffd84a\"/>\u003cpath d=\"M340 172h72v12h-72zM371 150h10v24h-10z\" fill=\"#e9d9d0\"/>\u003cpath d=\"M376 46a52 52 0 0 1 0 104\" fill=\"none\" stroke=\"#e9d9d0\" stroke-width=\"7\"/>\u003ccircle cx=\"376\" cy=\"98\" r=\"42\" fill=\"#8fe0ff\"/>\u003cpath d=\"M350 76c12-12 24-8 26 2s-10 10-8 20-10 14-18 6-8-20 0-28zm36 22c10-4 22-2 24 6s-8 24-18 24-14-26-6-30z\" fill=\"#3fae6a\"/>\u003cpath d=\"M0 184h440v16H0z\" fill=\"#17181f\"/>\u003c/svg>", "7": "\u003csvg viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"Zug vor Bergen, Koffer und Wegweiser\">\u003ccircle cx=\"372\" cy=\"42\" r=\"24\" fill=\"#ffcf5c\"/>\u003cpath d=\"M0 184L74 66l52 76 40-54 74 96z\" fill=\"#0b8a7d\"/>\u003cpath d=\"M74 66l-20 32 14 8 10-8 14 6z\" fill=\"#fff\"/>\u003cpath d=\"M22 100h176c26 0 44 26 48 58v14H22z\" fill=\"#fff\"/>\u003cpath d=\"M22 140h222l2 14H22z\" fill=\"#ff7a59\"/>\u003cpath d=\"M36 112h32v20H36zm42 0h32v20H78zm42 0h32v20h-32zm42 0h34c12 0 22 10 28 20h-62z\" fill=\"#00655c\"/>\u003ccircle cx=\"62\" cy=\"174\" r=\"10\" fill=\"#17181f\"/>\u003ccircle cx=\"104\" cy=\"174\" r=\"10\" fill=\"#17181f\"/>\u003ccircle cx=\"180\" cy=\"174\" r=\"10\" fill=\"#17181f\"/>\u003ccircle cx=\"218\" cy=\"174\" r=\"10\" fill=\"#17181f\"/>\u003cpath d=\"M278 100V74h36v26\" fill=\"none\" stroke=\"#17181f\" stroke-width=\"7\"/>\u003crect x=\"262\" y=\"98\" width=\"68\" height=\"80\" rx=\"8\" fill=\"#ffcf5c\"/>\u003cpath d=\"M276 98h8v80h-8zm32 0h8v80h-8z\" fill=\"#17181f\"/>\u003cpath d=\"M270 178h10v6h-10zm42 0h10v6h-10z\" fill=\"#17181f\"/>\u003cpath d=\"M380 78h9v106h-9z\" fill=\"#e9d9d0\"/>\u003cpath d=\"M356 82h56l14 13-14 13h-56z\" fill=\"#fff\"/>\u003cpath d=\"M412 114h-52l-14 13 14 13h52z\" fill=\"#ff7a59\"/>\u003cpath d=\"M0 184h440v16H0z\" fill=\"#17181f\"/>\u003c/svg>", "8": "\u003csvg viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"Kochtopf, Brot, Käse, Karotten und Apfel\">\u003cpath d=\"M58 40c-10-10 10-14 0-26M92 40c-10-10 10-14 0-26M126 40c-10-10 10-14 0-26\" fill=\"none\" stroke=\"#fff\" stroke-width=\"6\" stroke-linecap=\"round\" opacity=\".7\"/>\u003cpath d=\"M84 52h16v12H84z\" fill=\"#17181f\"/>\u003cpath d=\"M30 64h124v12H30z\" fill=\"#e9d9d0\"/>\u003cpath d=\"M12 100h24v12H12zm136 0h24v12h-24z\" fill=\"#17181f\"/>\u003cpath d=\"M32 78h120v92a14 14 0 0 1-14 14H46a14 14 0 0 1-14-14z\" fill=\"#ff7a59\"/>\u003cpath d=\"M32 118h120v10H32z\" fill=\"#fff\"/>\u003cpath d=\"M188 184v-46c-14-34 18-44 46-44s60 10 46 44v46z\" fill=\"#c9843f\"/>\u003cpath d=\"M198 184v-48c-10-24 14-32 36-32s46 8 36 32v48z\" fill=\"#f3cf96\"/>\u003cpath d=\"M296 184v-34l84-36v70z\" fill=\"#ffd84a\"/>\u003cpath d=\"M296 150l84-36v12l-84 34z\" fill=\"#fff3b8\"/>\u003ccircle cx=\"324\" cy=\"170\" r=\"7\" fill=\"#d9a900\"/>\u003ccircle cx=\"356\" cy=\"158\" r=\"9\" fill=\"#d9a900\"/>\u003ccircle cx=\"362\" cy=\"177\" r=\"5\" fill=\"#d9a900\"/>\u003cpath d=\"M322 96l58-34c10-4 16 8 8 14l-56 30c-10 2-14-6-10-10z\" fill=\"#ff9f45\"/>\u003cpath d=\"M384 64l12-26 4 20 20-4-22 18z\" fill=\"#7fc95a\"/>\u003ccircle cx=\"410\" cy=\"162\" r=\"22\" fill=\"#e8384f\"/>\u003cpath d=\"M410 142c0-10 4-14 10-18\" stroke=\"#17181f\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/>\u003cpath d=\"M414 134c8-10 18-6 20-4-4 8-12 10-20 4z\" fill=\"#7fc95a\"/>\u003cpath d=\"M0 184h440v16H0z\" fill=\"#17181f\"/>\u003c/svg>", "9": "\u003csvg viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"Balkendiagramm, Münzstapel, Sparschwein und Bankgebäude\">\u003cpath d=\"M18 184v-40h30v40zm38 0V120h30v64zm38 0V96h30v88z\" fill=\"#49c5d8\"/>\u003cpath d=\"M22 118l40-28 26 10 46-52\" fill=\"none\" stroke=\"#ffd84a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\u003cpath d=\"M142 36l-6 28-20-18z\" fill=\"#ffd84a\"/>\u003cg fill=\"#ffd84a\">\u003crect x=\"150\" y=\"168\" width=\"48\" height=\"13\" rx=\"5\"/>\u003crect x=\"154\" y=\"152\" width=\"48\" height=\"13\" rx=\"5\"/>\u003crect x=\"149\" y=\"136\" width=\"48\" height=\"13\" rx=\"5\"/>\u003crect x=\"153\" y=\"120\" width=\"48\" height=\"13\" rx=\"5\"/>\u003c/g>\u003cg>\u003cpath d=\"M232 160h14v24h-14zm48 0h14v24h-14z\" fill=\"#e58aa0\"/>\u003cellipse cx=\"262\" cy=\"136\" rx=\"46\" ry=\"36\" fill=\"#ff9fb5\"/>\u003cpath d=\"M228 106l4-20 20 14z\" fill=\"#e58aa0\"/>\u003crect x=\"210\" y=\"126\" width=\"18\" height=\"22\" rx=\"6\" fill=\"#e58aa0\"/>\u003ccircle cx=\"238\" cy=\"124\" r=\"4\" fill=\"#17181f\"/>\u003cpath d=\"M252 104h26v5h-26z\" fill=\"#17181f\"/>\u003ccircle cx=\"265\" cy=\"84\" r=\"13\" fill=\"#ffd84a\"/>\u003cpath d=\"M306 128c12-2 12-16 2-16\" fill=\"none\" stroke=\"#e58aa0\" stroke-width=\"5\" stroke-linecap=\"round\"/>\u003c/g>\u003cpath d=\"M326 88l50-38 50 38z\" fill=\"#fff\"/>\u003cpath d=\"M328 92h96v10h-96zM322 172h108v12H322z\" fill=\"#e9d9d0\"/>\u003cpath d=\"M336 104h13v66h-13zm25 0h13v66h-13zm25 0h13v66h-13zm18 0h13v66h-13z\" fill=\"#fff\"/>\u003ccircle cx=\"376\" cy=\"74\" r=\"8\" fill=\"#37474f\"/>\u003cpath d=\"M0 184h440v16H0z\" fill=\"#17181f\"/>\u003c/svg>", "10": "\u003csvg viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"Rakete, Mond, Sterne und ein Bett mit Traumwolke\">\u003ccircle cx=\"378\" cy=\"50\" r=\"34\" fill=\"#ffe08a\"/>\u003ccircle cx=\"394\" cy=\"40\" r=\"28\" fill=\"#1d3a7a\"/>\u003cg fill=\"#fff\">\u003cpath d=\"M214 20l4 9 9 4-9 4-4 9-4-9-9-4 9-4zM318 96l3 7 7 3-7 3-3 7-3-7-7-3 7-3zM26 34l3 7 7 3-7 3-3 7-3-7-7-3 7-3zM304 20l3 6 6 3-6 3-3 6-3-6-6-3 6-3z\"/>\u003c/g>\u003cpath d=\"M14 104h12v80H14zM202 128h12v56h-12z\" fill=\"#e9d9d0\"/>\u003cpath d=\"M26 146h176v26H26z\" fill=\"#fff\"/>\u003cpath d=\"M80 126c40-14 84-10 122 8v24H80z\" fill=\"#ff7a59\"/>\u003crect x=\"28\" y=\"126\" width=\"48\" height=\"22\" rx=\"9\" fill=\"#a9c4ff\"/>\u003ccircle cx=\"62\" cy=\"122\" r=\"16\" fill=\"#f3c9a5\"/>\u003cpath d=\"M46 118c0-16 30-20 32-2-8-6-20-4-32 2z\" fill=\"#17181f\"/>\u003ccircle cx=\"96\" cy=\"94\" r=\"6\" fill=\"#fff\"/>\u003ccircle cx=\"112\" cy=\"78\" r=\"9\" fill=\"#fff\"/>\u003cpath d=\"M128 68a20 20 0 0 1 14-34 26 26 0 0 1 46 2 17 17 0 0 1 6 33z\" fill=\"#fff\"/>\u003cpath d=\"M160 62c-12-8-12-20-4-20 3 0 4 2 5 4 1-2 2-4 5-4 8 0 8 12-6 20z\" fill=\"#e8384f\"/>\u003cpath d=\"M288 66c22 22 26 54 18 88h-36c-8-34-4-66 18-88z\" fill=\"#fff\"/>\u003cpath d=\"M288 66c8 8 14 18 17 28h-34c3-10 9-20 17-28z\" fill=\"#e8384f\"/>\u003ccircle cx=\"288\" cy=\"112\" r=\"10\" fill=\"#49c5d8\"/>\u003cpath d=\"M268 126l-18 30v16l22-18zm40 0l18 30v16l-22-18z\" fill=\"#e8384f\"/>\u003cpath d=\"M276 154h24l-12 28z\" fill=\"#ffd84a\"/>\u003cpath d=\"M352 184c0-20 20-28 34-18 10-14 36-8 36 18z\" fill=\"#a9c4ff\"/>\u003cpath d=\"M0 184h440v16H0z\" fill=\"#17181f\"/>\u003c/svg>", "11": "\u003csvg viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"Bäume, Fuchs, Windrad und Fluss\">\u003ccircle cx=\"236\" cy=\"40\" r=\"24\" fill=\"#ffcf5c\"/>\u003cpath d=\"M0 184c60-50 120-46 180-20s160-30 260-14v34z\" fill=\"#2f9150\"/>\u003cpath d=\"M52 138h14v46H52z\" fill=\"#7a4a22\"/>\u003cpath d=\"M59 24l38 56H78l28 44H12l28-44H21z\" fill=\"#0c4a22\"/>\u003cpath d=\"M130 130h14v54h-14z\" fill=\"#7a4a22\"/>\u003ccircle cx=\"137\" cy=\"92\" r=\"40\" fill=\"#7fc95a\"/>\u003ccircle cx=\"116\" cy=\"112\" r=\"24\" fill=\"#7fc95a\"/>\u003ccircle cx=\"160\" cy=\"112\" r=\"24\" fill=\"#7fc95a\"/>\u003cg>\u003cpath d=\"M262 164c-22 4-34-14-30-30 10 12 20 10 30 14z\" fill=\"#ff7a59\"/>\u003cpath d=\"M233 134c-1 5 0 9 2 13l8-5z\" fill=\"#fff\"/>\u003cpath d=\"M252 184v-26c0-14 40-14 44 0v26h-9v-14h-26v14z\" fill=\"#ff7a59\"/>\u003cpath d=\"M286 160l-8-32 14 8h14l12-8-4 24-14 16z\" fill=\"#ff7a59\"/>\u003cpath d=\"M290 156l10 14 12-14-11 2z\" fill=\"#fff\"/>\u003ccircle cx=\"294\" cy=\"148\" r=\"2.500\" fill=\"#17181f\"/>\u003ccircle cx=\"307\" cy=\"148\" r=\"2.500\" fill=\"#17181f\"/>\u003c/g>\u003cpath d=\"M364 74h8l4 110h-16z\" fill=\"#fff\"/>\u003cg fill=\"#fff\">\u003cpath d=\"M368 72l-5-52 8-6 5 56zM372 74l44 30-2 10-50-32zM364 76l-48 20-6-8 50-24z\"/>\u003c/g>\u003ccircle cx=\"368\" cy=\"74\" r=\"8\" fill=\"#17181f\"/>\u003cpath d=\"M340 184c14-10 40-8 58-16s22-10 42-10v26z\" fill=\"#49c5d8\"/>\u003cpath d=\"M0 184h440v16H0z\" fill=\"#17181f\"/>\u003c/svg>", "12": "\u003csvg viewBox=\"0 0 440 200\" role=\"img\" aria-label=\"Fernseher, Popcorn, Gitarre und Kopfhörer\">\u003cpath d=\"M16 40h170v110H16z\" fill=\"#17181f\"/>\u003cpath d=\"M26 50h150v90H26z\" fill=\"#49c5d8\"/>\u003cpath d=\"M84 72l44 23-44 23z\" fill=\"#fff\"/>\u003cpath d=\"M92 150h18v20H92zM62 170h78v14H62z\" fill=\"#e9d9d0\"/>\u003cg fill=\"#fff3b8\">\u003ccircle cx=\"212\" cy=\"92\" r=\"13\"/>\u003ccircle cx=\"232\" cy=\"82\" r=\"14\"/>\u003ccircle cx=\"253\" cy=\"90\" r=\"13\"/>\u003ccircle cx=\"222\" cy=\"100\" r=\"12\"/>\u003ccircle cx=\"244\" cy=\"102\" r=\"12\"/>\u003c/g>\u003cpath d=\"M196 104h74l-10 80h-54z\" fill=\"#fff\"/>\u003cpath d=\"M210 104h12l2 80h-8zm24 0h12l-4 80h-8zm24 0h12l-10 80h-5z\" fill=\"#e8384f\"/>\u003cg transform=\"rotate(14 330 110)\">\u003cpath d=\"M324 14h14v96h-14z\" fill=\"#17181f\"/>\u003cpath d=\"M318 6h26v20h-26z\" fill=\"#e9d9d0\"/>\u003cpath d=\"M331 88c26 0 28 20 22 30 18 10 18 60-22 60s-40-50-22-60c-6-10-4-30 22-30z\" fill=\"#ff9f45\"/>\u003ccircle cx=\"331\" cy=\"126\" r=\"11\" fill=\"#17181f\"/>\u003cpath d=\"M314 154h34v7h-34z\" fill=\"#17181f\"/>\u003cpath d=\"M328 22v132M334 22v132\" stroke=\"#fff\" stroke-width=\"1.500\"/>\u003c/g>\u003cpath d=\"M372 152v-14a28 28 0 0 1 56 0v14\" fill=\"none\" stroke=\"#fff\" stroke-width=\"8\"/>\u003crect x=\"362\" y=\"146\" width=\"20\" height=\"38\" rx=\"8\" fill=\"#ffd84a\"/>\u003crect x=\"418\" y=\"146\" width=\"20\" height=\"38\" rx=\"8\" fill=\"#ffd84a\"/>\u003cpath d=\"M0 184h440v16H0z\" fill=\"#17181f\"/>\u003c/svg>"};
+const MOD=[['g','Grammatik'],['l','Lesen'],['h','Hören'],['s','Schreiben'],['p','Sprechen']],SUB={"1": "Zeit planen, Bücher, Tagesabläufe", "2": "Berufe, Team, Arbeitsalltag", "3": "Einkaufen, Müll, Reparieren", "4": "Wohnen, Architektur, Verkehr", "5": "Krankheit, Schlaf, Sport und Risiko", "6": "Studium, Schule, Gedächtnis, Sprachen", "7": "Reisen, Bahn, Auto, Wandern", "8": "Kochen, Einkaufen, Geschmack, Transport", "9": "Geld, Firmen, Banken, Ideen", "10": "Träume, Berufe, Vorsätze, Glück", "11": "Wald, Tiere, Wasser, Wind", "12": "Kino, Zeitung, Internet, Hobbys"};
+// feste Mischung: jedes Gerät zeigt dieselbe Reihenfolge
+const mix=(n,s)=>{const o=[...Array(n).keys()];let x=Math.imul(s^(s<<13),2654435761)>>>1;for(let i=0;i<5;i++)x=Number((BigInt(x)*1103515245n+12345n)%2147483648n);for(let i=n-1;i>0;i--){x=Number((BigInt(x)*1103515245n+12345n)%2147483648n);const j=Math.floor(x/65536)%(i+1);[o[i],o[j]]=[o[j],o[i]]}return o};
+const EX={};
+for(const k of DATA){let sd=k.n*100;const IT={g:[],l:[],h:[]};
+ const add=(m,o)=>{o.id='k'+k.n+m+IT[m].length;o.nr=IT[m].length+1;IT[m].push(o);return o};
+ const mc=(m,[q,o,e],c)=>{const p=mix(o.length,++sd);return add(m,{q,o:p.map(i=>o[i]),r:p.indexOf(0),c,e})};
+ const let_=(m,q,o,r,c='l',lab)=>add(m,{q,o,r,c,lab});
+ k.pG=k.G.map(q=>mc('g',q,'g'));
+ k.pL1=k.L1.Q.map(q=>let_('l',q[0],k.L1.P.map(p=>p[0]),q[1],'l','ABCD'));
+ let p=mix(8,++sd);k.S=p.map(i=>k.L2.S[i]);k.pL2=[0,1,2,3,4,5].map(i=>let_('l','Lücke',k.S,p.indexOf(i)));
+ k.pL3=k.L3.Q.map(q=>mc('l',q,'m'));
+ p=mix(8,++sd);k.T=p.map(i=>k.L4.T[i]);k.pL4=k.L4.H.map((h,i)=>let_('l',h,k.T,p.indexOf(i)));
+ p=mix(8,++sd);k.U=p.map(i=>k.L5.H[i]);k.pL5=k.L5.P.map((h,i)=>let_('l',h,k.U,p.indexOf(i)));
+ k.pH1=k.H1.map(x=>[add('h',{q:x.rf[0],o:['richtig','falsch'],r:x.rf[1]?0:1,c:'r'}),mc('h',x.q,'m')]);
+ k.pH2=k.H2.Q.map(q=>mc('h',q,'m'));k.pH3=k.H3.Q.map(q=>add('h',{q:q[0],o:k.H3.s,r:q[1],c:'m'}));k.pH4=k.H4.Q.map(q=>mc('h',q,'m'));
+ k.IT=IT;EX[k.n]=k}
+let S={a:{},d:{},w:{},c:{},pl:{},n:'',m:{}},K=0,warn='',IV=null,END=0;const KEY='b2-kapitel-v1';
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const de=n=>String(Math.round(n)),id=m=>'k'+K+m;
+const words=t=>(String(t||'').match(/[\p{L}\d]+(?:[-'’][\p{L}\d]+)*/gu)||[]).length;
+const lab=(q,i)=>q.lab?q.lab[i]:AB[i];
+function Q(q){const m=q.id.replace(/^k\d+/,'')[0],dn=S.d['k'+K+m],s=S.a[q.id],ok=s===q.r;
+ const full=q.c==='l'?lab(q,q.r)+') '+q.o[q.r]:q.c==='m'?lab(q,q.r)+') '+q.o[q.r]:q.o[q.r];
+ return `<fieldset class="q ${dn?'done':''}"><legend><b>${q.nr}.</b>${esc(q.q).replace(/___/g,'<span aria-label="Lücke">_____</span>')}</legend><div class="o ${q.c}">${q.o.map((t,i)=>`<label class="${dn?(i===q.r?'ok':i===s?'no':''):''}"><input type="radio" name="${q.id}" id="${q.id}-${i}" value="${i}" ${s===i?'checked':''} ${dn?'disabled':''} ${q.c==='l'?`aria-label="${lab(q,i)}"`:''}><span>${q.c==='l'?lab(q,i):q.c==='m'?lab(q,i)+') '+esc(t):esc(t)}</span></label>`).join('')}</div>${dn?`<div class="e ${ok?'ok':'no'}"><strong>${ok?'✓ Richtig':s===undefined?'Nicht beantwortet':'✗ Leider falsch'}</strong>${ok?'':`Richtige Antwort: <b>${esc(full)}</b>`}${q.e?`<div>${esc(q.e)}</div>`:''}</div>`:''}</fieldset>`}
+const qs=a=>a.map(Q).join(''),part=(h,l,b)=>`<section class="part"><h2>${h}</h2><p class="lead">${l}</p>${b}</section>`;
+const li=(a,L=AB)=>`<ul class="list">${a.map((x,i)=>`<li><b>${L[i]}</b>${esc(x)}</li>`).join('')}</ul>`;
+const timer=(min)=>`<div class="tm"><span class="clock" id="clock">${min}:00</span><button class="b s" data-tm="${min}">Zeit starten</button></div>`;
+const VN={K:0,E:0,R:0,T:0,A:0};
+function snd(f,tx,times){const n=S.pl[f]||0;return `<audio controls preload="none" data-f="${f}" src="${AU[f]}"></audio><p class="cnt" id="pl-${f}">${n?n+'-mal gehört':'Noch nicht gehört'}, in der Prüfung ${times}</p>${S.d[id('h')]?`<details><summary>Hörtext lesen</summary><div class="txt">${tx.map((x,i)=>`<p>${tx.some(y=>y[0]!==tx[0][0])&&(!i||tx[i-1][0]!==x[0])?'– ':''}${esc(x[1])}</p>`).join('')}</div></details>`:''}`}
+function lesen(k){const T=k.L2.x.map(t=>'<p>'+esc(t).replace(/\{(\d)\}/g,(_,n)=>{const q=k.pL2[n-1],s=S.a[q.id];return `<span class="gap" id="gap-${q.id}">${q.nr}${s!==undefined?' '+AB[s]:' …'}</span>`})+'</p>').join('');
+ return `<div class="intro"><h2>Modul Lesen</h2><p class="lead">Fünf Teile mit 30 Aufgaben. In der Prüfung haben Sie 65 Minuten Zeit.</p>${timer(65)}</div>`+
+ part('Lesen, Teil 1',esc(k.L1.i)+' Auf welche der vier Personen trifft die Aussage zu? Die Personen können mehrmals gewählt werden.',`<div class="two"><div class="txt">${k.L1.P.map((p,i)=>`<div class="who"><h3><b>${'ABCD'[i]}</b>${esc(p[0])}</h3><p>${esc(p[1])}</p></div>`).join('')}</div><div>${qs(k.pL1)}</div></div>`)+
+ part('Lesen, Teil 2','Welche Sätze passen in die Lücken? Zwei Sätze passen nicht.',`<div class="two"><div class="txt"><h3>${esc(k.L2.h)}</h3>${T}</div><div><h3>Sätze</h3>${li(k.S)}${qs(k.pL2)}</div></div>`)+
+ part('Lesen, Teil 3','Lesen Sie den Artikel und wählen Sie die richtige Lösung a, b oder c.',`<div class="two"><div class="txt"><h3>${esc(k.L3.h)}</h3>${k.L3.x.map(x=>`<p>${esc(x)}</p>`).join('')}</div><div>${qs(k.pL3)}</div></div>`)+
+ part('Lesen, Teil 4',esc(k.L4.i)+' Welche Äußerung passt zu welcher Überschrift? Zwei Äußerungen passen nicht.',`<div class="two"><div>${li(k.T)}</div><div>${qs(k.pL4)}</div></div>`)+
+ part('Lesen, Teil 5',esc(k.L5.i)+' Welche Überschrift passt zu welchem Absatz? Fünf Überschriften bleiben übrig.',`<div class="two"><div><h3>${esc(k.L5.h)}: Überschriften</h3>${li(k.U)}</div><div>${qs(k.pL5)}</div></div>`)}
+function hoeren(k){const n='k'+k.n+'-h';return `<div class="intro"><h2>Modul Hören</h2><p class="lead">Vier Teile mit 30 Aufgaben, etwa 40 Minuten. Lesen Sie immer zuerst die Aufgaben und drücken Sie dann auf Play.</p></div>`+
+ part('Hören, Teil 1','Sie hören fünf Gespräche und Äußerungen einmal. Zu jedem Text lösen Sie zwei Aufgaben.',k.H1.map((x,i)=>`<h3 style="margin-top:26px">Text ${i+1}</h3>${snd(n+'1'+(i+1),x.D,'einmal')}${qs(k.pH1[i])}`).join(''))+
+ part('Hören, Teil 2',esc(k.H2.i)+' Sie hören den Text zweimal. Wählen Sie a, b oder c.',snd(n+'2',k.H2.D,'zweimal')+qs(k.pH2))+
+ part('Hören, Teil 3',esc(k.H3.i)+' Sie hören den Text einmal. Wer sagt das?',snd(n+'3',k.H3.D,'einmal')+qs(k.pH3))+
+ part('Hören, Teil 4',esc(k.H4.i)+' Sie hören den Text zweimal. Wählen Sie a, b oder c.',snd(n+'4',k.H4.D,'zweimal')+qs(k.pH4))}
+const LINK=[/\b(weil|da|denn|deshalb|deswegen|darum|aufgrund|wegen|daher)\b/iu,/\b(obwohl|trotzdem|trotz|jedoch|allerdings|aber|dagegen|während)\b/iu,/\b(außerdem|zudem|zum Beispiel|sodass|dass|damit)\b/iu,/(^|[^\p{L}])(könnten?|würden?|wäre|wären|hätten?|sollten?|möchten?)(?=[^\p{L}])/iu];
+const CK={s:['Ich habe eine Einleitung und einen Schluss.','Ich habe zu allen vier Punkten etwas geschrieben.','Ich habe meine Meinung begründet.'],t:['Ich habe Anrede und Gruß geschrieben.','Ich habe zu allen vier Punkten etwas geschrieben.','Ich habe höflich und formell geschrieben (Sie).'],v:['Ich habe Einleitung, Hauptteil und Schluss.','Ich habe mehrere Möglichkeiten beschrieben.','Ich habe eine Möglichkeit genauer beschrieben.','Ich habe Vor- und Nachteile genannt und bewertet.','Ich habe ungefähr vier Minuten frei gesprochen.'],u:['Ich habe meinen Standpunkt klar gesagt.','Ich habe mindestens drei Argumente genannt.','Ich habe Beispiele gegeben.','Ich habe auf Gegenargumente reagiert.','Ich habe am Ende ein Ergebnis zusammengefasst.']};
+const ck=(p,dn)=>`<fieldset class="ck"><legend>Prüfen Sie sich selbst</legend>${CK[p].map((c,i)=>`<label><input type="checkbox" id="c-${p}${i}" data-c="k${K}${p}${i}" ${S.c['k'+K+p+i]?'checked':''} ${dn?'disabled':''}>${c}</label>`).join('')}</fieldset>`;
+const ckn=(k,p)=>CK[p].filter((_,i)=>S.c['k'+k+p+i]).length/CK[p].length;
+// Schreiben: Länge + Verknüpfungen + Selbstprüfung (Teil 1: 60, Teil 2: 40 Punkte)
+const wr=(k,p,min,mx)=>{const t=S.w['k'+k+p]||'',n=words(t);if(n<30)return{n,len:0,li:0,ck:0,sum:0};const u=mx/3,o={n,len:Math.min(u,n/min*u),li:LINK.filter(r=>r.test(t)).length/4*u,ck:ckn(k,p)*u};o.sum=o.len+o.li+o.ck;return o};
+function schreibteil(k,p,h,l,o,min,mx){const dn=S.d[id('s')],r=wr(K,p,min,mx);return part(h,l,`<div class="two"><div>${o.t?`<h3>Thema: ${esc(o.t)}</h3>`:''}<p>${esc(o.i)}</p><ul class="task">${o.p.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div><div><label for="t-${p}"><b>Ihr Text</b></label><textarea id="t-${p}" data-w="k${K}${p}" data-min="${min}" lang="de" spellcheck="false" ${dn?'readonly':''}>${esc(S.w['k'+K+p]||'')}</textarea><p class="cnt" id="n-${p}">${r.n} von mindestens ${min} Wörtern</p>${ck(p,dn)}${dn?`<div class="e" style="background:var(--soft)"><strong>${de(r.sum)} von ${mx} Punkten (vorläufig)</strong>${r.n<30?'Der Text ist zu kurz für eine Bewertung.':`Länge ${de(r.len)}, Verknüpfungen ${de(r.li)}, Selbstprüfung ${de(r.ck)} von je ${de(mx/3)}. Grammatikfehler erkennt diese Seite nicht. Schicken Sie den Text bitte Ihrem Lehrer.`}</div><button class="b s" data-copyt="${p}" style="margin-top:12px">Text kopieren</button><div class="mod"><h3>Musterlösung</h3><p>${esc(o.m)}</p></div>`:''}</div></div>`)}
+const VIEW={g:k=>`<div class="intro"><h2>Modul Grammatik</h2><p class="lead">Fünfzehn Sätze zu den Strukturen des Kapitels. Welche Lösung passt?</p>${timer(20)}</div>${qs(k.pG)}`,l:lesen,h:hoeren,
+s:k=>`<div class="intro"><h2>Modul Schreiben</h2><p class="lead">Zwei Texte. In der Prüfung haben Sie 75 Minuten Zeit.</p>${timer(75)}</div>`+schreibteil(k,'s','Schreiben, Teil 1','Schreiben Sie einen Forumsbeitrag mit mindestens 150 Wörtern. Denken Sie an Einleitung und Schluss.',k.S1,150,60)+schreibteil(k,'t','Schreiben, Teil 2','Schreiben Sie eine Nachricht mit mindestens 100 Wörtern. Vergessen Sie Anrede und Gruß nicht.',k.S2,100,40),
+p:k=>{const dn=S.d[id('p')];return `<div class="intro"><h2>Modul Sprechen</h2><p class="lead">Bereiten Sie sich 15 Minuten vor. Machen Sie nur Notizen, und sprechen Sie dann frei. Am besten üben Sie zu zweit.</p>${timer(15)}</div>`+part('Sprechen, Teil 1: Vortrag','Wählen Sie ein Thema und sprechen Sie etwa vier Minuten. Danach stellt Ihre Partnerin oder Ihr Partner Fragen.',`<div class="two">${k.P1.map((t,i)=>`<div><h3>Thema ${i+1}: ${esc(t[0])}</h3><ul class="task">${t[1].map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}</div>${ck('v',dn)}`)+part('Sprechen, Teil 2: Diskussion','Diskutieren Sie etwa fünf Minuten. Nennen Sie Ihren Standpunkt, begründen Sie ihn und reagieren Sie auf die andere Person.',`<h3>${esc(k.P2.q)}</h3><ul class="task">${k.P2.p.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${ck('u',dn)}`)}};
+const pts=(k,m)=>{if(!S.d['k'+k+m])return null;if(EX[k].IT[m]){const a=EX[k].IT[m];return Math.round(a.filter(q=>S.a[q.id]===q.r).length/a.length*100)}return Math.round(m==='s'?wr(k,'s',150,60).sum+wr(k,'t',100,40).sum:(ckn(k,'v')+ckn(k,'u'))*50)};
+const right=(k,m)=>EX[k].IT[m].filter(q=>S.a[q.id]===q.r).length;
+function nav(){const cur=S.m[K]||'g';$('nav').innerHTML=[...MOD,['e','Ergebnis']].map(([m,t])=>{let s='';if(m==='e')s=MOD.filter(x=>S.d[id(x[0])]).length+' von 5 fertig';else{const p=pts(K,m),a=EX[K].IT[m];s=p!==null?p+' Punkte':a?a.filter(q=>S.a[q.id]!==undefined).length+' von '+a.length:m==='s'?words(S.w[id('s')])+words(S.w[id('t')])+' Wörter':'offen'}return `<button data-m="${m}" aria-current="${m===cur}">${t}<span>${s}</span></button>`}).join('');const c=$('nav').querySelector('[aria-current=true]'),w=$('nav');if(c&&(c.offsetLeft<w.scrollLeft||c.offsetLeft+c.offsetWidth>w.scrollLeft+w.clientWidth))w.scrollLeft=c.offsetLeft-20}
+function ergebnis(){return `<div class="res"><div class="w"><h2>Ihr Ergebnis: Kapitel ${K}</h2>${MOD.map(([m,t])=>{const p=pts(K,m);return `<div class="bar"><span>${t}</span><i><b style="width:${p||0}%"></b></i><span>${p===null?'offen':p+'/100'}</span></div>`}).join('')}<p style="margin-top:22px">${MOD.map(([m,t])=>[t,pts(K,m)]).filter(x=>x[1]!==null).map(x=>x[0]+': '+(x[1]>=60?'bestanden':'noch nicht bestanden')).join(', ')||'Noch kein Modul ausgewertet.'}</p><p style="margin-top:10px">Schreiben und Sprechen sind vorläufig, dort entscheidet Ihr Lehrer.</p><div class="act"><button class="b" id="copy">Ergebnis kopieren</button><button class="b s" id="reset">Kapitel neu beginnen</button><span id="msg" role="status"></span></div></div></div>`}
+function draw(){const k=EX[K],m=S.m[K]||'g';clearInterval(IV);nav();if(m==='e'){$('main').innerHTML=ergebnis();return}
+ const p=pts(K,m);$('main').innerHTML=`<div class="w">${VIEW[m](k)}<div class="act">${p!==null?`<span class="sc">${p} von 100 Punkten</span>${k.IT[m]?`<span>${right(K,m)} von ${k.IT[m].length} richtig</span>`:''}<button class="b" data-next="${m}">Weiter</button><button class="b s" data-again="${m}">Modul wiederholen</button>`:`<button class="b" data-check="${m}">Modul auswerten</button>`}<span id="msg" role="status"></span></div></div>`}
+const top_=()=>{const y=document.querySelector('nav').offsetTop;if(scrollY>y)scrollTo(0,y)};
+function route(){const h=location.hash.match(/^#kapitel-(\d+)$/),one=DATA.length===1;K=h&&EX[h[1]]?+h[1]:one?DATA[0].n:0;warn='';
+ $('start').hidden=!!K;$('ex').hidden=!K;$('back').hidden=one;if(!K){document.body.removeAttribute('data-k');clearInterval(IV);cards();scrollTo(0,0);return}
+ document.body.dataset.k=K;$('ht').textContent=`Kapitel ${K}: ${EX[K].t}`;$('hp').innerHTML=PIC[K];$('name').value=S.n;draw();scrollTo(0,0)}
+const cards=()=>$('ks').innerHTML=DATA.map(k=>{const n=MOD.filter(x=>S.d['k'+k.n+x[0]]).length;return `<a href="#kapitel-${k.n}" data-k="${k.n}"><div><h2>Kapitel ${k.n}: ${esc(k.t)}</h2><p>${SUB[k.n]}</p><b>${n?n+' von 5 Modulen fertig':'Prüfung öffnen'}</b></div>${PIC[k.n]}</a>`}).join('');
+document.addEventListener('click',e=>{const t=e.target;if(t.type==='radio'&&S.a[t.name]===+t.value){t.checked=false;delete S.a[t.name];gap(t.name);save();nav()}});
+const gap=n=>{const g=$('gap-'+n);if(g){const q=EX[K].IT.l.find(x=>x.id===n),s=S.a[n];g.textContent=q.nr+(s!==undefined?' '+AB[s]:' …')}};
+document.addEventListener('change',e=>{const t=e.target;if(t.type==='radio'){S.a[t.name]=+t.value;gap(t.name)}else if(t.dataset.c)S.c[t.dataset.c]=t.checked;else return;save();nav()});
+document.addEventListener('input',e=>{const t=e.target;if(t.id==='name')S.n=t.value;else if(t.dataset.w){S.w[t.dataset.w]=t.value;$('n-'+t.dataset.w.slice(-1)).textContent=`${words(t.value)} von mindestens ${t.dataset.min} Wörtern`;nav()}else return;save()});
+const clip=async(t,ok)=>{try{await navigator.clipboard.writeText(t);$('msg').textContent=ok}catch(x){$('msg').textContent='Kopieren nicht möglich. Machen Sie bitte ein Bildschirmfoto.'}};
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.m){S.m[K]=d.m;warn='';save();draw();top_()}
+ else if(d.check){const m=d.check,a=EX[K].IT[m],o=a?a.filter(q=>S.a[q.id]===undefined).length:0;if(o&&warn!==m){warn=m;$('msg').textContent=`${o} ${o>1?'Aufgaben sind':'Aufgabe ist'} noch offen. Zum Auswerten noch einmal drücken.`;return}S.d[id(m)]=1;warn='';save();draw();top_()}
+ else if(d.again){const m=d.again,x='k'+K;delete S.d[x+m];if(EX[K].IT[m])EX[K].IT[m].forEach(q=>delete S.a[q.id]);if(m==='p')for(const c in S.c)if(c.startsWith(x+'v')||c.startsWith(x+'u'))delete S.c[c];save();draw();top_()}
+ else if(d.next){S.m[K]=[...MOD.map(x=>x[0]),'e'][MOD.findIndex(x=>x[0]===d.next)+1];save();draw();top_()}
+ else if(d.copyt)clip(S.w['k'+K+d.copyt]||'','Text kopiert.');
+ else if(d.tm){const c=$('clock'),m=+d.tm,sh=x=>c.textContent=Math.floor(x/60)+':'+String(x%60).padStart(2,'0');clearInterval(IV);if(b.textContent!=='Zeit starten'){b.textContent='Zeit starten';sh(m*60);return}END=Date.now()+m*6e4;b.textContent='Zurücksetzen';IV=setInterval(()=>{const x=Math.max(0,Math.round((END-Date.now())/1000));sh(x);if(!x){clearInterval(IV);c.textContent='Zeit ist um'}},300)}
+ else if(b.id==='copy')clip(`B2-Prüfung, Kapitel ${K}: ${EX[K].t}\nName: ${S.n||'–'}\n`+MOD.map(([m,t])=>{const p=pts(K,m);return t+': '+(p===null?'offen':p+'/100'+(m==='s'||m==='p'?' (vorläufig)':''))}).join('\n'),'Kopiert. Sie können das Ergebnis jetzt Ihrem Lehrer schicken.');
+ else if(b.id==='reset'){if(warn!=='z'){warn='z';$('msg').textContent='Alle Antworten in diesem Kapitel werden gelöscht. Noch einmal drücken.';return}for(const o of ['a','d','w','c'])for(const x in S[o])if(new RegExp('^k'+K+'(?!\\d)').test(x))delete S[o][x];for(const x in S.pl)if(new RegExp('^k'+K+'(?!\\d)').test(x))delete S.pl[x];S.m[K]='g';warn='';save();draw();top_()}});
+document.addEventListener('ended',e=>{const f=e.target.dataset?.f;if(!f)return;S.pl[f]=(S.pl[f]||0)+1;save();const p=$('pl-'+f);p.textContent=S.pl[f]+'-mal gehört'+p.textContent.slice(p.textContent.indexOf(','))},true);
+document.addEventListener('play',e=>document.querySelectorAll('audio').forEach(a=>a!==e.target&&a.pause()),true);
+document.addEventListener('error',e=>{const f=e.target.dataset?.f;if(f)$('pl-'+f).textContent='Der Ton konnte nicht geladen werden. Laden Sie bitte die Seite neu.'},true);
+addEventListener('hashchange',route);
+function start(d){try{const o=JSON.parse(localStorage.getItem(KEY));if(o)S={...S,...o}}catch(e){}if(d&&d.S)S={...S,...d.S};route();window.claude?.hot?.snapshot?.(()=>({S}))}
+const h=window.claude?.hot;h?.ready?h.ready(start):start(h?.data);
+}
+</script></body></html>

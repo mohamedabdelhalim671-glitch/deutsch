@@ -2,369 +2,336 @@
 const DATA=[
  {
   "n": 1,
-  "t": "Was man so macht",
-  "s": "Berufe, Alltag, Freizeit",
+  "t": "Über den Umgang mit der Zeit",
   "G": [
    [
-    "Meine Schwester ___ sehr gut Klavier spielen. Sie übt jeden Tag.",
+    "Bevor der Autor seinen ersten Roman veröffentlichte, ___ er jahrelang als Kellner ___.",
     [
-     "kann",
-     "muss",
-     "darf",
-     "könnt"
+     "hatte … gearbeitet",
+     "war … gearbeitet",
+     "hat … gearbeiten",
+     "würde … arbeiten"
     ],
-    "können = Fähigkeit: sie kann"
+    "Plusquamperfekt: Das Arbeiten war vor dem Veröffentlichen. arbeiten bildet das Perfekt mit haben."
    ],
    [
-    "Hier ist Parken verboten. Sie ___ hier nicht parken!",
+    "Als wir am Bahnhof ankamen, ___ der Zug schon ___.",
     [
-     "dürfen",
-     "müssen",
-     "möchten",
-     "wollen"
+     "war … abgefahren",
+     "hatte … abgefahren",
+     "ist … abfahren",
+     "wurde … abgefahren"
     ],
-    "nicht dürfen = Es ist verboten."
+    "abfahren bildet Perfekt und Plusquamperfekt mit sein."
    ],
    [
-    "Ich habe morgen eine Prüfung. Ich ___ heute lernen.",
+    "Der berühmte Maler ___ jeden Morgen zuerst seine Post, danach begann er zu arbeiten.",
     [
-     "muss",
-     "darf",
-     "müsst",
-     "kannst"
+     "las",
+     "lies",
+     "lesen",
+     "liest"
     ],
-    "müssen = Es ist notwendig: ich muss"
+    "Präteritum von lesen: er las."
    ],
    [
-    "Der Arzt sagt, ich ___ mehr schlafen.",
+    "Früher ___ die Schriftstellerin nachts, weil es im Haus dann ruhig war.",
     [
-     "soll",
-     "sollt",
-     "mag",
-     "darfst"
+     "schrieb",
+     "schreibte",
+     "schreib",
+     "geschrieben"
     ],
-    "sollen = Eine andere Person sagt es: ich soll"
+    "schreiben – schrieb – geschrieben"
    ],
    [
-    "___ ihr am Samstag mit uns ins Kino gehen?",
+    "Der Philosoph ___ seinen Spaziergang immer pünktlich um halb vier.",
     [
-     "Wollt",
-     "Wollen",
-     "Willst",
-     "Will"
+     "begann",
+     "begonn",
+     "beginnte",
+     "begonnen"
     ],
-    "wollen: ihr wollt"
+    "beginnen – begann – begonnen"
    ],
    [
-    "Kaffee ___ ich nicht. Ich trinke lieber Tee.",
+    "Viele Menschen verzichten ___ ihre Mittagspause, um früher nach Hause gehen zu können.",
     [
-     "mag",
-     "mögt",
-     "mögen",
-     "magst"
+     "auf",
+     "für",
+     "an",
+     "von"
     ],
-    "mögen: ich mag"
+    "verzichten auf + Akkusativ"
    ],
    [
-    "Gestern ___ ich meine Großeltern besucht.",
+    "Der Kurs besteht ___ drei Teilen: Planung, Durchführung und Kontrolle.",
     [
-     "habe",
-     "bin",
-     "hat",
-     "war"
+     "aus",
+     "auf",
+     "von",
+     "in"
     ],
-    "besuchen bildet das Perfekt mit haben."
+    "bestehen aus + Dativ"
    ],
    [
-    "Am Wochenende ___ wir nach Hamburg gefahren.",
+    "Ich muss mich erst ___ gewöhnen, um fünf Uhr aufzustehen.",
     [
-     "sind",
-     "haben",
-     "seid",
-     "werden"
+     "daran",
+     "darauf",
+     "damit",
+     "darüber"
     ],
-    "fahren (Bewegung) bildet das Perfekt mit sein."
+    "sich gewöhnen an + Akkusativ; vor einem Infinitivsatz: daran"
    ],
    [
-    "Hast du die E-Mail schon ___?",
+    "„___ beschäftigt sich der Artikel?“ – „Mit den Folgen von Stress.“",
     [
-     "geschrieben",
-     "geschreibt",
-     "schreiben",
-     "geschrieb"
+     "Womit",
+     "Mit wem",
+     "Worüber",
+     "Woran"
     ],
-    "schreiben – hat geschrieben"
+    "sich beschäftigen mit; bei Sachen: womit"
    ],
    [
-    "Herr Weber hat den Termin leider ___.",
+    "„___ hast du dich so geärgert?“ – „Über meinen Nachbarn. Er ist wieder zu spät gekommen.“",
     [
-     "abgesagt",
-     "absagt",
-     "geabsagt",
-     "absagen"
+     "Über wen",
+     "Worüber",
+     "Auf wen",
+     "Über wem"
     ],
-    "absagen ist trennbar: ab-ge-sagt"
+    "sich ärgern über + Akkusativ; bei Personen: über wen"
    ],
    [
-    "Der Arzt hat den Patienten ___.",
+    "___ er einen genauen Plan hatte, wurde er mit der Arbeit nicht fertig.",
     [
-     "untersucht",
-     "geuntersucht",
-     "untersuchen",
-     "untergesucht"
+     "Obwohl",
+     "Trotzdem",
+     "Trotz",
+     "Deshalb"
     ],
-    "untersuchen ist nicht trennbar: kein ge-"
+    "obwohl leitet einen Nebensatz ein, das Verb steht am Ende."
    ],
    [
-    "Letztes Jahr ___ ich viel Arbeit und wenig Freizeit.",
+    "___ des schlechten Wetters ging der Komponist jeden Tag spazieren.",
     [
-     "hatte",
-     "war",
-     "habe",
-     "hattest"
+     "Trotz",
+     "Obwohl",
+     "Trotzdem",
+     "Zwar"
     ],
-    "Präteritum von haben: ich hatte"
+    "trotz ist eine Präposition mit Genitiv."
    ],
    [
-    "Wo ___ du gestern Abend? Ich habe dich angerufen.",
+    "Das Buch hat über achthundert Seiten, ___ habe ich es in einer Woche gelesen.",
     [
-     "warst",
-     "war",
-     "hattest",
-     "bist"
+     "trotzdem",
+     "obwohl",
+     "trotz",
+     "weil"
     ],
-    "Präteritum von sein: du warst"
+    "trotzdem verbindet zwei Hauptsätze und steht hier auf Position 1."
    ],
    [
-    "Am Abend ___.",
+    "___ der Prüfungszeit ist die Bibliothek bis Mitternacht geöffnet.",
     [
-     "sieht Tom gern fern",
-     "Tom sieht gern fern",
-     "sieht gern fern Tom",
-     "Tom gern fernsieht"
+     "Während",
+     "Seitdem",
+     "Als",
+     "Bis"
     ],
-    "Im Hauptsatz steht das Verb auf Position 2, danach kommt das Subjekt."
+    "während + Genitiv nennt einen Zeitraum."
    ],
    [
-    "Ich ___ heute noch das Zimmer ___.",
+    "Der Antrag muss ___ von zwei Wochen beantwortet werden.",
     [
-     "muss … aufräumen",
-     "muss … räumen auf",
-     "müsse … aufräumen",
-     "muss … aufgeräumt"
+     "innerhalb",
+     "außerhalb",
+     "während",
+     "binnen"
     ],
-    "Modalverb auf Position 2, Infinitiv am Ende"
+    "innerhalb von + Dativ; binnen steht ohne „von“."
    ]
   ],
   "L1": {
-   "h": "Ein Bäcker, der nachts Musik macht",
-   "x": [
-    "Tim Lange ist 34 Jahre alt und Bäcker in Ulm. Er steht jeden Tag um zwei Uhr nachts auf. Um halb drei ist er in der Bäckerei und backt Brot, Brötchen und Kuchen. Um elf Uhr hat er frei.",
-    "„Früher habe ich in einem Büro gearbeitet“, erzählt Tim. „Dort habe ich den ganzen Tag am Computer gesessen. Das war langweilig.“ Vor fünf Jahren hat er eine Ausbildung als Bäcker gemacht. Heute verdient er weniger, aber er ist zufrieden.",
-    "Am Nachmittag schläft Tim zwei Stunden. Danach spielt er Gitarre. Seit letztem Jahr hat er eine Band mit drei Kollegen aus der Bäckerei. Sie spielen auf Partys und Hochzeiten. Nur ein Problem gibt es: Die Konzerte sind am Abend, und da ist Tim oft müde. „Am Samstag geht es“, sagt er, „denn am Sonntag muss ich nicht arbeiten.“"
+   "i": "Sie lesen in einem Forum, wie Menschen mit ihrer Zeit umgehen.",
+   "P": [
+    [
+     "Annika",
+     "Ich bin Krankenschwester im Schichtdienst, deshalb sieht bei mir jede Woche anders aus. Früher habe ich versucht, alles im Kopf zu behalten, und ständig etwas vergessen. Heute schreibe ich jeden Sonntag einen Plan für die kommenden sieben Tage, ganz altmodisch auf Papier. Apps habe ich ausprobiert, aber die vielen Hinweise auf dem Handy haben mich nur nervös gemacht. Wichtig ist mir, dass im Plan auch Zeit für mich selbst steht. Wer diese Zeit nicht einträgt, bekommt sie nämlich nie."
+    ],
+    [
+     "Boris",
+     "Pläne sind nichts für mich. Ich arbeite als freier Fotograf und entscheide morgens, worauf ich Lust habe. Das klingt nach Chaos, funktioniert aber seit zwölf Jahren. Meine besten Ideen kommen ohnehin, wenn ich nichts tue. Manchmal sitze ich einen halben Tag im Café und schaue den Leuten zu. Meine Frau findet das unmöglich und ruft mich regelmäßig an, damit ich keinen Kundentermin verpasse. Ohne sie hätte ich sicher schon einige Aufträge verloren."
+    ],
+    [
+     "Carla",
+     "Seit der Geburt meiner Zwillinge weiß ich, was Zeit wert ist. Vorher habe ich abends stundenlang Serien gesehen, jetzt habe ich vielleicht eine freie Stunde am Tag. Die nutze ich zum Lesen, denn dabei kann ich am besten abschalten. Damit mein Mann und ich nicht ständig diskutieren, wer was macht, haben wir die Aufgaben im Haushalt fest verteilt. Er kocht und kauft ein, ich kümmere mich um Wäsche und Papierkram. Seitdem streiten wir deutlich weniger."
+    ],
+    [
+     "Deniz",
+     "In meinem Beruf als Projektleiter war ich lange stolz darauf, immer erreichbar zu sein. Dann bin ich krank geworden, und mein Arzt hat gesagt, dass es so nicht weitergehen kann. Seit einem Jahr bleibt mein Diensthandy nach achtzehn Uhr aus. Zuerst hatte ich Angst vor der Reaktion meiner Chefin, aber sie hat es sofort akzeptiert. Überraschend ist, dass ich heute in weniger Stunden genauso viel schaffe. Ich habe nämlich gelernt, auch einmal Nein zu sagen."
+    ]
    ],
    "Q": [
     [
-     "Wann beginnt Tim mit der Arbeit?",
-     [
-      "Um 2.30 Uhr",
-      "Um 2.00 Uhr",
-      "Um 11.00 Uhr"
-     ]
+     "Wer braucht die Hilfe einer anderen Person, um Termine einzuhalten?",
+     1
     ],
     [
-     "Was hat Tim früher gemacht?",
-     [
-      "Er hat in einem Büro gearbeitet.",
-      "Er hat Computer verkauft.",
-      "Er hat als Musiker gearbeitet."
-     ]
+     "Wer hat aus gesundheitlichen Gründen sein Verhalten geändert?",
+     3
     ],
     [
-     "Wie findet Tim seine neue Arbeit?",
-     [
-      "Er mag sie.",
-      "Sie ist langweilig.",
-      "Er verdient dort sehr gut."
-     ]
+     "Wer plant immer eine ganze Woche im Voraus?",
+     0
     ],
     [
-     "Wer spielt in der Band?",
-     [
-      "Tim und Leute von seiner Arbeit",
-      "Tim und drei Freunde aus der Schule",
-      "Tim und seine drei Brüder"
-     ]
+     "Wer hat durch eine klare Aufteilung der Arbeit weniger Konflikte?",
+     2
     ],
     [
-     "Warum sind Konzerte am Samstag gut für Tim?",
-     [
-      "Er hat am nächsten Tag frei.",
-      "Er verdient dann mehr Geld.",
-      "Er arbeitet am Samstag nicht."
-     ]
+     "Wer lehnt feste Pläne grundsätzlich ab?",
+     1
+    ],
+    [
+     "Wer findet digitale Hilfsmittel eher störend?",
+     0
+    ],
+    [
+     "Wer hat heute viel weniger Freizeit als früher?",
+     2
+    ],
+    [
+     "Wer ist nach Feierabend für die Firma nicht mehr zu erreichen?",
+     3
+    ],
+    [
+     "Wer glaubt, dass Nichtstun kreativ macht?",
+     1
     ]
    ]
   },
   "L2": {
-   "h": "Freizeitzentrum Nordpark",
-   "b": [
-    [
-     "4. Stock",
-     "Musikschule, Tanzkurse, Yoga"
-    ],
-    [
-     "3. Stock",
-     "Sprachkurse, Bibliothek, Computerraum"
-    ],
-    [
-     "2. Stock",
-     "Malen und Zeichnen, Fotokurse, Kochstudio"
-    ],
-    [
-     "1. Stock",
-     "Fitnessstudio, Tischtennis, Umkleideräume"
-    ],
-    [
-     "Erdgeschoss",
-     "Information, Anmeldung, Café, Garderobe"
-    ]
+   "h": "Warum wir Bücher wieder langsam lesen sollten",
+   "x": [
+    "Eine Minute pro Seite, ein Buch pro Tag: Im Internet versprechen zahlreiche Kurse, dass man mit der richtigen Technik dreimal so schnell lesen kann. {1} Schließlich wächst die Zahl der Texte, die wir im Beruf und privat lesen müssen, von Jahr zu Jahr.",
+    "Leseforscher sind jedoch skeptisch. {2} Wer nur über die Zeilen fliegt, erkennt zwar das Thema, vergisst aber viele Einzelheiten schon nach wenigen Minuten. Bei einem Werbebrief ist das kein Problem, bei einem Vertrag oder einem Roman dagegen schon.",
+    "In mehreren Städten gibt es deshalb eine Gegenbewegung. {3} Dort sitzen zwanzig oder dreißig Menschen eine Stunde lang schweigend in einem Raum und lesen, jeder in seinem eigenen Buch. {4} Danach darf man sich unterhalten, muss es aber nicht.",
+    "„Am Anfang fiel es mir schwer, länger als zehn Minuten bei einer Sache zu bleiben“, erzählt eine Teilnehmerin aus Leipzig. {5} Heute schafft sie wieder ganze Kapitel ohne Pause.",
+    "Auch für die Gesundheit kann langsames Lesen gut sein. Viele Menschen berichten, dass sie nach einer halben Stunde mit einem Buch leichter einschlafen. {6} Auf dem Bildschirm warten nämlich immer auch Nachrichten, Bilder und Werbung."
    ],
-   "Q": [
-    [
-     "Sie möchten Gitarre lernen.",
-     "4. Stock",
-     "2. Stock",
-     0
-    ],
-    [
-     "Sie wollen Italienisch lernen.",
-     "1. Stock",
-     "3. Stock",
-     1
-    ],
-    [
-     "Sie wollen einen Kaffee trinken.",
-     "2. Stock",
-     "4. Stock",
-     2
-    ],
-    [
-     "Sie möchten lernen, wie man Suppen macht.",
-     "2. Stock",
-     "Erdgeschoss",
-     0
-    ],
-    [
-     "Sie suchen ein Buch für den Urlaub.",
-     "4. Stock",
-     "1. Stock",
-     2
-    ]
+   "S": [
+    "Für viele Berufstätige klingt das verlockend.",
+    "Sie weisen darauf hin, dass mit dem Tempo das Verständnis sinkt.",
+    "Man trifft sich zu sogenannten stillen Lesestunden in Cafés oder Bibliotheken.",
+    "Handys müssen während dieser Zeit ausgeschaltet bleiben.",
+    "Ständig habe sie das Bedürfnis gehabt, auf ihr Telefon zu schauen.",
+    "Das gilt allerdings nur für gedruckte Bücher und nicht für das Lesen am Smartphone.",
+    "Deshalb werden in Deutschland kaum noch Romane verkauft.",
+    "Die Teilnahme kostet für Mitglieder nur die Hälfte."
    ]
   },
   "L3": {
-   "b": "Neue Stadt, neuer Job",
+   "h": "Der Tag beginnt um vier",
    "x": [
-    "Liebe Sara,",
-    "wie geht es dir? Ich wohne jetzt seit einem Monat in Köln und arbeite in einem Hotel an der Rezeption. Ich muss viel telefonieren und mit den Gästen sprechen. Meistens sprechen wir Englisch. Das ist gut, denn so lerne ich viel.",
-    "Meine Kollegen sind sehr nett. Mit Paula war ich letzte Woche im Schwimmbad, und am Freitag haben wir zusammen gekocht. Nur meine Wohnung gefällt mir nicht. Sie ist klein und liegt an einer lauten Straße. Ich suche schon eine andere.",
-    "Im Mai habe ich eine Woche Urlaub. Kannst du mich besuchen? Du kannst bei mir schlafen, ich habe ein Sofa. Bring bitte dein Fahrrad mit, dann können wir am Rhein fahren.",
-    "Viele Grüße",
-    "Lena"
+    "Wenn Paul Reimann aufsteht, schlafen seine Nachbarn noch tief. Der 41-jährige Lehrer aus Freiburg gehört zu den Menschen, die freiwillig um vier Uhr morgens aus dem Bett steigen. Angefangen hat er damit vor drei Jahren, als er neben dem Beruf ein Sachbuch schreiben wollte und abends regelmäßig am Schreibtisch einschlief.",
+    "„Die ersten Wochen waren furchtbar“, erinnert er sich. „Ich war im Unterricht müde und meine Schüler haben das natürlich gemerkt.“ Erst als er auch früher ins Bett ging, wurde es besser. Inzwischen liegt er spätestens um neun unter der Decke. Das Buch ist längst erschienen, das frühe Aufstehen hat er trotzdem beibehalten. Die stillen Stunden vor der Arbeit seien für ihn die schönsten des Tages.",
+    "Im Internet ist frühes Aufstehen zu einer regelrechten Mode geworden. Wer erfolgreich sein will, so heißt es in vielen Videos, müsse vor allen anderen wach sein. Die Schlafforscherin Helene Marquardt sieht das kritisch. Ob jemand morgens oder abends leistungsfähig sei, hänge vor allem von der inneren Uhr ab, und diese sei zu einem großen Teil angeboren. „Wer sich gegen seine Natur zwingt, ist nicht fleißiger, sondern nur müder“, sagt sie.",
+    "Entscheidend sei nicht, wann man aufstehe, sondern wie viele Stunden man insgesamt schlafe. Marquardt fordert deshalb, dass Schulen und Firmen ihre Zeiten flexibler gestalten. Einige Unternehmen, die sie berät, haben den Beginn der Arbeitszeit bereits freigegeben. Dort gebe es weniger Fehler, und die Beschäftigten seien zufriedener.",
+    "Auch Reimann hat eine Kehrseite kennengelernt. Freunde, die ihn abends einladen, hören meistens ein Nein, und Kinofilme sieht er nur noch am Wochenende. „Meine Freundin arbeitet in einem Restaurant und kommt um Mitternacht nach Hause“, erzählt er. „Unter der Woche schreiben wir uns Zettel.“ Weiterempfehlen möchte er sein Modell daher nicht. Jeder müsse selbst herausfinden, welcher Rhythmus zu ihm passe."
    ],
    "Q": [
     [
-     "Lena arbeitet",
+     "Warum begann Paul Reimann, früher aufzustehen?",
      [
-      "in einem Hotel.",
-      "in einer Sprachschule.",
-      "in einem Schwimmbad."
+      "Er brauchte Zeit für ein eigenes Projekt.",
+      "Er konnte nachts nicht mehr gut schlafen.",
+      "Er wollte sich besser auf den Unterricht vorbereiten."
      ]
     ],
     [
-     "Bei der Arbeit",
+     "Was half ihm, sich an den neuen Rhythmus zu gewöhnen?",
      [
-      "spricht Lena oft Englisch.",
-      "muss Lena kochen.",
-      "hat Lena wenig Kontakt zu Gästen."
+      "Er ging abends früher schlafen.",
+      "Er arbeitete weniger Stunden in der Schule.",
+      "Er machte nach dem Unterricht eine Pause."
      ]
     ],
     [
-     "Lena findet ihre Wohnung nicht gut, weil",
+     "Was denkt Helene Marquardt über das frühe Aufstehen?",
      [
-      "es dort laut ist.",
-      "sie zu teuer ist.",
-      "die Nachbarn nicht nett sind."
+      "Es passt nicht zu jedem Menschen.",
+      "Es macht die meisten Menschen erfolgreicher.",
+      "Man kann es mit etwas Fleiß leicht lernen."
      ]
     ],
     [
-     "Sara soll",
+     "Was ist nach Marquardts Meinung am wichtigsten?",
      [
-      "Lena im Mai besuchen.",
-      "ein Hotelzimmer buchen.",
-      "eine Wohnung suchen."
+      "Die gesamte Dauer des Schlafs",
+      "Der Zeitpunkt des Aufstehens",
+      "Die Ruhe vor dem Einschlafen"
      ]
     ],
     [
-     "Sara soll",
+     "Was erfährt man über Firmen mit freiem Arbeitsbeginn?",
      [
-      "ihr Fahrrad mitbringen.",
-      "ein Sofa kaufen.",
-      "etwas zu essen mitbringen."
+      "Die Mitarbeiter arbeiten dort genauer.",
+      "Die Mitarbeiter bekommen dort mehr Geld.",
+      "Die Mitarbeiter arbeiten dort länger."
+     ]
+    ],
+    [
+     "Welchen Nachteil hat Reimanns Lebensweise?",
+     [
+      "Er sieht andere Menschen seltener.",
+      "Er ist am Wochenende oft müde.",
+      "Er findet keine Zeit mehr zum Schreiben."
      ]
     ]
    ]
   },
   "L4": {
-   "i": "Sechs Personen suchen im Internet nach Freizeitangeboten.",
-   "A": [
-    [
-     "www.laufen-im-park.de",
-     "Joggen macht zusammen mehr Spaß! Wir treffen uns jeden Sonntag um 9 Uhr. Kostenlos, auch für Anfänger."
-    ],
-    [
-     "www.krimi-abend.de",
-     "Sie lesen gern spannende Bücher? Jeden Mittwoch lesen Autoren aus ihren neuen Krimis. Eintritt: 5 Euro."
-    ],
-    [
-     "www.kinder-malen.de",
-     "Malkurse für Kinder von 5 bis 10 Jahren. Immer am Samstagvormittag. Farben und Papier sind da."
-    ],
-    [
-     "www.tanzen-lernen.de",
-     "Salsa, Tango und Walzer: Kurse am Abend für Paare und Singles. Die erste Stunde ist gratis."
-    ],
-    [
-     "www.babysitter-stadt.de",
-     "Studentinnen passen auf Ihre Kinder auf, auch am Abend und am Wochenende."
-    ],
-    [
-     "www.gitarre-billig.de",
-     "Wir verkaufen neue und alte Gitarren. Große Auswahl, kleine Preise."
-    ]
+   "i": "Eine Zeitschrift fragt: Sollte man Kindern feste Zeiten für die Handynutzung geben?",
+   "T": [
+    "Ohne klare Regeln geht es bei uns nicht. Unsere Tochter darf eine Stunde pro Tag ans Handy, danach kommt es in eine Schublade. Am Anfang gab es Tränen, heute fragt sie nicht einmal mehr nach.",
+    "Eltern, die beim Abendessen selbst Nachrichten tippen, brauchen sich über ihre Kinder nicht zu wundern. Kinder machen nach, was sie sehen. Also sollten zuerst die Erwachsenen das Gerät weglegen.",
+    "Entscheidend ist doch nicht die Dauer, sondern was ein Kind am Handy tut. Eine Stunde Vokabeln lernen ist etwas ganz anderes als eine Stunde sinnlose Videos. Deshalb interessiert mich der Inhalt mehr als die Uhr.",
+    "Mein Sohn ist vierzehn. In diesem Alter muss er lernen, selbst Verantwortung zu übernehmen. Ich vertraue ihm und mische mich nur ein, wenn die Noten schlechter werden.",
+    "Statt ständig zu verbieten, sollte man etwas Besseres bieten. Seit meine Kinder im Sportverein sind und wir am Wochenende wandern, liegt das Handy von allein in der Ecke.",
+    "Warum sollen eigentlich nur die Familien das Problem lösen? In der Schule könnte man viel mehr über den richtigen Umgang mit Medien sprechen. Dafür müsste es ein eigenes Fach geben.",
+    "Als Kind hatte ich gar kein Handy und habe trotzdem Freunde gefunden. Damals haben wir einfach an der Tür geklingelt. Das kann sich heute niemand mehr vorstellen.",
+    "Ein gutes Handy für ein Kind kostet mehrere hundert Euro. Das können sich viele Familien gar nicht leisten, und dann wird ein Kind in der Klasse schnell zum Außenseiter."
    ],
-   "Q": [
-    [
-     "Jan möchte Sport machen, aber er hat kein Geld.",
-     0
-    ],
-    [
-     "Maria sucht am Wochenende einen Kurs für ihren kleinen Sohn.",
-     2
-    ],
-    [
-     "Otto liest gern und möchte einen Schriftsteller treffen.",
-     1
-    ],
-    [
-     "Eva möchte Gitarrenunterricht nehmen.",
-     -1
-    ],
-    [
-     "Familie Kunz will ins Theater gehen. Die Kinder sind noch klein und bleiben zu Hause.",
-     4
-    ]
+   "H": [
+    "Feste Grenzen haben sich bewährt",
+    "Eltern müssen ein Vorbild sein",
+    "Inhalt ist wichtiger als Zeit",
+    "Jugendliche sollen selbst entscheiden",
+    "Interessante Hobbys statt Verbote",
+    "Auch Lehrer tragen Verantwortung"
+   ]
+  },
+  "L5": {
+   "h": "Benutzungsordnung der Stadtbibliothek",
+   "i": "Sie möchten die Stadtbibliothek nutzen und lesen die Benutzungsordnung.",
+   "H": [
+    "Verspätete Rückgabe",
+    "Verhalten in den Leseräumen",
+    "Verlust und Beschädigung",
+    "Öffnungszeiten",
+    "Anmeldung und Ausweis",
+    "Reservierung von Medien",
+    "Kopien und Ausdrucke",
+    "Veranstaltungen"
+   ],
+   "P": [
+    "Die Leihfrist beträgt für Bücher vier Wochen, für Filme und Spiele eine Woche. Wird diese Frist überschritten, ist für jeden weiteren Tag eine Gebühr zu entrichten. Eine Erinnerung per E-Mail erfolgt freiwillig; die Gebühr wird auch dann fällig, wenn keine Nachricht eingegangen ist.",
+    "Telefongespräche sind nur im Eingangsbereich gestattet. Essen darf nicht mitgebracht werden, Getränke sind in verschließbaren Flaschen erlaubt. Taschen und Mäntel sind in den Schließfächern unterzubringen. Personen, die andere wiederholt stören, können des Hauses verwiesen werden.",
+    "Vor der Ausleihe hat die Benutzerin oder der Benutzer den Zustand der Medien zu prüfen und erkennbare Mängel zu melden. Wer ein Buch mit fehlenden oder beschriebenen Seiten zurückgibt, muss den Preis für ein neues Exemplar bezahlen. Dasselbe gilt, wenn ein Medium nicht mehr auffindbar ist."
    ]
   },
   "H1": [
@@ -372,47 +339,35 @@ const DATA=[
     "D": [
      [
       "K",
-      "Hallo Max, hier ist Julia. Ich komme heute nicht zum Sport, ich muss länger arbeiten. Kannst du bitte Peter anrufen und es ihm sagen? Ich habe seine neue Nummer nicht. Danke!"
-     ]
-    ],
-    "q": [
-     "Was soll Max tun?",
-     [
-      "Peter informieren",
-      "Zum Sport kommen",
-      "Länger arbeiten"
-     ]
-    ]
-   },
-   {
-    "D": [
+      "Guten Tag, hier ist die Praxis Doktor Lenz. Sie haben am Donnerstag um zehn Uhr einen Termin bei uns."
+     ],
      [
       "T",
-      "Praxis Doktor Brand, guten Tag. Unsere Praxis ist vom ersten bis zum vierzehnten August geschlossen. Ab dem fünfzehnten August sind wir wieder für Sie da. Brauchen Sie schnell Hilfe? Dann gehen Sie bitte zu Doktor Lang in der Gartenstraße."
+      "Ja, richtig. Gibt es ein Problem?"
+     ],
+     [
+      "K",
+      "Leider ist die Ärztin am Donnerstag auf einer Fortbildung. Könnten Sie auch am Freitag kommen?"
+     ],
+     [
+      "T",
+      "Freitags arbeite ich bis sechzehn Uhr. Danach wäre es möglich."
+     ],
+     [
+      "K",
+      "Dann trage ich Sie um halb fünf ein. Bringen Sie bitte Ihre alten Röntgenbilder mit, die Versichertenkarte haben wir schon eingelesen."
      ]
     ],
-    "q": [
-     "Wann öffnet die Praxis wieder?",
-     [
-      "Am 15. August",
-      "Am 14. August",
-      "Am 1. August"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "E",
-      "Und hier unser Tipp für das Wochenende: Am Sonntag gibt es im Stadtpark ein großes Fest mit Musik und Spielen für Kinder. Es beginnt um elf Uhr. Der Eintritt ist frei. Bei Regen feiern wir in der Sporthalle."
-     ]
+    "rf": [
+     "Die Praxis möchte den Termin verschieben.",
+     1
     ],
     "q": [
-     "Wo ist das Fest, wenn es regnet?",
+     "Was soll der Mann mitbringen?",
      [
-      "In der Sporthalle",
-      "Im Stadtpark",
-      "In der Schule"
+      "Seine Röntgenbilder",
+      "Seine Versichertenkarte",
+      "Eine Liste seiner Medikamente"
      ]
     ]
    },
@@ -420,792 +375,822 @@ const DATA=[
     "D": [
      [
       "A",
-      "Guten Tag, Frau Klein, hier ist Autohaus Berger. Ihr Auto ist fertig. Sie können es heute bis achtzehn Uhr abholen oder morgen ab acht Uhr. Die Reparatur kostet hundertzwanzig Euro."
+      "Du, Lisa, hast du das Buch schon zu Ende gelesen, das ich dir geliehen habe?"
+     ],
+     [
+      "R",
+      "Ehrlich gesagt bin ich nach hundert Seiten nicht weitergekommen. Die Geschichte ist spannend, aber es gibt so viele Personen, dass ich ständig zurückblättern muss."
+     ],
+     [
+      "A",
+      "Das ging mir am Anfang genauso. Ich habe mir dann eine kleine Liste mit allen Namen gemacht."
+     ],
+     [
+      "R",
+      "Gute Idee! Das probiere ich am Wochenende aus. Brauchst du es bald zurück?"
+     ],
+     [
+      "A",
+      "Nein, lass dir ruhig Zeit."
      ]
     ],
+    "rf": [
+     "Lisa hat das Buch bis zum Ende gelesen.",
+     0
+    ],
     "q": [
-     "Warum ruft das Autohaus an?",
+     "Was findet Lisa an dem Buch schwierig?",
      [
-      "Das Auto ist repariert.",
-      "Die Reparatur dauert länger.",
-      "Frau Klein muss noch bezahlen."
+      "Die große Zahl der Figuren",
+      "Die langweilige Handlung",
+      "Die altmodische Sprache"
      ]
     ]
    },
    {
     "D": [
      [
-      "K",
-      "Liebe Gäste, unser Schwimmbad schließt in dreißig Minuten. Bitte verlassen Sie jetzt das Wasser und gehen Sie zu den Duschen. Morgen haben wir schon ab sieben Uhr geöffnet. Wir wünschen Ihnen einen schönen Abend."
+      "E",
+      "Und nun ein Hinweis für alle Hörerinnen und Hörer, die gern lesen. Am kommenden Samstag öffnen die Buchhandlungen der Innenstadt ihre Türen bis Mitternacht. In zwölf Geschäften lesen Autorinnen und Autoren aus ihren neuen Büchern. Der Eintritt ist frei, Sie brauchen aber für jede Lesung eine Platzkarte. Diese bekommen Sie ab sofort direkt in den Buchhandlungen, nicht im Internet. Bei Regen finden alle Lesungen wie geplant statt."
      ]
     ],
+    "rf": [
+     "Für die Lesungen muss man Eintritt bezahlen.",
+     0
+    ],
     "q": [
-     "Was sollen die Gäste jetzt tun?",
+     "Wo bekommt man die Platzkarten?",
      [
-      "Aus dem Wasser kommen",
-      "Um sieben Uhr gehen",
-      "An der Kasse bezahlen"
+      "In den Geschäften",
+      "Auf einer Internetseite",
+      "Beim Radiosender"
+     ]
+    ]
+   },
+   {
+    "D": [
+     [
+      "T",
+      "Frau Sommer, Sie sehen müde aus. Ist alles in Ordnung?"
+     ],
+     [
+      "K",
+      "Ach, ich komme mit meinen Aufgaben einfach nicht hinterher. Kaum sitze ich am Bericht, klingelt das Telefon."
+     ],
+     [
+      "T",
+      "Dann leiten Sie Ihre Anrufe doch vormittags auf meinen Apparat um. Ich bin diese Woche ohnehin im Büro."
+     ],
+     [
+      "K",
+      "Das würden Sie machen? Damit wäre mir sehr geholfen."
+     ],
+     [
+      "T",
+      "Selbstverständlich. Hauptsache, der Bericht liegt am Freitag auf dem Tisch."
+     ]
+    ],
+    "rf": [
+     "Frau Sommer wird bei der Arbeit oft unterbrochen.",
+     1
+    ],
+    "q": [
+     "Was bietet der Kollege an?",
+     [
+      "Er nimmt ihre Anrufe entgegen.",
+      "Er schreibt einen Teil des Berichts.",
+      "Er verlängert die Frist für den Bericht."
+     ]
+    ]
+   },
+   {
+    "D": [
+     [
+      "R",
+      "Hallo Tim, hier ist Jule. Ich stehe gerade am Bahnhof, und mein Zug fällt aus. Der nächste fährt erst in einer Stunde, deshalb schaffe ich es nicht pünktlich zum Kino. Geht bitte ohne mich hinein, ich will nicht, dass ihr meinetwegen den Anfang verpasst. Meine Karte könnt ihr an der Kasse zurückgeben. Wir treffen uns dann nach dem Film im Restaurant. Den Tisch habe ich für neun Uhr reserviert, auf meinen Namen."
+     ]
+    ],
+    "rf": [
+     "Jule möchte, dass die Freunde auf sie warten.",
+     0
+    ],
+    "q": [
+     "Wo möchte Jule ihre Freunde treffen?",
+     [
+      "Im Restaurant",
+      "Am Bahnhof",
+      "An der Kinokasse"
      ]
     ]
    }
   ],
   "H2": {
-   "i": "Sie hören ein Gespräch zwischen Anna und Ben. Was macht Anna in dieser Woche?",
-   "l": [
-    "Montag",
-    "Dienstag",
-    "Mittwoch",
-    "Donnerstag",
-    "Freitag"
-   ],
-   "o": [
-    "Sport machen",
-    "Italienisch lernen",
-    "Freunde treffen",
-    "länger arbeiten",
-    "die Wohnung putzen",
-    "ins Kino gehen",
-    "einkaufen",
-    "die Eltern besuchen"
-   ],
-   "D": [
-    [
-     "A",
-     "Hallo Anna! Hast du diese Woche Zeit? Wir wollten doch mal wieder ins Kino gehen."
-    ],
-    [
-     "K",
-     "Oh, das ist schwierig, Ben. Am Montag gehe ich immer ins Fitnessstudio. Und am Dienstag habe ich meinen Italienischkurs."
-    ],
-    [
-     "A",
-     "Und am Mittwoch?"
-    ],
-    [
-     "K",
-     "Da kommen Lisa und Tom zu mir, wir wollen zusammen essen. Du kennst sie ja."
-    ],
-    [
-     "A",
-     "Ja, grüß sie bitte! Dann vielleicht am Donnerstag?"
-    ],
-    [
-     "K",
-     "Am Donnerstag bin ich bis zwanzig Uhr im Büro. Wir haben viel zu tun. Und am Freitag muss ich endlich meine Wohnung sauber machen, denn am Samstag kommen meine Eltern."
-    ],
-    [
-     "A",
-     "Du hast ja viel vor! Dann gehen wir eben nächste Woche ins Kino."
-    ],
-    [
-     "K",
-     "Sehr gern!"
-    ]
-   ]
-  },
-  "H3": [
-   {
-    "D": [
-     [
-      "K",
-      "Was möchtest du trinken, Paul? Einen Kaffee?"
-     ],
-     [
-      "T",
-      "Nein danke, ich hatte heute schon drei. Hast du Tee?"
-     ],
-     [
-      "K",
-      "Tee habe ich leider nicht. Aber Apfelsaft."
-     ],
-     [
-      "T",
-      "Dann nehme ich den Saft."
-     ]
-    ],
-    "q": [
-     "Was trinkt Paul?",
-     [
-      "Apfelsaft",
-      "Kaffee",
-      "Tee"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "A",
-      "Was machst du beruflich, Sofia?"
-     ],
-     [
-      "E",
-      "Ich habe früher als Kellnerin gearbeitet. Jetzt bin ich Lehrerin."
-     ],
-     [
-      "A",
-      "Ach, meine Frau ist auch Lehrerin! Ich bin Koch."
-     ]
-    ],
-    "q": [
-     "Was ist Sofia heute von Beruf?",
-     [
-      "Lehrerin",
-      "Kellnerin",
-      "Köchin"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "K",
-      "Entschuldigung, wann beginnt der Yogakurs? Um sechs?"
-     ],
-     [
-      "T",
-      "Nein, um sechs beginnt der Tanzkurs. Yoga ist um halb acht."
-     ],
-     [
-      "K",
-      "Gut, dann habe ich noch Zeit und trinke bis sieben Uhr etwas."
-     ]
-    ],
-    "q": [
-     "Wann beginnt der Yogakurs?",
-     [
-      "Um 19.30 Uhr",
-      "Um 18.00 Uhr",
-      "Um 19.00 Uhr"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "E",
-      "Wie kommst du zur Arbeit, Markus? Mit dem Auto?"
-     ],
-     [
-      "A",
-      "Nein, mein Auto ist kaputt. Im Moment fahre ich mit dem Bus. Aber im Sommer nehme ich das Fahrrad."
-     ]
-    ],
-    "q": [
-     "Wie fährt Markus jetzt zur Arbeit?",
-     [
-      "Mit dem Bus",
-      "Mit dem Auto",
-      "Mit dem Fahrrad"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "T",
-      "Was hast du am Sonntag gemacht? Warst du wandern?"
-     ],
-     [
-      "K",
-      "Nein, das Wetter war so schlecht. Ich bin zu Hause geblieben und habe gelesen."
-     ],
-     [
-      "T",
-      "Ich habe den ganzen Tag ferngesehen."
-     ]
-    ],
-    "q": [
-     "Was hat die Frau am Sonntag gemacht?",
-     [
-      "Sie hat gelesen.",
-      "Sie ist gewandert.",
-      "Sie hat ferngesehen."
-     ]
-    ]
-   }
-  ],
-  "H4": {
-   "i": "Sie hören im Radio ein Interview mit der Taxifahrerin Petra Sommer.",
+   "i": "Sie hören im Radio ein Interview mit einer Zeitforscherin.",
    "D": [
     [
      "T",
-     "Guten Morgen, Frau Sommer! Sie fahren seit zwölf Jahren Taxi. Wie finden Sie Ihren Beruf?"
+     "Guten Morgen, liebe Hörerinnen und Hörer. Bei mir im Studio ist Doktor Carolin Eberhard. Sie erforscht, wie Menschen Zeit erleben. Frau Doktor Eberhard, warum haben wir ständig das Gefühl, zu wenig Zeit zu haben?"
     ],
     [
      "K",
-     "Guten Morgen! Ich finde ihn toll. Jeden Tag lerne ich neue Menschen kennen."
+     "Guten Morgen! Das ist tatsächlich erstaunlich, denn wir haben heute mehr Freizeit als unsere Großeltern. Das Problem ist, dass wir viel mehr Möglichkeiten haben. Wer am Abend zwischen zwanzig Angeboten wählen kann, denkt immer an die neunzehn Dinge, die er gerade verpasst."
     ],
     [
      "T",
-     "War Taxifahrerin schon immer Ihr Traumberuf?"
+     "Sie haben für eine Studie Tagebücher ausgewertet. Was haben Sie herausgefunden?"
     ],
     [
      "K",
-     "Nein, als Kind wollte ich Tierärztin werden. Später habe ich in einem Supermarkt gearbeitet. Mein Bruder ist Taxifahrer, und er hat gesagt: Das ist auch etwas für dich!"
+     "Wir haben vierhundert Personen gebeten, zwei Wochen lang jede Tätigkeit zu notieren. Am meisten hat uns überrascht, wie oft sie unterbrochen wurden, im Durchschnitt alle elf Minuten. Und meistens waren es keine anderen Menschen, sondern sie selbst: Sie haben ohne Grund aufs Handy geschaut."
     ],
     [
      "T",
-     "Arbeiten Sie auch nachts?"
+     "Und wie fühlt sich so ein Tag am Ende an?"
     ],
     [
      "K",
-     "Früher ja. Aber jetzt habe ich zwei Kinder, deshalb arbeite ich nur noch von acht bis sechzehn Uhr."
+     "Er kommt uns kurz und leer vor. Unser Gedächtnis speichert nämlich vor allem neue und besondere Erlebnisse. Viele kleine Unterbrechungen hinterlassen keine Erinnerung. Deshalb vergeht auch ein Urlaub in einem fremden Land scheinbar langsamer als eine normale Arbeitswoche, wenn man später daran denkt."
     ],
     [
      "T",
-     "Was erzählen die Fahrgäste?"
+     "Was raten Sie unseren Hörern? Einen besseren Kalender?"
     ],
     [
      "K",
-     "Alles! Manche sprechen über das Wetter, andere über ihre Probleme. Einmal hat eine alte Dame für mich gesungen."
+     "Nein, gerade nicht. Die meisten Kalender sind schon zu voll. Ich empfehle, jeden Tag eine Stunde ganz leer zu lassen. Nicht für Sport, nicht für die Familie, sondern ohne Plan. Das kostet am Anfang Mut."
     ],
     [
      "T",
-     "Und was machen Sie in Ihrer Freizeit?"
+     "Machen Sie das selbst auch so?"
     ],
     [
      "K",
-     "Auto fahre ich dann nicht! Ich gehe zu Fuß oder fahre Rad."
+     "Ich versuche es. Bei mir ist es die Stunde nach dem Mittagessen. Meine Kollegen wissen, dass sie mich dann nicht stören sollen. Früher habe ich in dieser Zeit E-Mails beantwortet, und nachmittags war ich dann müde. Heute gehe ich meistens einfach durch den Park."
     ],
     [
      "T",
-     "Vielen Dank, Frau Sommer."
+     "Und was sollten Firmen anders machen?"
+    ],
+    [
+     "K",
+     "Sie sollten weniger Sitzungen ansetzen. In einer Firma, mit der wir zusammenarbeiten, gibt es mittwochs keine einzige Besprechung mehr. Dieser Tag ist inzwischen bei allen der beliebteste der Woche."
+    ],
+    [
+     "T",
+     "Frau Doktor Eberhard, herzlichen Dank für das Gespräch."
     ]
    ],
    "Q": [
     [
-     "Frau Sommer mag ihre Arbeit.",
+     "Warum fehlt uns nach Meinung der Forscherin scheinbar die Zeit?",
+     [
+      "Weil wir aus zu vielen Angeboten wählen können",
+      "Weil wir weniger Freizeit haben als früher",
+      "Weil wir im Beruf immer mehr leisten müssen"
+     ]
+    ],
+    [
+     "Was hat Frau Eberhard in der Studie überrascht?",
+     [
+      "Die Menschen unterbrechen sich meistens selbst.",
+      "Die Menschen werden oft von Kollegen gestört.",
+      "Die Menschen telefonieren am Tag sehr lange."
+     ]
+    ],
+    [
+     "Woran erinnern wir uns besonders gut?",
+     [
+      "An ungewöhnliche Erlebnisse",
+      "An regelmäßige Tätigkeiten",
+      "An anstrengende Arbeitstage"
+     ]
+    ],
+    [
+     "Was empfiehlt Frau Eberhard?",
+     [
+      "Täglich eine Stunde ohne festen Plan",
+      "Täglich eine Stunde Bewegung an der Luft",
+      "Einen Kalender mit genauen Zeiten"
+     ]
+    ],
+    [
+     "Was macht sie selbst nach dem Mittagessen?",
+     [
+      "Sie geht meistens spazieren.",
+      "Sie beantwortet Nachrichten.",
+      "Sie spricht mit ihren Kollegen."
+     ]
+    ],
+    [
+     "Was hat eine Partnerfirma geändert?",
+     [
+      "Sie hat einen Tag ohne Sitzungen eingeführt.",
+      "Sie hat allen den Mittwoch freigegeben.",
+      "Sie hat die Dauer der Sitzungen verkürzt."
+     ]
+    ]
+   ]
+  },
+  "H3": {
+   "i": "Sie hören im Radio ein Gespräch zum Thema „Lesen Jugendliche noch Bücher?“.",
+   "s": [
+    "Moderator",
+    "Frau Thiele, Buchhändlerin",
+    "Herr Okafor, Lehrer"
+   ],
+   "D": [
+    [
+     "T",
+     "Lesen Jugendliche überhaupt noch Bücher? Darüber spreche ich heute mit Frau Thiele, die seit zwanzig Jahren eine Buchhandlung führt, und mit Herrn Okafor, Deutschlehrer an einer Gesamtschule. Ich selbst habe in der Schule übrigens nur gelesen, was ich lesen musste. Frau Thiele, ist das heute noch schlimmer?"
+    ],
+    [
+     "K",
+     "Überhaupt nicht. Zu mir kommen heute mehr junge Leute als vor zehn Jahren. Sie filmen ihre Lieblingsbücher und empfehlen sie im Internet weiter. Einen Roman, der dort beliebt ist, muss ich manchmal dreimal in der Woche nachbestellen."
+    ],
+    [
+     "A",
+     "Das freut mich, aber ich erlebe im Unterricht etwas anderes. Die Unterschiede werden immer größer. Einige Schüler lesen jede Woche ein Buch, andere haben zu Hause kein einziges. Um diese Jugendlichen mache ich mir Sorgen."
+    ],
+    [
+     "T",
+     "Liegt das nicht auch an den Büchern, die in der Schule gelesen werden? Viele davon sind über hundert Jahre alt."
+    ],
+    [
+     "A",
+     "Da haben Sie einen Punkt getroffen. In meiner Klasse dürfen die Schüler deshalb jedes zweite Buch selbst aussuchen. Letztes Jahr haben sie sich für einen Comic entschieden, und wir hatten die besten Diskussionen seit Langem."
+    ],
+    [
+     "K",
+     "Comics finde ich großartig. Viele Eltern sagen in meinem Laden zu ihrem Kind: Nimm doch lieber ein richtiges Buch! Das ärgert mich jedes Mal. Wer mit Freude Comics liest, greift später auch zum Roman."
+    ],
+    [
+     "A",
+     "Bei manchen ist das so. Ganz so optimistisch bin ich allerdings nicht. Lange Texte muss man üben, das kommt nicht von allein."
+    ],
+    [
+     "T",
+     "Und das Handy? Ist es nicht der größte Feind des Buches?"
+    ],
+    [
+     "K",
+     "Ich sehe das nicht so. Dieselben Geräte, vor denen alle warnen, bringen mir ja die Kunden in den Laden."
+    ],
+    [
+     "A",
+     "In der Schule wünsche ich mir trotzdem klare Regeln. Bei uns bleiben die Telefone seit einem Jahr im Schrank, und auf dem Pausenhof sehe ich wieder Kinder mit einem Buch in der Hand."
+    ],
+    [
+     "T",
+     "Das hätte ich nicht erwartet. Vielen Dank Ihnen beiden!"
+    ]
+   ],
+   "Q": [
+    [
+     "Junge Leute machen im Internet Werbung für Bücher.",
      1
     ],
     [
-     "Als Kind hatte sie einen anderen Berufswunsch.",
-     1
+     "Manche Kinder wachsen ganz ohne Bücher auf.",
+     2
     ],
     [
-     "Ihr Bruder hat denselben Beruf.",
-     1
-    ],
-    [
-     "Sie arbeitet heute oft in der Nacht.",
+     "Die Bücher im Unterricht sind teilweise zu alt.",
      0
     ],
     [
-     "In der Freizeit fährt sie gern Auto.",
-     0
+     "Eltern sollten Comics nicht schlechtmachen.",
+     1
+    ],
+    [
+     "Das Lesen langer Texte braucht Training.",
+     2
+    ],
+    [
+     "Ein Handyverbot hatte eine positive Wirkung.",
+     2
+    ]
+   ]
+  },
+  "H4": {
+   "i": "Sie hören einen Vortrag über das Aufschieben von Aufgaben.",
+   "D": [
+    [
+     "E",
+     "Meine sehr verehrten Damen und Herren, herzlich willkommen zu unserem Vortragsabend an der Volkshochschule. Mein Name ist Eva Lindner, ich bin Psychologin und berate seit fünfzehn Jahren Studierende. Heute geht es um ein Thema, das fast jeder kennt: das Aufschieben von wichtigen Aufgaben."
+    ],
+    [
+     "E",
+     "Zuerst möchte ich mit einem Vorurteil aufräumen. Menschen, die etwas aufschieben, sind nicht faul. Im Gegenteil: Sie putzen die Fenster, sortieren ihre Bücher oder backen einen Kuchen. Sie tun sehr viel, nur eben nicht das, was sie eigentlich tun müssten."
+    ],
+    [
+     "E",
+     "Warum ist das so? Meistens steckt ein unangenehmes Gefühl dahinter. Man hat Angst, die Aufgabe nicht gut genug zu erledigen. Besonders häufig betrifft das Menschen, die sehr hohe Ansprüche an sich selbst haben. Solange man nicht anfängt, kann man auch nicht scheitern."
+    ],
+    [
+     "E",
+     "Ein Beispiel aus meiner Beratung: Ein Student hatte alle Prüfungen mit sehr guten Noten bestanden. Nur seine Abschlussarbeit hatte er seit zwei Jahren nicht begonnen. Als wir die Arbeit in ganz kleine Schritte zerlegt haben, ging es plötzlich. Der erste Schritt war, eine Datei anzulegen und ihr einen Namen zu geben. Das dauerte eine Minute."
+    ],
+    [
+     "E",
+     "Damit bin ich schon bei meinem wichtigsten Rat. Nehmen Sie sich vor, nur fünf Minuten zu arbeiten. Danach dürfen Sie aufhören. Sie werden sehen: In den meisten Fällen machen Sie weiter, denn das Anfangen ist der schwerste Teil."
+    ],
+    [
+     "E",
+     "Weniger hilfreich sind dagegen lange Listen. Wer morgens zwanzig Punkte aufschreibt, ist abends enttäuscht, weil er nur acht geschafft hat. Schreiben Sie höchstens drei Aufgaben auf, und beginnen Sie mit der unangenehmsten."
+    ],
+    [
+     "E",
+     "Und wenn es doch einmal nicht klappt? Dann seien Sie nicht zu streng mit sich. Untersuchungen haben gezeigt, dass Studierende, die sich das Aufschieben verzeihen, vor der nächsten Prüfung früher mit dem Lernen beginnen. Schlechtes Gewissen lähmt, Verständnis hilft."
+    ],
+    [
+     "E",
+     "Zum Schluss noch ein Hinweis: Wenn das Aufschieben Ihr Leben stark belastet, holen Sie sich Unterstützung. An vielen Universitäten ist die Beratung kostenlos. Im Anschluss an den Vortrag beantworte ich gern Ihre Fragen. Eine Zusammenfassung liegt am Ausgang für Sie bereit. Vielen Dank."
+    ]
+   ],
+   "Q": [
+    [
+     "Wen berät Frau Lindner beruflich?",
+     [
+      "Menschen, die studieren",
+      "Lehrkräfte an Volkshochschulen",
+      "Führungskräfte in Unternehmen"
+     ]
+    ],
+    [
+     "Was sagt sie über Menschen, die Aufgaben aufschieben?",
+     [
+      "Sie beschäftigen sich mit anderen Dingen.",
+      "Sie arbeiten grundsätzlich nicht gern.",
+      "Sie bemerken ihr Verhalten meistens nicht."
+     ]
+    ],
+    [
+     "Wer schiebt besonders oft etwas auf?",
+     [
+      "Menschen, die von sich selbst viel erwarten",
+      "Menschen, die wenig Erfahrung haben",
+      "Menschen, die viele Aufgaben gleichzeitig haben"
+     ]
+    ],
+    [
+     "Was war das Problem des Studenten?",
+     [
+      "Er hatte mit der Abschlussarbeit nicht angefangen.",
+      "Er hatte in den Prüfungen schlechte Noten.",
+      "Er hatte seine Datei aus Versehen gelöscht."
+     ]
+    ],
+    [
+     "Was ist der wichtigste Rat von Frau Lindner?",
+     [
+      "Man soll sich zuerst nur eine kurze Zeit vornehmen.",
+      "Man soll nach fünf Minuten immer eine Pause machen.",
+      "Man soll die Aufgaben mit anderen gemeinsam lösen."
+     ]
+    ],
+    [
+     "Was sagt sie über lange Aufgabenlisten?",
+     [
+      "Sie führen am Abend zu Unzufriedenheit.",
+      "Sie helfen besonders am frühen Morgen.",
+      "Sie sollten mindestens acht Punkte haben."
+     ]
+    ],
+    [
+     "Was haben Untersuchungen gezeigt?",
+     [
+      "Wer sich verzeiht, fängt beim nächsten Mal früher an.",
+      "Wer ein schlechtes Gewissen hat, lernt mehr.",
+      "Wer streng mit sich ist, bekommt bessere Noten."
+     ]
+    ],
+    [
+     "Was bekommen die Zuhörer am Ausgang?",
+     [
+      "Den Inhalt des Vortrags in Kurzform",
+      "Die Adressen der Beratungsstellen",
+      "Einen Termin für ein Gespräch"
+     ]
     ]
    ]
   },
   "S1": {
-   "i": "Sie sind heute Abend mit Ihrem Freund Jonas verabredet, aber Sie können nicht kommen. Schreiben Sie ihm eine SMS.",
+   "t": "Immer erreichbar?",
+   "i": "Sie schreiben einen Forumsbeitrag zum Thema „Ständige Erreichbarkeit“.",
    "p": [
-    "Entschuldigen Sie sich.",
-    "Schreiben Sie, warum Sie nicht kommen können.",
-    "Machen Sie einen neuen Vorschlag."
+    "Äußern Sie Ihre Meinung dazu, dass viele Menschen Tag und Nacht erreichbar sind.",
+    "Nennen Sie Gründe, warum viele ihr Handy nie ausschalten.",
+    "Nennen Sie andere Möglichkeiten, mit Nachrichten umzugehen.",
+    "Nennen Sie Vorteile dieser Möglichkeiten."
    ],
-   "m": "Hallo Jonas, es tut mir leid, aber ich kann heute Abend nicht kommen. Ich muss länger arbeiten. Hast du morgen um 19 Uhr Zeit? Liebe Grüße, …"
+   "m": "Heutzutage sind viele Menschen rund um die Uhr erreichbar. Meiner Meinung nach ist das eine problematische Entwicklung, obwohl das Handy unseren Alltag natürlich erleichtert.\n\nEin wichtiger Grund für dieses Verhalten ist die Angst, etwas zu verpassen. Viele Beschäftigte glauben außerdem, dass ihr Chef sofort eine Antwort erwartet. Deshalb lesen sie sogar im Urlaub ihre E-Mails. Früher hingegen war man nach Feierabend einfach nicht zu sprechen, und trotzdem funktionierte die Arbeit.\n\nEs gibt jedoch andere Möglichkeiten. Man könnte zum Beispiel nur dreimal am Tag Nachrichten beantworten und das Handy ab acht Uhr abends ausschalten. Auch Firmen könnten festlegen, dass am Wochenende keine E-Mails verschickt werden.\n\nDas hätte viele Vorteile: Man könnte sich besser konzentrieren, würde ruhiger schlafen und hätte mehr Zeit für Familie und Freunde. Ich selbst habe es ausprobiert und fühle mich seitdem viel entspannter.\n\nZusammenfassend bin ich davon überzeugt, dass niemand immer erreichbar sein muss. Wer sein Handy bewusst nutzt, gewinnt Zeit und Lebensqualität."
   },
   "S2": {
-   "i": "Ihre neue Kollegin, Frau Berg, möchte Sie kennenlernen und hat Ihnen geschrieben. Antworten Sie ihr mit einer E-Mail.",
+   "i": "Sie besuchen nach der Arbeit einen Deutschkurs. Wegen eines Projekts in Ihrer Firma können Sie drei Wochen lang erst eine Stunde später kommen. Schreiben Sie eine Nachricht an Ihre Kursleiterin, Frau Behrens.",
    "p": [
-    "Bedanken Sie sich für die E-Mail.",
-    "Erzählen Sie etwas von sich (Beruf, Hobbys).",
-    "Schlagen Sie ein Treffen in der Mittagspause vor."
+    "Zeigen Sie Verständnis dafür, dass Pünktlichkeit im Kurs wichtig ist.",
+    "Beschreiben Sie Ihre Situation.",
+    "Machen Sie einen Vorschlag, wie Sie den Stoff nachholen können.",
+    "Bitten Sie um eine Antwort."
    ],
-   "m": "Liebe Frau Berg,\nvielen Dank für Ihre nette E-Mail. Ich arbeite seit drei Jahren hier und bin Informatiker von Beruf. In meiner Freizeit spiele ich Fußball und koche gern. Wollen wir am Mittwoch zusammen in der Kantine essen?\nViele Grüße\n…"
+   "m": "Sehr geehrte Frau Behrens,\n\nich weiß, dass Pünktlichkeit in Ihrem Kurs sehr wichtig ist, weil verspätete Teilnehmer den Unterricht stören. Leider habe ich im Moment ein Problem.\n\nMeine Firma hat ein dringendes Projekt übernommen. Deshalb muss ich in den nächsten drei Wochen bis achtzehn Uhr arbeiten und könnte erst eine Stunde nach Kursbeginn da sein.\n\nTrotzdem möchte ich auf keinen Fall den Anschluss verlieren. Wäre es möglich, dass Sie mir die Aufgaben der ersten Stunde per E-Mail schicken? Ich würde sie am Wochenende bearbeiten und Ihnen montags abgeben. Eine andere Teilnehmerin hat mir außerdem angeboten, mir ihre Notizen zu geben.\n\nÜber eine kurze Antwort würde ich mich sehr freuen.\n\nMit freundlichen Grüßen\n[Ihr Name]"
   },
   "P1": [
-   "Beruf?",
-   "Hobby?",
-   "Wochenende?",
-   "Familie?"
+   [
+    "Lesen: gedruckt oder digital",
+    [
+     "Beschreiben Sie mehrere Formen (zum Beispiel gedrucktes Buch, E-Book, Hörbuch).",
+     "Beschreiben Sie eine Form genauer.",
+     "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+    ]
+   ],
+   [
+    "Zeit sparen im Alltag",
+    [
+     "Beschreiben Sie mehrere Möglichkeiten (zum Beispiel Planung, Lieferdienste, Aufgaben teilen).",
+     "Beschreiben Sie eine Möglichkeit genauer.",
+     "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+    ]
+   ]
   ],
   "P2": {
-   "q": "Was machen Sie in Ihrer Freizeit?",
+   "q": "Sollte der Unterricht in Schulen erst um neun Uhr beginnen?",
    "p": [
-    "Mit wem?",
-    "Wann?",
-    "Sport?",
-    "Zu Hause?"
-   ]
-  },
-  "P3": {
-   "i": "Sie möchten am Samstag zusammen Sport machen. Finden Sie einen Termin.",
-   "A": [
-    [
-     "9–11 Uhr",
-     "Wohnung putzen"
-    ],
-    [
-     "12–13 Uhr",
-     "mit Oma essen"
-    ],
-    [
-     "17–19 Uhr",
-     "Geburtstag von Tim"
-    ]
-   ],
-   "B": [
-    [
-     "8–10 Uhr",
-     "arbeiten"
-    ],
-    [
-     "11–13 Uhr",
-     "einkaufen"
-    ],
-    [
-     "14–15 Uhr",
-     "Friseur"
-    ]
-   ],
-   "r": "Zum Beispiel um 15 Uhr: Dann haben beide Zeit bis 17 Uhr."
-  },
-  "M": {
-   "q": [
-    [
-     "Was sind Sie von Beruf?",
-     "Ich bin Verkäuferin und arbeite in einem Supermarkt."
-    ],
-    [
-     "Was ist Ihr Hobby?",
-     "Ich koche gern, und zweimal in der Woche spiele ich Tennis."
-    ],
-    [
-     "Was haben Sie am letzten Wochenende gemacht?",
-     "Ich habe meine Eltern besucht. Wir haben zusammen gegessen."
-    ],
-    [
-     "Haben Sie eine große Familie?",
-     "Ja, ich habe drei Brüder und viele Cousinen."
-    ]
-   ],
-   "t": "In meiner Freizeit mache ich viele verschiedene Dinge. Am liebsten treibe ich Sport. Jeden Montag und Mittwoch spiele ich mit meinen Freunden Fußball. Wir treffen uns um sieben Uhr abends im Park. Danach trinken wir oft noch einen Tee zusammen. Am Freitag habe ich frei. Dann schlafe ich lange und frühstücke mit meiner Familie. Zu Hause lese ich gern oder höre Musik. Am letzten Wochenende bin ich mit meinem Bruder ans Meer gefahren. Das Wetter war schön, und wir hatten viel Spaß.",
-   "d": [
-    "Hallo! Wollen wir am Samstag zusammen Sport machen? Kannst du um 11 Uhr?",
-    "Nein, leider nicht. Da muss ich einkaufen. Hast du um 13 Uhr Zeit?",
-    "Ja, aber wie lange kannst du?",
-    "Nur eine Stunde. Um 14 Uhr muss ich zum Friseur.",
-    "Das ist zu kurz. Und um 15 Uhr?",
-    "Das passt gut! Dann bin ich beim Friseur fertig.",
-    "Super, aber um 17 Uhr muss ich zu Tims Geburtstag.",
-    "Kein Problem. Dann treffen wir uns um 15 Uhr im Park. Bis Samstag!"
+    "Konzentration der Schülerinnen und Schüler",
+    "Arbeitszeiten der Eltern",
+    "Freizeit am Nachmittag",
+    "Situation in Ihrem Heimatland"
    ]
   }
  },
  {
   "n": 2,
-  "t": "Ausflugsziele",
-  "s": "Orte, Landschaften, Tiere",
+  "t": "Berufliche Tätigkeiten",
   "G": [
    [
-    "Der Zug ist ___ als der Bus.",
+    "Weil eine Kollegin krank war, ___ ich gestern bis zwanzig Uhr arbeiten.",
     [
-     "schneller",
-     "schnell",
-     "am schnellsten",
-     "mehr schnell"
+     "musste",
+     "müsste",
+     "gemusst",
+     "muss"
     ],
-    "Komparativ: schnell – schneller + als"
+    "Präteritum von müssen: ich musste (ohne Umlaut)."
    ],
    [
-    "Im Sommer sind die Tage ___ als im Winter.",
+    "Der Techniker hat den Fehler leider nicht ___.",
     [
-     "länger",
-     "langer",
-     "langsam",
-     "am längsten"
+     "finden können",
+     "gefunden können",
+     "finden gekonnt",
+     "können finden"
     ],
-    "lang – länger – am längsten (mit Umlaut)"
+    "Perfekt der Modalverben mit zweitem Verb: haben + Infinitiv + Infinitiv."
    ],
    [
-    "Von allen Museen gefällt mir das Technikmuseum ___.",
+    "Ich habe die Aufgabe nicht erledigt, weil ich sie nicht ___.",
     [
-     "am besten",
-     "besser",
-     "am gutesten",
-     "gut"
+     "gekonnt habe",
+     "können habe",
+     "habe gekonnt",
+     "gekonnt bin"
     ],
-    "gut – besser – am besten"
+    "Ohne zweites Verb steht das Partizip gekonnt; im Nebensatz steht habe am Ende."
    ],
    [
-    "Ich wandere gern, aber noch ___ fahre ich Rad.",
+    "Wenn ich mehr Berufserfahrung ___, würde ich mich um die Stelle bewerben.",
     [
-     "lieber",
-     "gerner",
-     "am liebsten",
-     "mehr"
+     "hätte",
+     "habe",
+     "wäre",
+     "hatte"
     ],
-    "gern – lieber – am liebsten"
+    "Irrealer Wunsch in der Gegenwart: Konjunktiv II von haben."
    ],
    [
-    "Die Zugspitze ist der ___ Berg in Deutschland.",
+    "An deiner Stelle ___ ich mit der Personalabteilung sprechen.",
     [
-     "höchste",
-     "höher",
-     "am höchsten",
-     "hochste"
+     "würde",
+     "wäre",
+     "hätte",
+     "wurde"
     ],
-    "Superlativ vor dem Nomen: der höchste Berg"
+    "Ratschlag: würde + Infinitiv"
    ],
    [
-    "Hamburg ist nicht so groß ___ Berlin.",
+    "Wenn wir früher angefangen ___, wären wir jetzt schon fertig.",
     [
-     "wie",
-     "als",
-     "so",
-     "dass"
+     "hätten",
+     "wären",
+     "haben",
+     "würden"
     ],
-    "so + Adjektiv + wie"
+    "Konjunktiv II der Vergangenheit: hätte + Partizip II. anfangen bildet das Perfekt mit haben."
    ],
    [
-    "Dresden gefällt mir besser ___ Leipzig.",
+    "Wenn Herr Maurer pünktlich gekommen ___, hätte die Sitzung um neun beginnen können.",
     [
-     "als",
-     "wie",
-     "so",
-     "denn"
+     "wäre",
+     "hätte",
+     "würde",
+     "war"
     ],
-    "Komparativ + als"
+    "Konjunktiv II der Vergangenheit: kommen bildet das Perfekt mit sein, also wäre."
    ],
    [
-    "Das ist das Schloss ___ Königs.",
+    "Der Bericht ist voller Fehler. Du ___ ihn vorher noch einmal lesen ___.",
     [
-     "des",
-     "der",
-     "dem",
-     "den"
+     "hättest … sollen",
+     "hättest … gesollt",
+     "wärst … sollen",
+     "würdest … gesollt"
     ],
-    "Genitiv maskulin: der König – des Königs"
+    "Kritik an der Vergangenheit: hätte + Infinitiv + sollen"
    ],
    [
-    "Die Türme ___ Kirche sind sehr alt.",
+    "Die Besprechung wurde verschoben, ___ der Abteilungsleiter auf Dienstreise war.",
     [
-     "der",
-     "die",
-     "des",
-     "den"
+     "weil",
+     "denn",
+     "deshalb",
+     "wegen"
     ],
-    "Genitiv feminin: die Kirche – der Kirche"
+    "weil leitet einen Nebensatz ein, das Verb steht am Ende."
    ],
    [
-    "Am Sonntag fahren wir ___ die Berge.",
+    "Frau Vogel kommt heute nicht ins Büro, ___ sie arbeitet von zu Hause.",
     [
-     "in",
-     "nach",
-     "zu",
+     "denn",
+     "weil",
+     "da",
+     "deshalb"
+    ],
+    "Nach denn steht ein Hauptsatz, das Verb bleibt auf Position 2."
+   ],
+   [
+    "Der Kunde war mit dem Service unzufrieden. ___ hat er sich schriftlich beschwert.",
+    [
+     "Deshalb",
+     "Weil",
+     "Denn",
+     "Da"
+    ],
+    "deshalb steht auf Position 1, danach folgt das Verb."
+   ],
+   [
+    "___ eines Streiks konnten viele Beschäftigte nicht zur Arbeit fahren.",
+    [
+     "Wegen",
+     "Weil",
+     "Deswegen",
+     "Da"
+    ],
+    "wegen + Genitiv"
+   ],
+   [
+    "Er hat seinen Fehler ___ Angst vor einer Kündigung verschwiegen.",
+    [
+     "aus",
+     "vor",
+     "von",
+     "bei"
+    ],
+    "aus + Gefühl nennt den Grund für eine bewusste Handlung."
+   ],
+   [
+    "Als die Praktikantin die Zusage bekam, weinte sie ___ Freude.",
+    [
+     "vor",
+     "aus",
+     "von",
+     "mit"
+    ],
+    "vor + Gefühl bei einer Reaktion des Körpers, die man nicht steuert"
+   ],
+   [
+    "Ich möchte mich ___ die Stelle als Buchhalterin bewerben.",
+    [
+     "um",
+     "für",
+     "an",
      "auf"
     ],
-    "Wohin? in die Berge (Akkusativ)"
-   ],
-   [
-    "Im Juli fliegen meine Eltern ___ Österreich.",
-    [
-     "nach",
-     "in",
-     "zu",
-     "an"
-    ],
-    "Länder ohne Artikel: nach"
-   ],
-   [
-    "Im Urlaub liegen wir jeden Tag ___ Strand.",
-    [
-     "am",
-     "im",
-     "an den",
-     "zum"
-    ],
-    "Wo? am Strand (Dativ)"
-   ],
-   [
-    "Die Kinder gehen heute mit der Klasse ___ Zoo.",
-    [
-     "in den",
-     "in dem",
-     "im",
-     "nach"
-    ],
-    "Wohin? in + Akkusativ: in den Zoo"
-   ],
-   [
-    "Das Restaurant liegt genau in der Mitte, ___ der Bank und der Post.",
-    [
-     "zwischen",
-     "neben",
-     "gegenüber",
-     "hinter"
-    ],
-    "zwischen + Dativ: zwei Orte, in der Mitte"
-   ],
-   [
-    "Gehen Sie hier geradeaus und dann ___ links.",
-    [
-     "nach",
-     "in",
-     "zu",
-     "auf"
-    ],
-    "Richtung: nach links, nach rechts"
+    "sich bewerben um + Akkusativ"
    ]
   ],
   "L1": {
-   "h": "Eine Nacht im Baumhaus",
-   "x": [
-    "Hotels gibt es viele, aber das Hotel von Familie Reuter im Schwarzwald ist anders. Hier schläft man in Baumhäusern, acht Meter über dem Boden. Vor sechs Jahren hat Martin Reuter das erste Haus für seine Kinder gebaut. Nachbarn und Freunde wollten auch dort schlafen. So hatte er die Idee für das Hotel.",
-    "Heute gibt es sieben Häuser. Jedes ist nur zwanzig Quadratmeter groß und hat ein Bett, einen Tisch und eine kleine Toilette. Die Dusche ist unten in einem anderen Haus. Fernseher und Internet gibt es nicht. „Unsere Gäste sollen den Wald hören“, sagt Frau Reuter.",
-    "Am Morgen kommt das Frühstück in einem Korb nach oben. Tagsüber kann man wandern, Rad fahren oder im See schwimmen. Eine Nacht kostet 95 Euro für zwei Personen. Im Sommer muss man das Zimmer sehr früh reservieren. Im Winter ist das Hotel geschlossen, weil es zu kalt ist."
+   "i": "Sie lesen in einem Forum, wie Menschen über ihren Beruf denken.",
+   "P": [
+    [
+     "Edith",
+     "Nach dem Abitur haben mir alle geraten zu studieren. Ich habe stattdessen eine Ausbildung zur Tischlerin gemacht, und meine Eltern waren zunächst enttäuscht. Heute führe ich eine Werkstatt mit fünf Angestellten. Am schönsten ist für mich, dass ich abends sehe, was ich geschafft habe. Körperlich ist die Arbeit allerdings hart, mein Rücken macht mir manchmal Probleme. Trotzdem würde ich mich jederzeit wieder so entscheiden."
+    ],
+    [
+     "Farid",
+     "Ich arbeite in einer Bank und verdiene gut, aber ehrlich gesagt langweile ich mich. Die Aufgaben sind seit Jahren dieselben. Eine Kündigung kommt für mich zurzeit nicht infrage, denn wir haben gerade ein Haus gekauft. Deshalb hole ich mir die Freude woanders: Zweimal pro Woche gebe ich Kindern kostenlos Nachhilfe in Mathematik. Dort habe ich das Gefühl, wirklich gebraucht zu werden."
+    ],
+    [
+     "Gesine",
+     "Mit zweiundfünfzig habe ich noch einmal ganz neu angefangen. Die Firma, in der ich als Sekretärin gearbeitet hatte, musste schließen. Zuerst war ich verzweifelt, dann habe ich eine Umschulung zur Altenpflegerin gemacht. In der Klasse war ich mit Abstand die Älteste. Heute verdiene ich etwas weniger als früher, aber ich gehe lieber zur Arbeit. Meine Lebenserfahrung hilft mir bei den Gesprächen mit den Bewohnern sehr."
+    ],
+    [
+     "Henrik",
+     "Mein Traum war immer, mein eigener Chef zu sein. Vor vier Jahren habe ich mit einem Freund ein kleines Café eröffnet. Im ersten Jahr haben wir kaum etwas verdient und uns oft gestritten, vor allem über Geld. Inzwischen läuft das Geschäft, doch Urlaub kenne ich fast nur noch aus Erzählungen. Wer sich selbstständig machen möchte, sollte unbedingt genug Geld gespart haben. Das haben wir damals unterschätzt."
+    ]
    ],
    "Q": [
     [
-     "Für wen war das erste Baumhaus?",
-     [
-      "Für die Kinder der Familie",
-      "Für die Nachbarn",
-      "Für Hotelgäste"
-     ]
+     "Wer engagiert sich neben dem Beruf für andere?",
+     1
     ],
     [
-     "Was gibt es in jedem Haus?",
-     [
-      "Eine Toilette",
-      "Eine Dusche",
-      "Einen Fernseher"
-     ]
+     "Wer hat erst in höherem Alter den Beruf gewechselt?",
+     2
     ],
     [
-     "Was sagt Frau Reuter?",
-     [
-      "Die Gäste sollen die Natur genießen.",
-      "Die Gäste sollen leise sein.",
-      "Die Gäste brauchen Internet."
-     ]
+     "Wer hat gegen den Wunsch der Familie gehandelt?",
+     0
     ],
     [
-     "Wo frühstückt man?",
-     [
-      "Im Baumhaus",
-      "Am See",
-      "In einem Restaurant"
-     ]
+     "Wer hatte Konflikte mit einem Geschäftspartner?",
+     3
     ],
     [
-     "Wann kann man dort nicht schlafen?",
-     [
-      "Im Winter",
-      "Im Sommer",
-      "Am Wochenende"
-     ]
+     "Wer freut sich darüber, das Ergebnis der Arbeit direkt zu sehen?",
+     0
+    ],
+    [
+     "Wer bleibt aus finanziellen Gründen in seinem Beruf?",
+     1
+    ],
+    [
+     "Wer findet, dass man vor einer Firmengründung Geld zurücklegen sollte?",
+     3
+    ],
+    [
+     "Wer hat unfreiwillig seine Stelle verloren?",
+     2
+    ],
+    [
+     "Wer hat fast nie frei?",
+     3
     ]
    ]
   },
   "L2": {
-   "h": "Naturkundemuseum",
-   "b": [
-    [
-     "4. Stock",
-     "Dachterrasse mit Blick über die Stadt, Restaurant"
-    ],
-    [
-     "3. Stock",
-     "Vögel und Insekten, Filmsaal"
-    ],
-    [
-     "2. Stock",
-     "Tiere aus Afrika und Asien"
-    ],
-    [
-     "1. Stock",
-     "Fische und Meerestiere, Spielzimmer für Kinder"
-    ],
-    [
-     "Erdgeschoss",
-     "Kasse, Information, Museumsladen"
-    ]
+   "h": "Die Probezeit für beide Seiten",
+   "x": [
+    "Ein Tag im neuen Betrieb, bevor der Vertrag unterschrieben wird: Immer mehr Firmen laden Bewerberinnen und Bewerber zum Probearbeiten ein. {1} Man lernt die Kolleginnen kennen, sieht den Arbeitsplatz und bekommt eine kleine Aufgabe.",
+    "Für die Unternehmen liegt der Vorteil auf der Hand. {2} Ob jemand freundlich mit Kunden umgeht oder unter Druck ruhig bleibt, zeigt sich erst in der Praxis.",
+    "Aber auch die Bewerber profitieren. {3} Sie hatte bereits zwei Zusagen und konnte sich nicht entscheiden. Beim Probearbeiten merkte sie, dass in einem der Büros niemand miteinander sprach. {4}",
+    "Allerdings gibt es auch Kritik. Manche Betriebe lassen Bewerber tagelang ohne Bezahlung arbeiten. {5} Wer dagegen wie ein normaler Angestellter eingesetzt wird, hat in der Regel Anspruch auf Lohn.",
+    "Fachleute raten deshalb, vorher alles Wichtige zu klären. {6} So lassen sich Missverständnisse vermeiden, und beide Seiten können sich auf das Wesentliche konzentrieren: herauszufinden, ob sie zueinander passen."
    ],
-   "Q": [
-    [
-     "Sie möchten einen Film über Bienen sehen.",
-     "1. Stock",
-     "3. Stock",
-     1
-    ],
-    [
-     "Sie wollen Postkarten kaufen.",
-     "2. Stock",
-     "4. Stock",
-     2
-    ],
-    [
-     "Ihre Tochter möchte Elefanten sehen.",
-     "2. Stock",
-     "3. Stock",
-     0
-    ],
-    [
-     "Sie haben Hunger und möchten etwas essen.",
-     "Erdgeschoss",
-     "1. Stock",
-     2
-    ],
-    [
-     "Sie interessieren sich für das Leben im Meer.",
-     "1. Stock",
-     "2. Stock",
-     0
-    ]
+   "S": [
+    "Dabei geht es um mehr als um ein normales Vorstellungsgespräch.",
+    "In einem Lebenslauf stehen nämlich nur Noten und Abschlüsse.",
+    "Das bestätigt die 28-jährige Grafikerin Pia Wendt.",
+    "Daraufhin entschied sie sich für die andere Firma.",
+    "Erlaubt ist unbezahltes Probearbeiten aber nur, wenn es beim kurzen Kennenlernen bleibt.",
+    "Dazu gehören die Dauer, die Aufgaben und die Frage der Bezahlung.",
+    "Seitdem schreibt sie keine Bewerbungen mehr mit der Hand.",
+    "Die Fahrt zur Arbeit dauert im Durchschnitt eine halbe Stunde."
    ]
   },
   "L3": {
-   "b": "Unser Ausflug nach Salzburg",
+   "h": "Chef auf Zeit",
    "x": [
-    "Hallo Tobias,",
-    "am Wochenende war ich mit meiner Schwester in Salzburg. Wir sind mit dem Zug gefahren, das war billiger als mit dem Auto. Am Samstag hat es leider geregnet. Deshalb sind wir nicht auf die Festung gegangen, sondern ins Museum. Danach haben wir in einem kleinen Café den besten Kuchen gegessen!",
-    "Am Sonntag war das Wetter besser. Wir haben eine Schifffahrt gemacht und die Altstadt fotografiert. Am schönsten war der Blick vom Berg auf die Stadt. Unser Hotel war sauber, aber das Zimmer war sehr klein.",
-    "Im Herbst möchte ich noch einmal hinfahren und die Festung besichtigen. Hast du Lust? Du interessierst dich doch für alte Gebäude. Schreib mir bitte bis Freitag, dann kann ich billige Fahrkarten kaufen.",
-    "Viele Grüße",
-    "Nico"
+    "In der Möbelfabrik Brandner in der Nähe von Bielefeld wechselt die Führung jedes Jahr im Januar. Dann wählen die 85 Beschäftigten aus ihren eigenen Reihen drei Personen, die für zwölf Monate die Abteilungen leiten. Danach kehren diese an ihren alten Arbeitsplatz zurück.",
+    "Die Idee stammt von Ruth Brandner, die den Betrieb vor acht Jahren von ihrem Vater geerbt hat. „Bei uns wollte niemand mehr Führungskraft werden“, erzählt sie. Dreimal hatte sie eine Stelle ausgeschrieben, dreimal meldete sich kein einziger Mitarbeiter. In Gesprächen erfuhr sie, dass viele die Verantwortung nicht grundsätzlich ablehnten. Sie fürchteten vielmehr, nie wieder in ihren eigentlichen Beruf zurückzukönnen.",
+    "Mit der Begrenzung auf ein Jahr änderte sich das. Im ersten Durchgang gab es elf Kandidaten. Wer gewählt wird, bekommt eine Schulung und monatlich 300 Euro zusätzlich. Eine von ihnen war die Polsterin Mirela Stanić. „Vorher habe ich oft über die Chefs geschimpft“, gibt sie zu. „Jetzt weiß ich, wie schwer es ist, es allen recht zu machen.“ Besonders unangenehm sei es gewesen, Kollegen zu kritisieren, mit denen sie seit Jahren befreundet war.",
+    "Unproblematisch ist das Modell nicht. Größere Projekte dauern länger als ein Jahr, und mit jedem Wechsel geht Wissen verloren. Seit zwei Jahren arbeiten deshalb die alten und die neuen Leiter den ganzen Dezember zusammen. Auch einige Kunden waren anfangs irritiert, weil sie ständig neue Ansprechpartner hatten. Für sie ist nun dauerhaft Ruth Brandner selbst zuständig.",
+    "Der Arbeitssoziologe Jens Overbeck hält den Versuch für interessant, warnt jedoch vor zu großen Erwartungen. In kleinen Betrieben, in denen sich alle kennen, könne so etwas gelingen. In einem Konzern mit Tausenden Angestellten seien die Aufgaben der Führungskräfte zu komplex. Brandner stört das nicht. Ihr sei wichtig, dass die Stimmung im Betrieb stimme. Gekündigt hat in den letzten drei Jahren nur eine Person, und die ist in Rente gegangen."
    ],
    "Q": [
     [
-     "Nico und seine Schwester sind",
+     "Wie werden in der Fabrik Führungskräfte bestimmt?",
      [
-      "mit dem Zug gefahren.",
-      "mit dem Auto gefahren.",
-      "mit dem Schiff gefahren."
+      "Die Belegschaft wählt sie aus dem Kollegenkreis.",
+      "Frau Brandner sucht sie persönlich aus.",
+      "Sie bewerben sich von außerhalb der Firma."
      ]
     ],
     [
-     "Am Samstag waren sie",
+     "Warum wollte früher niemand eine Abteilung leiten?",
      [
-      "im Museum.",
-      "auf der Festung.",
-      "auf einem Berg."
+      "Man hatte Angst, den alten Beruf dauerhaft aufzugeben.",
+      "Man fand das zusätzliche Gehalt viel zu niedrig.",
+      "Man wollte grundsätzlich keine Verantwortung tragen."
      ]
     ],
     [
-     "Das Hotelzimmer war",
+     "Was hat Mirela Stanić durch ihre Aufgabe gelernt?",
      [
-      "nicht groß.",
-      "nicht sauber.",
-      "sehr teuer."
+      "Sie hat mehr Verständnis für Vorgesetzte.",
+      "Sie kann besser mit Kunden umgehen.",
+      "Sie möchte in Zukunft immer führen."
      ]
     ],
     [
-     "Nico möchte im Herbst",
+     "Was wurde eingeführt, damit weniger Wissen verloren geht?",
      [
-      "die Festung sehen.",
-      "ein Café öffnen.",
-      "seine Schwester besuchen."
+      "Eine gemeinsame Übergangszeit von einem Monat",
+      "Eine längere Schulung vor dem ersten Arbeitstag",
+      "Eine Verlängerung der Amtszeit auf zwei Jahre"
      ]
     ],
     [
-     "Tobias soll",
+     "Was gilt heute für den Kontakt mit Kunden?",
      [
-      "bald antworten.",
-      "Fahrkarten kaufen.",
-      "ein Hotel suchen."
+      "Die Kunden haben immer dieselbe Ansprechpartnerin.",
+      "Die Kunden wählen ihre Ansprechpartner selbst.",
+      "Die Kunden bekommen jedes Jahr einen Brief."
+     ]
+    ],
+    [
+     "Was meint Jens Overbeck?",
+     [
+      "Das Modell eignet sich eher für kleinere Firmen.",
+      "Das Modell sollte in Konzernen getestet werden.",
+      "Das Modell verschlechtert die Stimmung im Betrieb."
      ]
     ]
    ]
   },
   "L4": {
-   "i": "Sechs Personen planen einen Ausflug und suchen Informationen im Internet.",
-   "A": [
-    [
-     "www.schloss-hohenfels.de",
-     "Besuchen Sie unser Schloss aus dem 16. Jahrhundert! Führungen täglich um 11 und 15 Uhr."
-    ],
-    [
-     "www.radtour-elbe.de",
-     "Fahren Sie mit uns an der Elbe! Wir vermieten Fahrräder und geben Ihnen eine Karte."
-    ],
-    [
-     "www.tierpark-sonne.de",
-     "Über 200 Tiere, großer Spielplatz. Kinder unter 6 Jahren kostenlos."
-    ],
-    [
-     "www.schiff-ahoi.de",
-     "Rundfahrten auf dem See, am Abend mit Essen und Live-Musik."
-    ],
-    [
-     "www.berghuette.at",
-     "Übernachten auf 2 000 Metern Höhe. Einfache Zimmer, tolle Aussicht."
-    ],
-    [
-     "www.stadtbus-tour.de",
-     "In zwei Stunden durch die ganze Stadt. Der Bus hält an zehn Sehenswürdigkeiten."
-    ]
+   "i": "Eine Zeitschrift fragt: Sollten alle Gehälter in einer Firma offen bekannt sein?",
+   "T": [
+    "Nur wenn alle Zahlen auf dem Tisch liegen, kann man erkennen, ob Frauen für dieselbe Arbeit schlechter bezahlt werden. Solange darüber geschwiegen wird, ändert sich nichts. Offenheit ist der erste Schritt zu mehr Gerechtigkeit.",
+    "Mein Gehalt ist meine Privatsache. Ich erzähle meinen Kollegen ja auch nicht, wie viel ich gespart habe oder was mein Arzt gesagt hat. Das geht niemanden etwas an.",
+    "Ich habe das in einer früheren Firma erlebt. Nachdem die Listen veröffentlicht worden waren, sprach das halbe Team nicht mehr miteinander. Jeder fand, dass der andere zu viel bekommt.",
+    "Es würde genügen, wenn man für jede Position den niedrigsten und den höchsten Betrag kennt. Dann weiß man ungefähr, wo man steht, ohne dass einzelne Namen genannt werden.",
+    "Wer sich bewirbt, steht oft vor der Frage, welche Summe er nennen soll. Mit offenen Gehältern könnte man viel sicherer in das Gespräch gehen und würde sich nicht unter Wert verkaufen.",
+    "In Schweden kann man das Einkommen seiner Nachbarn schon lange erfragen, und das Land funktioniert trotzdem. Wir sollten uns ansehen, welche Erfahrungen man dort gemacht hat.",
+    "Geld allein macht nicht zufrieden. Ich habe eine gut bezahlte Stelle aufgegeben, weil mir die Arbeit keinen Spaß gemacht hat. Diesen Schritt habe ich nie bereut.",
+    "In unserem Betrieb wurde das Weihnachtsgeld gestrichen, angeblich wegen der schlechten Auftragslage. Gleichzeitig hat die Geschäftsführung neue Dienstwagen bestellt. So verliert man das Vertrauen."
    ],
-   "Q": [
-    [
-     "Karl hat Geburtstag und möchte mit Freunden auf dem Wasser feiern.",
-     3
-    ],
-    [
-     "Frau Lutz ist nur heute in der Stadt und möchte viel sehen, ohne zu laufen.",
-     5
-    ],
-    [
-     "Ali möchte in den Bergen schlafen.",
-     4
-    ],
-    [
-     "Sonja sucht ein günstiges Hotel am Meer.",
-     -1
-    ],
-    [
-     "Herr und Frau Wolf haben kleine Kinder und suchen ein Ausflugsziel.",
-     2
-    ]
+   "H": [
+    "Mehr Fairness durch Offenheit",
+    "Darüber spricht man nicht",
+    "Offenheit führt zu Streit",
+    "Ein Mittelweg reicht aus",
+    "Bessere Chancen bei Verhandlungen",
+    "Von anderen Ländern lernen"
+   ]
+  },
+  "L5": {
+   "h": "Arbeitsordnung der Firma Lindhof",
+   "i": "Sie arbeiten neu in der Firma Lindhof und lesen die Arbeitsordnung.",
+   "H": [
+    "Krankmeldung",
+    "Private Nutzung von Geräten",
+    "Nebentätigkeiten",
+    "Urlaubsplanung",
+    "Überstunden",
+    "Dienstreisen",
+    "Arbeitskleidung",
+    "Pausenregelung"
+   ],
+   "P": [
+    "Kann eine Mitarbeiterin oder ein Mitarbeiter die Arbeit nicht aufnehmen, ist die Abteilungsleitung noch vor Dienstbeginn telefonisch zu verständigen. Dabei ist anzugeben, wie lange das Fehlen voraussichtlich dauert. Ab dem dritten Tag ist zusätzlich eine ärztliche Bescheinigung erforderlich.",
+    "Computer und Telefone werden ausschließlich für betriebliche Zwecke zur Verfügung gestellt. In dringenden Fällen darf ein kurzes persönliches Gespräch geführt werden. Das Speichern eigener Fotos oder Programme ist aus Sicherheitsgründen untersagt.",
+    "Wer außerhalb der Firma einer weiteren bezahlten Beschäftigung nachgehen will, benötigt vorher die schriftliche Zustimmung der Personalabteilung. Sie wird erteilt, sofern die Leistung im Betrieb nicht darunter leidet und kein Konkurrenzunternehmen betroffen ist."
    ]
   },
   "H1": [
    {
     "D": [
      [
-      "E",
-      "Achtung am Gleis vier. Der Zug nach München, Abfahrt zehn Uhr zwölf, fährt heute von Gleis sieben ab. Bitte gehen Sie zu Gleis sieben."
-     ]
-    ],
-    "q": [
-     "Was ist heute anders?",
-     [
-      "Das Gleis",
-      "Die Abfahrtszeit",
-      "Das Ziel des Zuges"
-     ]
-    ]
-   },
-   {
-    "D": [
+      "K",
+      "Personalabteilung, Schuster, guten Tag."
+     ],
      [
       "A",
-      "Willkommen beim Tiertelefon des Zoos. Unser Zoo ist im Winter täglich von neun bis sechzehn Uhr geöffnet. Karten kosten zwölf Euro, für Kinder sechs Euro. Hunde dürfen leider nicht in den Zoo."
-     ]
-    ],
-    "q": [
-     "Was ist im Zoo verboten?",
-     [
-      "Hunde mitbringen",
-      "Tiere fotografieren",
-      "Mit Kindern kommen"
-     ]
-    ]
-   },
-   {
-    "D": [
+      "Guten Tag, mein Name ist Kaminski. Ich habe mich vor drei Wochen als Lagerist beworben und noch nichts gehört."
+     ],
      [
       "K",
-      "Hallo Papa, hier ist Mia. Wir sind jetzt auf der Burg. Es ist super hier, aber sehr kalt! Unser Bus kommt um halb sechs in der Schule an, nicht um fünf. Kannst du mich dann abholen? Bis später!"
+      "Einen Moment bitte. Ja, hier sind Ihre Unterlagen. Es haben sich ungewöhnlich viele Leute gemeldet, deshalb dauert es diesmal länger. Es fehlt übrigens noch Ihr Führerschein. Könnten Sie uns eine Kopie schicken?"
+     ],
+     [
+      "A",
+      "Natürlich, das mache ich noch heute."
+     ],
+     [
+      "K",
+      "Dann bekommen Sie bis Ende nächster Woche Bescheid."
      ]
     ],
+    "rf": [
+     "Herr Kaminski hat eine Absage bekommen.",
+     0
+    ],
     "q": [
-     "Wann soll der Vater kommen?",
+     "Was soll Herr Kaminski tun?",
      [
-      "Um 17.30 Uhr",
-      "Um 17.00 Uhr",
-      "Um 18.30 Uhr"
+      "Ein Dokument nachreichen",
+      "Nächste Woche anrufen",
+      "Ein neues Formular ausfüllen"
      ]
     ]
    },
@@ -1213,15 +1198,35 @@ const DATA=[
     "D": [
      [
       "T",
-      "Und nun das Wetter: Heute Vormittag scheint noch die Sonne. Am Nachmittag kommen Wolken, und am Abend regnet es im ganzen Land. Morgen wird es kälter, aber es bleibt trocken."
+      "Hast du schon gehört? Frau Yilmaz verlässt uns zum Monatsende."
+     ],
+     [
+      "R",
+      "Ja, sie hat es mir gestern erzählt. Sie zieht mit ihrer Familie nach Hamburg, weil ihr Mann dort eine Professur bekommen hat."
+     ],
+     [
+      "T",
+      "Schade, sie war die Beste im ganzen Team. Sollen wir ihr etwas schenken?"
+     ],
+     [
+      "R",
+      "Auf jeden Fall. Blumen bekommt sie sicher von der Chefin. Ich dachte eher an ein Fotobuch mit Bildern von uns allen."
+     ],
+     [
+      "T",
+      "Schöne Idee! Ich suche heute Abend die Fotos heraus."
      ]
     ],
+    "rf": [
+     "Frau Yilmaz geht, weil sie eine bessere Stelle gefunden hat.",
+     0
+    ],
     "q": [
-     "Wie wird das Wetter morgen?",
+     "Was wollen die beiden schenken?",
      [
-      "Kalt, aber ohne Regen",
-      "Warm und sonnig",
-      "Kalt mit viel Regen"
+      "Ein Buch mit Fotos",
+      "Einen Blumenstrauß",
+      "Einen Reiseführer für Hamburg"
      ]
     ]
    },
@@ -1229,756 +1234,839 @@ const DATA=[
     "D": [
      [
       "E",
-      "Meine Damen und Herren, unsere Führung ist hier zu Ende. Im Garten finden Sie ein Café. Vergessen Sie bitte nicht, die Kopfhörer zurückzugeben, und zwar hier bei mir und nicht an der Kasse. Vielen Dank!"
+      "Sie möchten sich beruflich verändern, wissen aber nicht wie? Dann besuchen Sie am Mittwoch die Jobmesse in der Stadthalle. Über neunzig Unternehmen aus der Region stellen sich vor. Neu in diesem Jahr: Fachleute prüfen kostenlos Ihre Bewerbungsunterlagen. Bringen Sie dafür einfach einen Ausdruck mit. Eine Anmeldung ist nur für die Vorträge am Nachmittag notwendig. Und wer mit Bus oder Bahn kommt, fährt mit der Eintrittskarte gratis."
      ]
     ],
+    "rf": [
+     "Man kann auf der Messe seine Bewerbung überprüfen lassen.",
+     1
+    ],
     "q": [
-     "Was sollen die Besucher tun?",
+     "Wofür muss man sich anmelden?",
      [
-      "Die Kopfhörer zurückgeben",
-      "Zur Kasse gehen",
-      "Im Garten warten"
+      "Für die Vorträge",
+      "Für die Beratung",
+      "Für den Eintritt"
+     ]
+    ]
+   },
+   {
+    "D": [
+     [
+      "K",
+      "Herr Peters, haben Sie kurz Zeit? Es geht um die Präsentation gestern."
+     ],
+     [
+      "A",
+      "Oh je, war sie so schlecht?"
+     ],
+     [
+      "K",
+      "Im Gegenteil, inhaltlich war sie ausgezeichnet. Nur hatten Sie zu viel Text auf den Folien. Die Kunden haben gelesen, statt Ihnen zuzuhören."
+     ],
+     [
+      "A",
+      "Stimmt, das ist mir auch aufgefallen. Beim nächsten Mal nehme ich mehr Bilder."
+     ],
+     [
+      "K",
+      "Genau. Im Juni gibt es dazu ein Seminar, da melde ich Sie gern an."
+     ]
+    ],
+    "rf": [
+     "Die Chefin war mit dem Inhalt der Präsentation zufrieden.",
+     1
+    ],
+    "q": [
+     "Was kritisiert die Chefin?",
+     [
+      "Die Folien enthielten zu viel Text.",
+      "Herr Peters hat zu leise gesprochen.",
+      "Die Präsentation war viel zu lang."
+     ]
+    ]
+   },
+   {
+    "D": [
+     [
+      "T",
+      "Guten Tag, Frau Neumann, hier spricht Wolf von der Firma Elektro Wolf. Wir hatten für morgen früh acht Uhr die Installation Ihrer neuen Lampen vereinbart. Leider ist mein Mitarbeiter ausgefallen, und allein schaffe ich die Arbeit nicht. Ich könnte am Donnerstag zur gleichen Zeit kommen. Als Entschuldigung berechne ich Ihnen die Anfahrt nicht. Bitte rufen Sie mich heute bis achtzehn Uhr zurück, ob Ihnen das passt. Vielen Dank!"
+     ]
+    ],
+    "rf": [
+     "Herr Wolf kommt morgen allein.",
+     0
+    ],
+    "q": [
+     "Was bietet Herr Wolf an?",
+     [
+      "Die Fahrtkosten entfallen.",
+      "Die Lampen werden billiger.",
+      "Er kommt erst am Abend."
      ]
     ]
    }
   ],
   "H2": {
-   "i": "Sie hören ein Gespräch über einen Urlaub in Berlin. Was hat Frau Haas an welchem Tag gemacht?",
-   "l": [
-    "Montag",
-    "Dienstag",
-    "Mittwoch",
-    "Donnerstag",
-    "Freitag"
-   ],
-   "o": [
-    "Stadtrundfahrt",
-    "Museum",
-    "Zoo",
-    "Konzert",
-    "Fahrradtour",
-    "Schifffahrt",
-    "Einkaufen",
-    "Fernsehturm"
-   ],
-   "D": [
-    [
-     "T",
-     "Guten Tag, Frau Haas! Wie war Ihr Urlaub in Berlin?"
-    ],
-    [
-     "K",
-     "Wunderbar! Am Montag habe ich mit dem Bus eine Tour durch die ganze Stadt gemacht. So hatte ich gleich einen guten Überblick."
-    ],
-    [
-     "T",
-     "Haben Sie auch Museen besucht?"
-    ],
-    [
-     "K",
-     "Ja, am Dienstag, da hat es geregnet. Vier Stunden war ich dort! Am Mittwoch hat dann die Sonne geschienen, und ich bin zu den Pandas gegangen. Die sind so süß."
-    ],
-    [
-     "T",
-     "Und am Abend? Waren Sie auch im Konzert?"
-    ],
-    [
-     "K",
-     "Ja, am Donnerstag. Die Philharmonie ist fantastisch! Zum Schiff wollte ich am Freitag, aber es war schon voll. Deshalb habe ich ein Rad gemietet und bin an der Spree gefahren."
-    ],
-    [
-     "T",
-     "Das klingt toll!"
-    ]
-   ]
-  },
-  "H3": [
-   {
-    "D": [
-     [
-      "K",
-      "Entschuldigung, wo ist hier die Touristeninformation?"
-     ],
-     [
-      "A",
-      "Gehen Sie über den Marktplatz. Sie ist direkt neben dem Rathaus, gegenüber der Kirche."
-     ],
-     [
-      "K",
-      "Neben dem Rathaus. Vielen Dank!"
-     ]
-    ],
-    "q": [
-     "Wo ist die Touristeninformation?",
-     [
-      "Neben dem Rathaus",
-      "Neben der Kirche",
-      "Im Rathaus"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "T",
-      "Zwei Erwachsene und ein Kind, bitte."
-     ],
-     [
-      "E",
-      "Erwachsene bezahlen acht Euro, Kinder vier Euro. Aber es gibt eine Familienkarte für fünfzehn Euro."
-     ],
-     [
-      "T",
-      "Dann nehme ich die Familienkarte."
-     ]
-    ],
-    "q": [
-     "Wie viel bezahlt der Mann?",
-     [
-      "15 Euro",
-      "20 Euro",
-      "12 Euro"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "K",
-      "Was für ein Haustier hast du, Jens? Einen Hund?"
-     ],
-     [
-      "A",
-      "Nein, ich arbeite zu viel für einen Hund. Meine Schwester hat einen. Ich habe zwei Katzen."
-     ],
-     [
-      "K",
-      "Schön! Ich möchte gern Vögel haben."
-     ]
-    ],
-    "q": [
-     "Welches Tier hat Jens?",
-     [
-      "Katzen",
-      "Einen Hund",
-      "Vögel"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "E",
-      "Fahren wir am Sonntag an den See?"
-     ],
-     [
-      "T",
-      "Ach, da ist es immer so voll. Ich möchte lieber in den Wald."
-     ],
-     [
-      "E",
-      "Gut, dann gehen wir wandern. Ans Meer ist es ja leider zu weit."
-     ]
-    ],
-    "q": [
-     "Wohin gehen die beiden am Sonntag?",
-     [
-      "In den Wald",
-      "An den See",
-      "Ans Meer"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "A",
-      "Was nehmen wir für unseren Ausflug mit? Brote und Wasser habe ich schon eingepackt."
-     ],
-     [
-      "K",
-      "Dann bringe ich Obst mit. Und die Kamera?"
-     ],
-     [
-      "A",
-      "Die brauchen wir nicht, ich habe mein Handy."
-     ]
-    ],
-    "q": [
-     "Was bringt die Frau mit?",
-     [
-      "Obst",
-      "Brote",
-      "Eine Kamera"
-     ]
-    ]
-   }
-  ],
-  "H4": {
-   "i": "Sie hören im Radio ein Interview mit dem Reiseleiter Stefan Moser.",
+   "i": "Sie hören im Radio ein Interview mit einem Mann, der einen ungewöhnlichen Beruf hat.",
    "D": [
     [
      "K",
-     "Herr Moser, Sie zeigen Touristen seit zwanzig Jahren Wien. Wird das nicht langweilig?"
+     "Willkommen bei „Beruf und Leben“. Mein Gast heute ist Matthias Kern. Er arbeitet dort, wo andere Urlaub machen: auf einem Leuchtturm in der Nordsee. Herr Kern, Leuchtturmwärter gibt es doch eigentlich gar nicht mehr, oder?"
     ],
     [
      "T",
-     "Nein, nie! Jede Gruppe ist anders und stellt andere Fragen."
+     "Das stimmt. Das Licht wird längst von einem Computer gesteuert. Ich bin für das Gebäude verantwortlich, führe Besuchergruppen und halte mehrmals im Jahr Trauungen ab. Bei uns kann man nämlich heiraten."
     ],
     [
      "K",
-     "Kommen Sie aus Wien?"
+     "Wie sind Sie zu dieser Stelle gekommen?"
     ],
     [
      "T",
-     "Ich bin in einem kleinen Dorf in Tirol geboren. Mit achtzehn bin ich zum Studium nach Wien gekommen und hier geblieben."
+     "Durch Zufall. Ich war Versicherungskaufmann in Hannover und habe auf der Insel Ferien gemacht. Beim Bäcker hing ein Zettel: Mitarbeiter gesucht. Ich habe noch am selben Tag angerufen, ohne meiner Frau etwas zu sagen."
     ],
     [
      "K",
-     "Was wollen die Touristen am liebsten sehen?"
+     "Und wie hat sie reagiert?"
     ],
     [
      "T",
-     "Natürlich das Schloss Schönbrunn. Ich finde aber den Markt in der Innenstadt interessanter. Dort treffe ich die richtigen Wiener."
+     "Sie hat gelacht. Sie dachte, ich mache einen Witz. Dann haben wir drei Nächte lang diskutiert. Am Ende haben wir beschlossen, es ein Jahr zu versuchen. Das ist jetzt neun Jahre her."
     ],
     [
      "K",
-     "Welche Sprachen sprechen Sie?"
+     "Was ist an Ihrer Arbeit besonders anstrengend? Die vielen Treppen?"
     ],
     [
      "T",
-     "Deutsch, Englisch und Spanisch. Im Moment lerne ich Chinesisch, das ist sehr schwer."
+     "An die 180 Stufen gewöhnt man sich. Schwieriger ist der Winter. Von November bis März kommt kaum jemand, und bei Sturm fährt keine Fähre. Einmal waren wir acht Tage lang von allem abgeschnitten. Da muss man sich selbst beschäftigen können."
     ],
     [
      "K",
-     "Und wohin fahren Sie selbst in den Urlaub?"
+     "Womit beschäftigen Sie sich dann?"
     ],
     [
      "T",
-     "Nicht in eine Stadt! Ich gehe mit meiner Familie in die Berge. Dort ist es ruhig."
+     "Ich repariere, was im Sommer kaputtgegangen ist, und ich schreibe an einem Buch über die Geschichte des Turms. Es soll im nächsten Frühjahr erscheinen."
     ],
     [
      "K",
-     "Vielen Dank für das Gespräch!"
+     "Vermissen Sie manchmal Ihr altes Leben?"
+    ],
+    [
+     "T",
+     "Das Gehalt vielleicht, ich verdiene heute deutlich weniger. Aber die Hektik im Büro fehlt mir kein bisschen. Nur meine Eltern sehe ich leider zu selten, das ist der einzige Punkt, der mir wirklich leidtut."
+    ],
+    [
+     "K",
+     "Was sagen Sie Menschen, die auch davon träumen, etwas ganz anderes zu machen?"
+    ],
+    [
+     "T",
+     "Probieren Sie es zuerst auf Zeit aus. Nehmen Sie unbezahlten Urlaub, statt sofort zu kündigen. Dann merken Sie schnell, ob der Traum auch im Alltag funktioniert."
+    ],
+    [
+     "K",
+     "Herr Kern, vielen Dank für das Gespräch."
     ]
    ],
    "Q": [
     [
-     "Herr Moser findet seine Arbeit interessant.",
+     "Was gehört zu den Aufgaben von Herrn Kern?",
+     [
+      "Er zeigt Gästen den Leuchtturm.",
+      "Er schaltet abends das Licht an.",
+      "Er steuert den Computer des Turms."
+     ]
+    ],
+    [
+     "Wie hat er von der Stelle erfahren?",
+     [
+      "Durch einen Aushang in einem Geschäft",
+      "Durch eine Anzeige in der Zeitung",
+      "Durch einen Freund auf der Insel"
+     ]
+    ],
+    [
+     "Wie hat seine Frau zuerst reagiert?",
+     [
+      "Sie hat die Idee nicht ernst genommen.",
+      "Sie war sofort begeistert davon.",
+      "Sie war sehr wütend auf ihn."
+     ]
+    ],
+    [
+     "Was findet Herr Kern am schwierigsten?",
+     [
+      "Die ruhige Zeit im Winter",
+      "Die vielen Stufen im Turm",
+      "Die vielen Besucher im Sommer"
+     ]
+    ],
+    [
+     "Was bedauert er an seinem neuen Leben?",
+     [
+      "Dass er seine Eltern nicht oft besucht",
+      "Dass er seine Kollegen verloren hat",
+      "Dass er kaum Zeit zum Schreiben hat"
+     ]
+    ],
+    [
+     "Was rät er anderen Menschen?",
+     [
+      "Man sollte die neue Tätigkeit zuerst testen.",
+      "Man sollte möglichst schnell kündigen.",
+      "Man sollte vorher viel Geld sparen."
+     ]
+    ]
+   ]
+  },
+  "H3": {
+   "i": "Sie hören im Radio ein Gespräch zum Thema „Duzen oder Siezen am Arbeitsplatz?“.",
+   "s": [
+    "Moderatorin",
+    "Herr Falk, Unternehmer",
+    "Frau Arslan, Beraterin"
+   ],
+   "D": [
+    [
+     "K",
+     "Duzen oder Siezen? In vielen Firmen wird darüber heftig diskutiert. Bei mir sind Herr Falk, Inhaber einer Werbeagentur, und Frau Arslan, die Unternehmen in Fragen der Kommunikation berät. Herr Falk, in Ihrer Agentur duzen sich alle?"
+    ],
+    [
+     "T",
+     "Ja, vom Praktikanten bis zu mir. Wir haben das vor fünf Jahren eingeführt. Seitdem kommen die Leute viel schneller mit neuen Ideen zu mir. Das Sie war wie eine geschlossene Tür."
+    ],
+    [
+     "R",
+     "Das höre ich oft, und es freut mich für Ihre Firma. Aber ein Du verändert die Hierarchie nicht. Sie bleiben derjenige, der über Gehälter entscheidet. Manche Angestellte vergessen das und sind dann überrascht, wenn es ernst wird."
+    ],
+    [
+     "K",
+     "Ich muss gestehen, dass ich mich beim Siezen wohler fühle. In meiner ersten Redaktion wurde ich ungefragt geduzt, und das war mir unangenehm."
+    ],
+    [
+     "R",
+     "Genau das ist der Punkt. Es sollte immer ein Angebot sein und kein Befehl. Ich empfehle, neue Mitarbeiter am ersten Tag zu fragen, was ihnen lieber ist."
+    ],
+    [
+     "T",
+     "Bei uns wäre das schwierig. Wenn einer gesiezt wird und alle anderen geduzt werden, gehört er nicht richtig dazu. Deshalb steht das Du bei uns schon in der Stellenanzeige."
+    ],
+    [
+     "K",
+     "Und wie ist es mit den Kunden, Herr Falk?"
+    ],
+    [
+     "T",
+     "Da warte ich ab. Wenn der Kunde Sie sagt, sage ich auch Sie. Man darf niemanden überfallen."
+    ],
+    [
+     "R",
+     "Da sind wir uns einig. Interessant ist übrigens, dass nicht immer die Jüngeren das Du wollen. In meinen Seminaren erlebe ich oft Berufsanfänger, die das Sie als Zeichen von Respekt schätzen."
+    ],
+    [
+     "K",
+     "Gibt es denn auch einen Kompromiss?"
+    ],
+    [
+     "R",
+     "Ja, den Vornamen mit Sie. In vielen internationalen Firmen klappt das gut. Es klingt freundlich, hält aber einen gewissen Abstand."
+    ],
+    [
+     "T",
+     "Für mich klingt das wie im Fernsehen vor vierzig Jahren. Aber jeder, wie er mag!"
+    ],
+    [
+     "K",
+     "Mit diesem Satz beenden wir unser Gespräch. Vielen Dank!"
+    ]
+   ],
+   "Q": [
+    [
+     "Durch das Du werden Vorschläge schneller gemacht.",
      1
     ],
     [
-     "Er ist in Wien geboren.",
+     "Auch beim Duzen bleiben die Machtverhältnisse gleich.",
+     2
+    ],
+    [
+     "Es war peinlich, ohne Erlaubnis geduzt zu werden.",
      0
     ],
     [
-     "Den Markt mag er mehr als das Schloss.",
+     "Schon vor der Bewerbung soll klar sein, dass alle sich duzen.",
      1
     ],
     [
-     "Er spricht schon sehr gut Chinesisch.",
-     0
+     "Auch junge Leute wollen manchmal gesiezt werden.",
+     2
     ],
     [
-     "Im Urlaub besucht er gern große Städte.",
-     0
+     "Es gibt eine Lösung zwischen Du und Sie.",
+     2
+    ]
+   ]
+  },
+  "H4": {
+   "i": "Sie hören einen Vortrag zum Thema „Wie Teams gut zusammenarbeiten“.",
+   "D": [
+    [
+     "T",
+     "Guten Abend, meine Damen und Herren. Ich freue mich, dass Sie trotz des schlechten Wetters so zahlreich gekommen sind. Mein Name ist Georg Hartwig, ich war dreißig Jahre lang Trainer im Mannschaftssport und berate heute Unternehmen. Ich möchte mit Ihnen darüber sprechen, warum manche Teams erfolgreich sind und andere nicht."
+    ],
+    [
+     "T",
+     "Viele glauben, man müsse nur die besten Leute zusammenbringen. Das ist ein Irrtum. Ich habe einmal eine Mannschaft trainiert, in der fünf Nationalspieler waren. Wir sind Letzter geworden, denn jeder wollte der Star sein. Ein Team braucht unterschiedliche Rollen."
+    ],
+    [
+     "T",
+     "Was ist also entscheidend? An erster Stelle steht das Vertrauen. Man muss eine dumme Frage stellen dürfen, ohne ausgelacht zu werden. In vielen Besprechungen schweigen die Leute, weil sie fürchten, sich zu blamieren. Damit gehen der Firma wertvolle Hinweise verloren."
+    ],
+    [
+     "T",
+     "Der zweite Punkt sind klare Ziele. Fragen Sie morgen einmal fünf Kollegen, woran Ihre Abteilung gerade arbeitet. Wenn Sie fünf verschiedene Antworten bekommen, haben Sie ein Problem. Ein gutes Ziel passt in einen einzigen Satz."
+    ],
+    [
+     "T",
+     "Drittens: die Größe. Meine Erfahrung ist, dass fünf bis acht Personen am besten zusammenarbeiten. Sind es mehr, verstecken sich einige hinter den anderen. Sind es weniger, fehlen oft wichtige Fähigkeiten."
+    ],
+    [
+     "T",
+     "Nun werden Sie fragen: Und was ist mit Konflikten? Viele Führungskräfte möchten sie vermeiden. Ich sage: Ein Team ohne Streit ist nicht harmonisch, sondern gleichgültig. Wichtig ist nur, dass über die Sache gestritten wird und nicht über die Person."
+    ],
+    [
+     "T",
+     "Noch ein Wort zu gemeinsamen Ausflügen. Ein Nachmittag im Klettergarten ist nett, aber er löst keine Probleme, die man im Büro hat. Viel wirksamer ist es, jeden Freitag zehn Minuten darüber zu sprechen, was in der Woche gut und was schlecht gelaufen ist."
+    ],
+    [
+     "T",
+     "Wenn Sie mehr erfahren möchten: Im Herbst erscheint mein neues Buch. Heute Abend können Sie sich dort drüben in eine Liste eintragen, dann schicke ich Ihnen das erste Kapitel kostenlos zu. Ich danke Ihnen für Ihre Aufmerksamkeit."
+    ]
+   ],
+   "Q": [
+    [
+     "Was hat Herr Hartwig früher gemacht?",
+     [
+      "Er hat Sportmannschaften trainiert.",
+      "Er hat in der Nationalmannschaft gespielt.",
+      "Er hat ein großes Unternehmen geleitet."
+     ]
+    ],
+    [
+     "Warum hatte seine Mannschaft mit den Nationalspielern keinen Erfolg?",
+     [
+      "Alle wollten im Mittelpunkt stehen.",
+      "Einige waren zu oft verletzt.",
+      "Sie haben zu wenig trainiert."
+     ]
+    ],
+    [
+     "Warum schweigen viele Leute in Besprechungen?",
+     [
+      "Sie haben Angst vor einer Blamage.",
+      "Sie sind schlecht vorbereitet.",
+      "Sie finden die Themen langweilig."
+     ]
+    ],
+    [
+     "Was sagt er über Ziele?",
+     [
+      "Man muss sie sehr kurz formulieren können.",
+      "Man sollte immer fünf davon festlegen.",
+      "Man sollte sie jede Woche ändern."
+     ]
+    ],
+    [
+     "Was passiert in zu großen Teams?",
+     [
+      "Manche leisten weniger als die anderen.",
+      "Es fehlen bestimmte Fähigkeiten.",
+      "Es entstehen zu viele Freundschaften."
+     ]
+    ],
+    [
+     "Was denkt er über Konflikte?",
+     [
+      "Sie gehören zu einem guten Team.",
+      "Führungskräfte sollten sie verhindern.",
+      "Sie entstehen nur durch unfreundliche Personen."
+     ]
+    ],
+    [
+     "Was empfiehlt er statt gemeinsamer Ausflüge?",
+     [
+      "Ein kurzes Gespräch am Ende der Woche",
+      "Ein gemeinsames Essen am Freitag",
+      "Ein Training mit einem Berater"
+     ]
+    ],
+    [
+     "Wie bekommt man das kostenlose Kapitel?",
+     [
+      "Man schreibt seinen Namen auf eine Liste.",
+      "Man bestellt das neue Buch im Herbst.",
+      "Man fragt den Referenten nach dem Vortrag."
+     ]
     ]
    ]
   },
   "S1": {
-   "i": "Sie möchten am Sonntag mit Ihrer Freundin Laura einen Ausflug machen. Schreiben Sie ihr eine SMS.",
+   "t": "Die Vier-Tage-Woche",
+   "i": "Sie schreiben einen Forumsbeitrag zum Thema „Vier Tage arbeiten statt fünf“.",
    "p": [
-    "Schreiben Sie, wohin Sie fahren möchten.",
-    "Nennen Sie die Uhrzeit und den Treffpunkt.",
-    "Schreiben Sie, was Laura mitbringen soll."
+    "Äußern Sie Ihre Meinung zur Vier-Tage-Woche.",
+    "Nennen Sie Gründe, warum sich viele Beschäftigte dieses Modell wünschen.",
+    "Nennen Sie andere Möglichkeiten, Beruf und Privatleben besser zu vereinbaren.",
+    "Nennen Sie Vorteile dieser Möglichkeiten."
    ],
-   "m": "Hallo Laura, am Sonntag möchte ich an den See fahren. Kommst du mit? Wir treffen uns um 10 Uhr am Bahnhof. Bring bitte Badesachen mit. Bis Sonntag! …"
+   "m": "Immer mehr Firmen testen die Vier-Tage-Woche. Ich halte dieses Modell grundsätzlich für eine gute Idee, obwohl es nicht für jeden Beruf geeignet ist.\n\nViele Beschäftigte wünschen sich einen freien Tag mehr, weil sie unter Stress leiden. Außerdem haben Eltern kaum Zeit für ihre Kinder, wenn beide berufstätig sind. Wer drei Tage am Stück frei hat, kann sich besser erholen und kommt am Montag motivierter zur Arbeit.\n\nIn einem Krankenhaus oder einer Schule ist das Modell jedoch schwer umzusetzen, denn dort muss immer jemand da sein. Es gibt aber andere Möglichkeiten, zum Beispiel flexible Arbeitszeiten, Teilzeit oder Arbeit von zu Hause.\n\nDiese Lösungen haben den Vorteil, dass jeder seinen Tag selbst planen kann. Man spart Zeit, weil der Weg zur Arbeit wegfällt, und kann private Termine leichter erledigen.\n\nInsgesamt bin ich der Meinung, dass Firmen und Angestellte gemeinsam entscheiden sollten, welches Modell passt. Wichtig ist nicht, wie lange man im Büro sitzt, sondern wie gut man arbeitet."
   },
   "S2": {
-   "i": "Sie möchten mit einer Gruppe das Schloss Hohenfels besuchen. Schreiben Sie eine E-Mail an das Schloss (Herrn Adler).",
+   "i": "Sie machen ein Praktikum in einer Firma. Nächste Woche sollen Sie auf einer Messe helfen, aber an diesem Tag haben Sie eine wichtige Prüfung an der Universität. Schreiben Sie eine Nachricht an Ihren Vorgesetzten, Herrn Sander.",
    "p": [
-    "Schreiben Sie, warum Sie schreiben und wann Sie kommen möchten.",
-    "Fragen Sie nach dem Preis für die Gruppe.",
-    "Fragen Sie nach einem Parkplatz für den Bus."
+    "Zeigen Sie Verständnis dafür, dass auf der Messe viele Helfer gebraucht werden.",
+    "Erklären Sie, warum Sie nicht kommen können.",
+    "Machen Sie einen Vorschlag für eine andere Lösung.",
+    "Bitten Sie um eine Antwort."
    ],
-   "m": "Sehr geehrter Herr Adler,\nich möchte am 10. Mai mit einer Gruppe Ihr Schloss besuchen. Wir sind zwanzig Personen. Wie viel kostet eine Führung für uns? Wir kommen mit dem Bus. Gibt es am Schloss einen Parkplatz?\nMit freundlichen Grüßen\n…"
+   "m": "Sehr geehrter Herr Sander,\n\nvielen Dank, dass Sie mich für die Messe am kommenden Mittwoch eingeplant haben. Mir ist bewusst, dass an diesem Tag jede Hilfe gebraucht wird.\n\nLeider habe ich genau am Mittwoch eine Prüfung an der Universität. Der Termin wurde erst gestern bekannt gegeben und lässt sich nicht verschieben. Wenn ich nicht teilnähme, würde ich ein ganzes Semester verlieren.\n\nIch würde das Team aber gern auf andere Weise unterstützen. Ich könnte zum Beispiel am Dienstag beim Aufbau des Standes helfen und am Donnerstag den ganzen Tag auf der Messe arbeiten. Außerdem habe ich mit Herrn Yıldız gesprochen, der bereit wäre, am Mittwoch für mich einzuspringen.\n\nWären Sie mit dieser Lösung einverstanden? Über eine kurze Rückmeldung würde ich mich freuen.\n\nMit freundlichen Grüßen\n[Ihr Name]"
   },
   "P1": [
-   "Ausflug?",
-   "Haustier?",
-   "Wetter?",
-   "Stadt oder Land?"
+   [
+    "Wege in den Beruf",
+    [
+     "Beschreiben Sie mehrere Möglichkeiten (zum Beispiel Ausbildung, Studium, Praktikum).",
+     "Beschreiben Sie eine Möglichkeit genauer.",
+     "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+    ]
+   ],
+   [
+    "Eine neue Stelle suchen",
+    [
+     "Beschreiben Sie mehrere Möglichkeiten (zum Beispiel Stellenanzeigen, Jobmessen, persönliche Kontakte).",
+     "Beschreiben Sie eine Möglichkeit genauer.",
+     "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+    ]
+   ]
   ],
   "P2": {
-   "q": "Erzählen Sie von einem Ausflug.",
+   "q": "Sollten Beschäftigte selbst entscheiden dürfen, ob sie zu Hause oder im Büro arbeiten?",
    "p": [
-    "Wohin?",
-    "Mit wem?",
-    "Wie (Bus, Zug, Auto)?",
-    "Was gemacht?"
-   ]
-  },
-  "P3": {
-   "i": "Sie möchten am Samstag zusammen in den Zoo gehen. Finden Sie einen Termin.",
-   "A": [
-    [
-     "8–10 Uhr",
-     "Auto waschen"
-    ],
-    [
-     "10–11.30 Uhr",
-     "Frühstück mit Eltern"
-    ],
-    [
-     "16–18 Uhr",
-     "Fußball"
-    ]
-   ],
-   "B": [
-    [
-     "9–12 Uhr",
-     "Deutschkurs"
-    ],
-    [
-     "12–13 Uhr",
-     "Mittagessen"
-    ],
-    [
-     "17–18 Uhr",
-     "einkaufen"
-    ]
-   ],
-   "r": "Zum Beispiel um 13 Uhr: Dann haben beide Zeit bis 16 Uhr."
-  },
-  "M": {
-   "q": [
-    [
-     "Wohin machen Sie gern einen Ausflug?",
-     "Ich fahre am liebsten ans Meer."
-    ],
-    [
-     "Haben Sie ein Haustier?",
-     "Ja, ich habe eine kleine Katze. Sie heißt Mimi."
-    ],
-    [
-     "Welches Wetter mögen Sie am liebsten?",
-     "Ich mag es, wenn die Sonne scheint, aber nicht zu heiß."
-    ],
-    [
-     "Wohnen Sie lieber in der Stadt oder auf dem Land?",
-     "Lieber in der Stadt, denn dort gibt es mehr Geschäfte und Kinos."
-    ]
-   ],
-   "t": "Ich möchte von einem Ausflug im letzten Frühling erzählen. Ich bin mit meinen Freunden in die Berge gefahren. Wir waren sechs Personen und sind mit dem Bus gefahren, denn das war billiger als mit dem Zug. Die Fahrt hat drei Stunden gedauert. Zuerst sind wir gewandert, und dann haben wir an einem See gepicknickt. Der Blick von oben war wunderschön, deshalb habe ich viele Fotos gemacht. Am Abend waren wir sehr müde, aber glücklich. Nächstes Jahr möchte ich noch einmal dorthin fahren.",
-   "d": [
-    "Hast du Lust, am Samstag mit mir in den Zoo zu gehen?",
-    "Ja, gern! Wann hast du Zeit? Um 8 Uhr?",
-    "Nein, da wasche ich mein Auto. Geht es bei dir um 12 Uhr?",
-    "Leider nicht. Mein Deutschkurs ist erst um 12 Uhr zu Ende, und dann esse ich zu Mittag.",
-    "Und um 13 Uhr?",
-    "Das ist gut. Wie lange hast du Zeit?",
-    "Bis 16 Uhr. Dann habe ich Fußball.",
-    "Prima, dann treffen wir uns um 13 Uhr am Eingang. Ich freue mich!"
+    "Kontakt zu Kolleginnen und Kollegen",
+    "Zeit und Kosten für den Arbeitsweg",
+    "Konzentration",
+    "Kontrolle durch Vorgesetzte"
    ]
   }
  },
  {
   "n": 3,
-  "t": "Essen mit Genuss",
-  "s": "Lebensmittel, Kochen, Restaurant",
+  "t": "Konsum und seine Folgen",
   "G": [
    [
-    "Früher ___ meine Oma jeden Sonntag einen Kuchen.",
+    "Wenn man ständig Werbung sieht, beeinflusst ___ das mehr, als man denkt.",
     [
-     "machte",
-     "macht",
-     "gemacht",
-     "machten"
+     "einen",
+     "einem",
+     "man",
+     "eines"
     ],
-    "Präteritum regelmäßig: sie machte"
+    "Akkusativ von man: einen"
    ],
    [
-    "Der Koch ___ das Fleisch in kleine Stücke und briet es.",
+    "Ein freundlicher Verkäufer hilft ___ bei der Auswahl.",
     [
-     "schnitt",
-     "schneidete",
-     "schneidet",
-     "geschnitten"
+     "einem",
+     "einen",
+     "man",
+     "eine"
     ],
-    "schneiden – schnitt – geschnitten"
+    "Dativ von man: einem (helfen + Dativ)"
    ],
    [
-    "Wir ___ gestern in einem italienischen Restaurant.",
+    "In dieser Fabrik ___ jeden Tag Tausende Flaschen gereinigt.",
     [
-     "aßen",
-     "essten",
-     "isst",
-     "gegessen"
+     "werden",
+     "worden",
+     "sind",
+     "haben"
     ],
-    "essen – aß – gegessen: wir aßen"
+    "Passiv Präsens: werden + Partizip II"
    ],
    [
-    "Der Kellner ___ uns einen guten Wein.",
+    "Der neue Supermarkt ist im vergangenen Monat eröffnet ___.",
     [
-     "empfahl",
-     "empfehlte",
-     "empfohlen",
-     "empfiehl"
+     "worden",
+     "geworden",
+     "wurde",
+     "werden"
     ],
-    "empfehlen – empfahl – empfohlen"
+    "Passiv Perfekt: sein + Partizip II + worden"
    ],
    [
-    "Als Kind ___ ich keinen Fisch essen. Ich fand ihn schrecklich.",
+    "Das Paket ___ gestern an die falsche Adresse geliefert.",
     [
-     "wollte",
-     "will",
-     "willte",
-     "möchte"
+     "wurde",
+     "wird",
+     "würde",
+     "ist"
     ],
-    "Modalverb im Präteritum: ich wollte"
+    "Passiv Präteritum: wurde + Partizip II"
    ],
    [
-    "Wir ___ lange warten, denn das Restaurant war voll.",
+    "Alte Batterien dürfen nicht in den Hausmüll ___.",
     [
-     "mussten",
-     "müssten",
-     "müssen",
-     "gemusst"
+     "geworfen werden",
+     "werfen werden",
+     "geworfen worden",
+     "werden geworfen"
     ],
-    "Präteritum von müssen: wir mussten (ohne Umlaut)"
+    "Passiv mit Modalverb: Partizip II + werden am Ende"
    ],
    [
-    "Mit fünf Jahren ___ mein Sohn schon kleine Gerichte kochen.",
+    "Die Ware hätte schon letzte Woche ___.",
     [
-     "konnte",
-     "könnte",
-     "kann",
-     "gekonnt"
+     "geliefert werden müssen",
+     "liefern werden müssen",
+     "geliefert worden müssen",
+     "müssen geliefert werden"
     ],
-    "Präteritum von können: er konnte (ohne Umlaut)"
+    "Konjunktiv II der Vergangenheit im Passiv: hätte + Partizip II + werden + müssen"
    ],
    [
-    "Die ___ Suppe schmeckt fantastisch.",
+    "Dieser Fleck lässt sich nur mit heißem Wasser ___.",
     [
-     "heiße",
-     "heißen",
-     "heißer",
-     "heißes"
+     "entfernen",
+     "entfernt",
+     "zu entfernen",
+     "entfernt werden"
     ],
-    "Nach die (Nominativ feminin): -e"
+    "sich lassen + Infinitiv ohne zu"
    ],
    [
-    "Ich nehme den ___ Salat.",
+    "Die Rechnung ist innerhalb von vierzehn Tagen ___.",
     [
-     "grünen",
-     "grüne",
-     "grüner",
-     "grünem"
+     "zu bezahlen",
+     "bezahlen",
+     "bezahlt zu werden",
+     "zu bezahlt"
     ],
-    "Akkusativ maskulin nach den: -en"
+    "sein + zu + Infinitiv = muss bezahlt werden"
    ],
    [
-    "Das ___ Brot kaufe ich beim Bäcker.",
+    "Das Wasser aus diesem Brunnen kann man trinken. Es ist ___.",
     [
-     "frische",
-     "frischen",
-     "frisches",
-     "frischer"
+     "trinkbar",
+     "getrunken",
+     "trinkend",
+     "trinklich"
     ],
-    "Akkusativ neutral nach das: -e"
+    "Adjektive auf -bar: trinkbar = kann getrunken werden"
    ],
    [
-    "In dieser Küche kocht man nur mit ___ Gemüse.",
-    [
-     "frischem",
-     "frischen",
-     "frisches",
-     "frische"
-    ],
-    "Dativ neutral ohne Artikel: -em"
-   ],
-   [
-    "___ Kaffee trinke ich am liebsten.",
-    [
-     "Schwarzen",
-     "Schwarzer",
-     "Schwarze",
-     "Schwarzem"
-    ],
-    "Akkusativ maskulin ohne Artikel: -en"
-   ],
-   [
-    "Ich glaube, ___ das Restaurant heute geschlossen ist.",
+    "Die Schrift auf der Verpackung war so klein, ___ ich sie nicht lesen konnte.",
     [
      "dass",
-     "das",
-     "wenn",
-     "ob"
+     "sodass",
+     "weil",
+     "damit"
     ],
-    "dass-Satz: Das Verb steht am Ende."
+    "so + Adjektiv im Hauptsatz, dann dass im Nebensatz"
    ],
    [
-    "Der Arzt sagt, dass ich weniger Zucker ___.",
+    "Das Gerät war schon nach zwei Wochen kaputt, ___ ich es zurückschicken musste.",
     [
-     "essen soll",
-     "soll essen",
-     "esse soll",
-     "sollen essen"
+     "sodass",
+     "infolge",
+     "deshalb",
+     "folglich"
     ],
-    "Im dass-Satz steht das Modalverb am Ende."
+    "sodass leitet einen Nebensatz mit einer Folge ein."
    ],
    [
-    "Als ich in Wien war, ___ ich oft Apfelstrudel.",
+    "Die Nachfrage ist stark gestiegen. ___ haben die Hersteller die Preise erhöht.",
     [
-     "bekam",
-     "bekommte",
-     "bekommen",
-     "bekommt"
+     "Infolgedessen",
+     "Sodass",
+     "Infolge",
+     "Sonst"
     ],
-    "bekommen – bekam – bekommen"
+    "infolgedessen steht auf Position 1, danach folgt das Verb."
+   ],
+   [
+    "___ der langen Trockenheit sind die Preise für Gemüse gestiegen.",
+    [
+     "Infolge",
+     "Infolgedessen",
+     "Sodass",
+     "Folglich"
+    ],
+    "infolge + Genitiv"
+   ],
+   [
+    "Beeil dich, ___ sind die besten Angebote weg!",
+    [
+     "sonst",
+     "sodass",
+     "deshalb",
+     "trotzdem"
+    ],
+    "sonst nennt eine negative Folge, wenn etwas nicht passiert."
    ]
   ],
   "L1": {
-   "h": "Vom Studenten zum Koch",
-   "x": [
-    "Juan Morales kam mit zwanzig Jahren aus Peru nach Deutschland. In Bremen wollte er Architektur studieren. Weil er Geld brauchte, arbeitete er am Abend in der Küche eines Restaurants. Zuerst musste er nur Teller waschen und Kartoffeln schälen.",
-    "Eines Tages war der Koch krank. Der Chef fragte Juan: „Kannst du kochen?“ Juan kochte ein Gericht aus seiner Heimat: Fisch mit Zitrone und Zwiebeln. Die Gäste waren begeistert. Danach brach Juan sein Studium ab und machte eine Ausbildung zum Koch. „Meine Eltern fanden das zuerst nicht gut“, erzählt er.",
-    "Vor zwei Jahren eröffnete er sein eigenes Restaurant. Es hat nur sechs Tische. Die Speisekarte ist klein, denn Juan kauft jeden Morgen frisch auf dem Markt ein. Seine Mutter besucht ihn jeden Sommer und hilft in der Küche. „Jetzt ist sie stolz auf mich“, sagt Juan. Einen Tisch muss man zwei Wochen vorher reservieren."
+   "i": "Sie lesen in einem Forum, wie Menschen über das Einkaufen denken.",
+   "P": [
+    [
+     "Irina",
+     "Vor zwei Jahren habe ich mir vorgenommen, ein Jahr lang keine neue Kleidung zu kaufen. Meine Freundinnen haben gewettet, dass ich es keine drei Monate schaffe. Ich habe gewonnen! Es war leichter als gedacht, denn mein Schrank war ohnehin voll. Seitdem kaufe ich wieder etwas, aber nur noch gebraucht. Auf dem Flohmarkt finde ich oft Stücke, die sonst niemand hat, und das macht mir viel mehr Freude als jedes Kaufhaus."
+    ],
+    [
+     "Jakob",
+     "Ich gebe offen zu, dass ich gern einkaufe. Nach einer anstrengenden Woche gönne ich mir etwas Schönes, und dann geht es mir besser. Leider habe ich dabei früher den Überblick verloren und musste mir Geld von meinem Bruder leihen. Heute nehme ich nur noch Bargeld mit und lasse die Karte zu Hause. Ist das Geld weg, gehe ich nach Hause. So einfach ist das. Meine Schulden habe ich inzwischen zurückgezahlt."
+    ],
+    [
+     "Katja",
+     "Bei uns auf dem Dorf gibt es nur einen kleinen Laden, deshalb bestelle ich fast alles im Internet. Ich weiß, dass das wegen der vielen Pakete nicht ideal ist. Aber ohne Auto habe ich kaum eine andere Wahl. Damit weniger Lieferwagen fahren, sammeln wir in der Nachbarschaft unsere Wünsche und geben eine gemeinsame Bestellung auf. Das spart Verpackung, und nebenbei trinken wir zusammen Kaffee."
+    ],
+    [
+     "Lorenz",
+     "Als Elektriker sehe ich täglich, was weggeworfen wird: Toaster, Lampen, sogar fast neue Fernseher. Oft fehlt nur eine kleine Schraube. Ich nehme solche Geräte mit und bringe sie in meiner Garage wieder in Ordnung. Dann verschenke ich sie an Familien, die wenig Geld haben. Die Hersteller müssten meiner Meinung nach verpflichtet werden, Ersatzteile mindestens zehn Jahre lang anzubieten. Sonst wird sich nie etwas ändern."
+    ]
    ],
    "Q": [
     [
-     "Warum kam Juan nach Deutschland?",
-     [
-      "Er wollte studieren.",
-      "Er wollte Koch werden.",
-      "Er wollte ein Restaurant öffnen."
-     ]
+     "Wer fordert neue Regeln für die Industrie?",
+     3
     ],
     [
-     "Was machte Juan am Anfang im Restaurant?",
-     [
-      "Er half in der Küche.",
-      "Er arbeitete als Kellner.",
-      "Er kochte Fisch."
-     ]
+     "Wer hatte früher finanzielle Probleme?",
+     1
     ],
     [
-     "Warum kochte Juan zum ersten Mal für die Gäste?",
-     [
-      "Der Koch konnte nicht arbeiten.",
-      "Seine Eltern waren zu Besuch.",
-      "Der Chef hatte Geburtstag."
-     ]
+     "Wer organisiert das Einkaufen zusammen mit anderen?",
+     2
     ],
     [
-     "Warum ist die Speisekarte klein?",
-     [
-      "Juan kauft alles frisch.",
-      "Juan hat keine Hilfe.",
-      "Es kommen nur wenige Gäste."
-     ]
+     "Wer kauft nur noch Sachen aus zweiter Hand?",
+     0
     ],
     [
-     "Was denkt seine Mutter heute?",
-     [
-      "Sie freut sich über seinen Erfolg.",
-      "Er soll wieder studieren.",
-      "Er soll nach Peru zurückkommen."
-     ]
+     "Wer macht anderen mit reparierten Dingen eine Freude?",
+     3
+    ],
+    [
+     "Wer kauft ein, um sich besser zu fühlen?",
+     1
+    ],
+    [
+     "Wer hat ein persönliches Ziel erreicht, obwohl andere es nicht glaubten?",
+     0
+    ],
+    [
+     "Wer hat in der Nähe kaum Möglichkeiten zum Einkaufen?",
+     2
+    ],
+    [
+     "Wer benutzt einen Trick, um weniger auszugeben?",
+     1
     ]
    ]
   },
   "L2": {
-   "h": "Kaufhaus Feinkost Bauer",
-   "b": [
-    [
-     "4. Stock",
-     "Restaurant, Kochschule, Toiletten"
-    ],
-    [
-     "3. Stock",
-     "Töpfe, Pfannen, Küchengeräte, Kochbücher"
-    ],
-    [
-     "2. Stock",
-     "Teller, Tassen, Gläser, Tischdecken"
-    ],
-    [
-     "1. Stock",
-     "Wein, Bier, Kaffee, Tee, Schokolade"
-    ],
-    [
-     "Erdgeschoss",
-     "Obst und Gemüse, Brot, Käse, Fleisch und Fisch"
-    ]
+   "h": "Rettung für krummes Gemüse",
+   "x": [
+    "Eine Karotte mit zwei Beinen, eine Gurke in Form eines Fragezeichens: Solches Gemüse schmeckt genauso gut wie jedes andere. {1} Es wird gleich nach der Ernte aussortiert, weil es nicht der Norm entspricht.",
+    "Zwei Studentinnen aus Münster wollten das nicht hinnehmen. {2} Dort fragten sie nach Ware, die sonst auf dem Feld liegen bleibt. Viele Landwirte reagierten zuerst misstrauisch. {3} Heute arbeitet die junge Firma mit vierzig Höfen zusammen.",
+    "Das Prinzip ist einfach. {4} Was genau darin liegt, wissen sie vorher nicht, denn das hängt von der Ernte ab. Ein Zettel mit Rezepten hilft, falls jemand nicht weiß, was man aus gelben Rüben kochen kann.",
+    "Reich sind die Gründerinnen damit noch nicht geworden. {5} Trotzdem möchten sie ihr Angebot im nächsten Jahr auf weitere Städte ausdehnen.",
+    "Verbraucherschützer begrüßen die Idee, weisen aber auf ein größeres Problem hin. {6} Wer Verschwendung vermeiden will, sollte deshalb auch in der eigenen Küche genauer planen."
    ],
-   "Q": [
-    [
-     "Sie brauchen eine neue Kaffeemaschine.",
-     "1. Stock",
-     "3. Stock",
-     1
-    ],
-    [
-     "Sie möchten einem Freund eine Flasche Wein schenken.",
-     "1. Stock",
-     "2. Stock",
-     0
-    ],
-    [
-     "Sie wollen einen Kochkurs machen.",
-     "3. Stock",
-     "Erdgeschoss",
-     2
-    ],
-    [
-     "Sie brauchen Äpfel für einen Kuchen.",
-     "Erdgeschoss",
-     "1. Stock",
-     0
-    ],
-    [
-     "Sie suchen sechs neue Gläser.",
-     "3. Stock",
-     "1. Stock",
-     2
-    ]
+   "S": [
+    "Trotzdem kommt es selten in den Supermarkt.",
+    "Sie fuhren mit einem geliehenen Transporter von Bauernhof zu Bauernhof.",
+    "Als sie aber merkten, dass sie einen fairen Preis bekamen, änderte sich das.",
+    "Die Kunden bestellen eine Kiste, die einmal pro Woche vor die Tür gestellt wird.",
+    "Der Transport ist teuer und der Gewinn pro Kiste gering.",
+    "Die meisten Lebensmittel werden nämlich in privaten Haushalten weggeworfen.",
+    "Deshalb schmecken gerade Gurken besonders bitter.",
+    "Danach haben beide ihr Medizinstudium abgeschlossen."
    ]
   },
   "L3": {
-   "b": "Essen in Hamburg",
+   "h": "Ein Jahr ohne Plastik",
    "x": [
-    "Liebe Oma,",
-    "ich bin jetzt seit drei Wochen bei meiner Gastfamilie in Hamburg. Alle sind sehr freundlich. Am Morgen frühstücken wir zusammen: Es gibt Brötchen, Käse, Marmelade und manchmal ein Ei. Mittags esse ich in der Schule. Das Essen dort schmeckt mir leider nicht.",
-    "Am Abend essen die Deutschen oft nur Brot. Das war für mich am Anfang komisch, weil wir zu Hause abends immer warm essen. Letzten Sonntag habe ich für die Familie deine Gemüsesuppe gekocht. Sie wollten alle noch einen Teller! Der Vater hat gesagt, dass er das Rezept haben möchte.",
-    "Gestern waren wir am Hafen und haben Fischbrötchen gegessen. Lecker! Kannst du mir bitte das Rezept für deinen Schokoladenkuchen schicken? Meine Gastschwester hat am Freitag Geburtstag.",
-    "Viele Küsse",
-    "Clara"
+    "Als Familie Hollmann aus Kassel beschloss, zwölf Monate lang auf Plastik zu verzichten, glaubte die Großmutter an einen Scherz. Vier Personen, zwei davon Teenager, und keine Chipstüte mehr im Haus? „Ich habe ihnen eine Woche gegeben“, sagt sie lachend. Inzwischen ist das Jahr vorbei, und die Familie zieht eine gemischte Bilanz.",
+    "Auslöser war ein Schulprojekt der Tochter Nele. Sie sollte sieben Tage lang den gesamten Abfall der Familie fotografieren. Als am Ende zwei volle Säcke im Flur standen, waren alle erschrocken. „Wir hatten uns immer für umweltbewusst gehalten“, sagt der Vater Sebastian Hollmann.",
+    "Die ersten Wochen waren von langen Wegen geprägt. Milch in Glasflaschen gab es im einen Geschäft, Käse ohne Verpackung im anderen. Vor allem kostete das Einkaufen Zeit: Statt einer Stunde waren die Eltern jeden Samstag fast den ganzen Vormittag unterwegs. Finanziell glich sich vieles aus. Manches war teurer, dafür kaufte die Familie kaum noch Süßigkeiten und Fertiggerichte.",
+    "Streit gab es trotzdem. Der sechzehnjährige Jonas wollte nicht auf seine Lieblingschips verzichten und aß sie heimlich bei Freunden. Als das herauskam, einigte man sich auf eine Regel: Außer Haus darf jeder tun, was er möchte. „Wenn man alles verbietet, macht am Ende niemand mehr mit“, meint die Mutter. An einer Stelle kapitulierte die Familie vollständig: Bei Medikamenten gab es keine Alternative.",
+    "Die Umweltberaterin Sina Kroll findet solche Versuche nützlich, weil sie zeigen, wo sich Müll leicht vermeiden lässt. Zugleich warnt sie davor, die gesamte Verantwortung bei den Verbrauchern zu suchen. Solange die Industrie fast alles in Folie verpacke, könne eine einzelne Familie wenig bewirken.",
+    "Und heute? Die Hollmanns sind weniger streng geworden. Käse kaufen sie wieder abgepackt, Seife und Waschmittel stellen sie weiterhin selbst her. Der Müllsack ist nur noch ein Viertel so schwer wie früher. Und die Großmutter? Sie geht jetzt mit einem Stoffbeutel zum Markt."
    ],
    "Q": [
     [
-     "Clara isst mittags",
+     "Wie reagierte die Großmutter zuerst auf den Plan?",
      [
-      "in der Schule.",
-      "bei der Gastfamilie.",
-      "am Hafen."
+      "Sie nahm ihn nicht ernst.",
+      "Sie wollte sofort mitmachen.",
+      "Sie machte sich große Sorgen."
      ]
     ],
     [
-     "Clara fand es am Anfang komisch, dass",
+     "Was war der Anlass für das Experiment?",
      [
-      "man abends kalt isst.",
-      "man Eier zum Frühstück isst.",
-      "man so früh isst."
+      "Eine Aufgabe für die Schule",
+      "Ein Artikel in der Zeitung",
+      "Ein Streit mit den Nachbarn"
      ]
     ],
     [
-     "Clara hat für die Familie",
+     "Was war am Anfang das größte Problem?",
      [
-      "eine Suppe gekocht.",
-      "einen Kuchen gebacken.",
-      "Fisch gemacht."
+      "Das Einkaufen dauerte viel länger.",
+      "Die Lebensmittel waren viel teurer.",
+      "Die Geschäfte wollten nicht helfen."
      ]
     ],
     [
-     "Der Vater möchte",
+     "Wie löste die Familie den Konflikt mit Jonas?",
      [
-      "das Rezept bekommen.",
-      "selbst kochen lernen.",
-      "die Oma besuchen."
+      "Sie erlaubte Ausnahmen außerhalb der Wohnung.",
+      "Sie kaufte ihm Chips in einer Papiertüte.",
+      "Sie verbot ihm die Besuche bei Freunden."
      ]
     ],
     [
-     "Clara braucht ein Kuchenrezept, weil",
+     "Was kritisiert Sina Kroll?",
      [
-      "ihre Gastschwester Geburtstag hat.",
-      "es in der Schule ein Fest gibt.",
-      "ihre Oma kommt."
+      "Man erwartet zu viel von den Verbrauchern.",
+      "Man verzichtet auf zu viele Produkte.",
+      "Man informiert Familien nicht genug."
+     ]
+    ],
+    [
+     "Was gilt für die Familie heute?",
+     [
+      "Sie produziert viel weniger Müll als früher.",
+      "Sie lebt wieder genauso wie vor dem Versuch.",
+      "Sie kauft ihr Waschmittel jetzt auf dem Markt."
      ]
     ]
    ]
   },
   "L4": {
-   "i": "Sechs Personen suchen im Internet nach Informationen zum Thema Essen.",
-   "A": [
-    [
-     "www.pizza-schnell.de",
-     "Pizza und Pasta in 30 Minuten bei Ihnen zu Hause. Bestellen Sie bis 23 Uhr."
-    ],
-    [
-     "www.kochen-mit-kindern.de",
-     "Einfache Rezepte für Kinder ab sechs Jahren, mit vielen Bildern."
-    ],
-    [
-     "www.gruener-teller.de",
-     "Restaurant ohne Fleisch und Fisch. Jeden Tag ein neues Mittagsmenü für 9 Euro."
-    ],
-    [
-     "www.bauernhof-schmidt.de",
-     "Milch, Eier und Kartoffeln direkt vom Bauernhof. Verkauf: Dienstag und Freitag."
-    ],
-    [
-     "www.torten-traum.de",
-     "Wir backen Ihre Torte für Hochzeiten und Geburtstage. Bitte eine Woche vorher bestellen."
-    ],
-    [
-     "www.jobs-kueche.de",
-     "Hotels und Restaurants suchen Köche und Kellner. Hier finden Sie Ihre neue Stelle!"
-    ]
+   "i": "Eine Zeitschrift fragt: Sollte Werbung für Kinder verboten werden?",
+   "T": [
+    "Kleine Kinder können Werbung und Programm noch gar nicht unterscheiden. Sie glauben einfach, was sie sehen. Das auszunutzen, finde ich unfair, und deshalb gehört diese Werbung verboten.",
+    "Verbote bringen nichts, denn Kinder sehen Plakate, Videos und Verpackungen überall. Man müsste ihnen lieber früh erklären, wie Werbung funktioniert. Dann fallen sie nicht mehr darauf herein.",
+    "Ob mein Sohn das Spielzeug aus dem Fernsehen bekommt, entscheide immer noch ich. Ein klares Nein im Geschäft ist manchmal unangenehm, aber das gehört zur Erziehung dazu.",
+    "Viele Sendungen für Kinder werden durch Anzeigen bezahlt. Würde man sie streichen, müssten die Sender sparen. Am Ende gäbe es dann weniger gute Programme.",
+    "Am schlimmsten finde ich die Reklame für Süßigkeiten und Limonade. Unsere Kinder werden immer dicker, und trotzdem wird überall für Zucker geworben. Hier sollte man zuerst eingreifen.",
+    "Mich ärgern vor allem die Stars im Internet. Sie tun so, als wären sie Freunde, und empfehlen in Wahrheit bezahlte Produkte. Das müsste viel deutlicher gekennzeichnet werden.",
+    "Ich sammle seit meiner Jugend alte Werbeplakate. Manche sind richtige Kunstwerke. Meine Sammlung war sogar schon einmal in einem Museum zu sehen.",
+    "Früher gab es im Ort drei Spielzeuggeschäfte, heute keines mehr. Alles wird online bestellt. Für die Kinder ist das traurig, weil sie nichts mehr in die Hand nehmen können."
    ],
-   "Q": [
-    [
-     "Petra heiratet im Juni und braucht etwas Süßes für die Feier.",
-     4
-    ],
-    [
-     "Lukas isst kein Fleisch und möchte mittags essen gehen.",
-     2
-    ],
-    [
-     "Frau Vogt möchte mit ihrer Tochter kochen.",
-     1
-    ],
-    [
-     "Herr Blum möchte einen Kochkurs machen.",
-     -1
-    ],
-    [
-     "Mona kommt spät nach Hause und möchte nicht mehr kochen.",
-     0
-    ]
+   "H": [
+    "Kinder müssen geschützt werden",
+    "Aufklären statt verbieten",
+    "Die Eltern haben das letzte Wort",
+    "Ohne Werbung fehlt das Geld",
+    "Gefahr für die Gesundheit",
+    "Versteckte Werbung sichtbar machen"
+   ]
+  },
+  "L5": {
+   "h": "Allgemeine Geschäftsbedingungen",
+   "i": "Sie möchten in einem Onlineshop bestellen und lesen die Geschäftsbedingungen.",
+   "H": [
+    "Rückgabe der Ware",
+    "Lieferung",
+    "Zahlung",
+    "Garantie und Reparatur",
+    "Datenschutz",
+    "Vertragsabschluss",
+    "Gutscheine",
+    "Kundenkonto"
+   ],
+   "P": [
+    "Sie können bestellte Artikel innerhalb von 30 Tagen ohne Angabe von Gründen an uns zurücksenden. Voraussetzung ist, dass sie unbenutzt und vollständig sind. Die Kosten der Rücksendung trägt der Kunde. Der Kaufpreis wird erstattet, sobald das Paket bei uns eingetroffen ist.",
+    "Die Bestellung wird in der Regel nach zwei Werktagen verschickt. Sind einzelne Artikel vorübergehend nicht verfügbar, werden diese ohne weitere Versandkosten nachgesandt. Wird niemand angetroffen, hinterlegt der Bote das Paket in der nächsten Filiale.",
+    "Der Rechnungsbetrag ist sofort nach Eingang der Bestellung fällig. Er kann per Kreditkarte oder Überweisung beglichen werden. Bei Neukunden behalten wir uns vor, bestimmte Möglichkeiten auszuschließen. Bei Verzug werden Mahngebühren erhoben."
    ]
   },
   "H1": [
    {
     "D": [
      [
-      "K",
-      "Guten Tag, hier ist das Restaurant Rosengarten. Herr Keller, Sie haben für heute Abend einen Tisch für vier Personen reserviert. Leider haben wir Probleme mit der Küche und müssen heute schließen. Möchten Sie morgen kommen? Bitte rufen Sie uns an."
+      "R",
+      "Guten Tag, ich habe diese Kaffeemaschine vor drei Wochen bei Ihnen gekauft, und jetzt wird der Kaffee nicht mehr heiß."
+     ],
+     [
+      "T",
+      "Das tut mir leid. Haben Sie den Kassenzettel dabei?"
+     ],
+     [
+      "R",
+      "Ja, hier bitte. Ich hätte gern mein Geld zurück."
+     ],
+     [
+      "T",
+      "Das geht leider nicht sofort. Wir müssen das Gerät zuerst an den Hersteller schicken. Aber ich kann Ihnen für diese Zeit eine andere Maschine leihen."
+     ],
+     [
+      "R",
+      "Na gut, dann machen wir es so."
      ]
     ],
+    "rf": [
+     "Die Kundin bekommt ihr Geld sofort zurück.",
+     0
+    ],
     "q": [
-     "Was ist das Problem?",
+     "Was bietet der Verkäufer an?",
      [
-      "Das Restaurant ist heute zu.",
-      "Es gibt keinen Tisch mehr.",
-      "Herr Keller kommt zu spät."
+      "Ein Gerät zum Ausleihen",
+      "Eine neue Kaffeemaschine",
+      "Eine Reparatur im Geschäft"
      ]
     ]
    },
    {
     "D": [
      [
+      "K",
+      "Ich war gestern in diesem neuen Laden, in dem man alles ohne Verpackung kaufen kann. Kennst du den?"
+     ],
+     [
       "A",
-      "Liebe Kunden, heute haben wir ein besonderes Angebot für Sie: Ein Kilo Tomaten kostet nur einen Euro neunzig. Und beim Kauf von zwei Broten bekommen Sie das dritte Brot gratis. Das Angebot gilt nur heute."
+      "Nur vom Vorbeigehen. Ist der nicht furchtbar teuer?"
+     ],
+     [
+      "K",
+      "Reis und Nudeln kosten kaum mehr als im Supermarkt. Nur beim Käse war ich überrascht, wie teuer er ist. Dafür habe ich genau so viel genommen, wie ich brauche."
+     ],
+     [
+      "A",
+      "Und wie transportierst du alles?"
+     ],
+     [
+      "K",
+      "Man bringt eigene Gläser mit. Am Samstag gehe ich wieder hin. Komm doch mit!"
      ]
     ],
+    "rf": [
+     "In dem Laden sind alle Produkte viel teurer als im Supermarkt.",
+     0
+    ],
     "q": [
-     "Was bekommt man kostenlos?",
+     "Was braucht man, wenn man dort einkauft?",
      [
-      "Ein Brot",
-      "Ein Kilo Tomaten",
-      "Zwei Brötchen"
+      "Eigene Behälter",
+      "Eine Kundenkarte",
+      "Eine Einkaufsliste"
      ]
     ]
    },
@@ -1986,15 +2074,19 @@ const DATA=[
     "D": [
      [
       "E",
-      "Hallo Schatz, ich bin noch im Büro. Kannst du bitte einkaufen? Wir brauchen Milch und Butter. Eier haben wir noch. Und Brot habe ich schon gekauft. Danke, bis später!"
+      "Achtung, eine wichtige Information für Verbraucher. Die Firma Sonnental ruft ihren Apfelsaft in der Literflasche zurück. In einzelnen Flaschen wurden kleine Glasstücke gefunden. Betroffen sind nur Flaschen, die bis Ende März haltbar sind. Trinken Sie den Saft auf keinen Fall. Sie können die Flaschen in jedem Supermarkt abgeben und erhalten den Kaufpreis auch ohne Kassenzettel zurück. Andere Säfte der Firma sind nicht betroffen."
      ]
     ],
+    "rf": [
+     "Man bekommt das Geld nur mit Kassenzettel zurück.",
+     0
+    ],
     "q": [
-     "Was soll der Mann kaufen?",
+     "Was ist das Problem mit dem Saft?",
      [
-      "Milch und Butter",
-      "Eier und Milch",
-      "Brot und Butter"
+      "Es kann Glas darin sein.",
+      "Er ist schon zu alt.",
+      "Die Flaschen sind undicht."
      ]
     ]
    },
@@ -2002,772 +2094,781 @@ const DATA=[
     "D": [
      [
       "T",
-      "Und jetzt unser Rezept des Tages, der Kartoffelsalat. Kochen Sie ein Kilo Kartoffeln zwanzig Minuten. Schneiden Sie die Kartoffeln, wenn sie kalt sind. Dann kommen Zwiebeln, Öl und Essig dazu. Der Salat schmeckt am besten nach einer Stunde."
+      "Sag mal, Sabine, wirfst du den Stuhl etwa weg?"
+     ],
+     [
+      "E",
+      "Ja, ein Bein ist locker, und ich habe schon einen neuen bestellt."
+     ],
+     [
+      "T",
+      "Das ist doch in zehn Minuten repariert! Gib ihn mir, meine Tochter zieht nächste Woche in ihre erste Wohnung und hat noch kaum Möbel."
+     ],
+     [
+      "E",
+      "Wirklich? Dann nimm ihn gern mit. Im Keller steht auch noch eine Lampe, die ich nicht mehr brauche."
+     ],
+     [
+      "T",
+      "Perfekt, die schaue ich mir gleich an."
      ]
     ],
+    "rf": [
+     "Der Mann möchte den Stuhl weitergeben.",
+     1
+    ],
     "q": [
-     "Wann schneidet man die Kartoffeln?",
+     "Warum braucht die Tochter Möbel?",
      [
-      "Wenn sie nicht mehr warm sind",
-      "Vor dem Kochen",
-      "Nach einer Stunde im Kühlschrank"
+      "Sie zieht von zu Hause aus.",
+      "Ihre alten Möbel sind kaputt.",
+      "Sie eröffnet ein eigenes Büro."
      ]
     ]
    },
    {
     "D": [
      [
-      "K",
-      "Hier ist die Kochschule Löffel. Frau Jansen, der Kurs Italienische Küche am Dienstag ist leider schon voll. Aber am Donnerstag gibt es noch zwei Plätze. Der Preis ist gleich. Schreiben Sie uns bitte eine E-Mail, ob Sie kommen möchten."
+      "A",
+      "Guten Tag, Frau Berger, hier ist der Kundendienst von Möbel Hansen. Es geht um Ihren neuen Schrank. Leider wurde bei der Produktion eine Tür beschädigt, deshalb verzögert sich die Lieferung um zwei Wochen. Wenn Sie nicht so lange warten möchten, könnten wir Ihnen das Modell aus unserer Ausstellung bringen, und zwar zwanzig Prozent günstiger. Es ist allerdings weiß und nicht grau. Bitte geben Sie uns per E-Mail Bescheid, wie Sie sich entscheiden."
      ]
     ],
+    "rf": [
+     "Der bestellte Schrank kommt später als geplant.",
+     1
+    ],
     "q": [
-     "Was soll Frau Jansen tun?",
+     "Was ist anders bei dem Schrank aus der Ausstellung?",
      [
-      "Eine E-Mail schreiben",
-      "Am Dienstag kommen",
-      "Mehr Geld bezahlen"
+      "Er hat eine andere Farbe.",
+      "Er hat eine Tür weniger.",
+      "Er hat eine andere Größe."
      ]
     ]
    }
   ],
   "H2": {
-   "i": "Sie hören ein Gespräch in der Familie Roth. Wer bringt was zum Picknick mit?",
-   "l": [
-    "Oma",
-    "Onkel Karl",
-    "Tante Ute",
-    "Lina",
-    "Papa"
-   ],
-   "o": [
-    "Kuchen",
-    "Getränke",
-    "Salat",
-    "Obst",
-    "Würstchen",
-    "Brot",
-    "Käse",
-    "Schokolade"
-   ],
-   "D": [
-    [
-     "A",
-     "Lina, wir müssen das Picknick am Sonntag planen. Wer bringt was mit?"
-    ],
-    [
-     "K",
-     "Also, Oma macht ihren Apfelkuchen, das hat sie mir schon gesagt."
-    ],
-    [
-     "A",
-     "Wunderbar! Und Onkel Karl? Er könnte Brot mitbringen."
-    ],
-    [
-     "K",
-     "Nein, das kaufen wir am Samstag selbst. Onkel Karl hat ein großes Auto, er bringt Wasser und Saft mit."
-    ],
-    [
-     "A",
-     "Gute Idee. Tante Ute macht sicher wieder ihren Nudelsalat."
-    ],
-    [
-     "K",
-     "Ja, genau. Und ich gehe auf den Markt und kaufe Erdbeeren und Bananen."
-    ],
-    [
-     "A",
-     "Dann bringe ich die Würstchen mit, und ich grille sie auch!"
-    ],
-    [
-     "K",
-     "Super, Papa. Schokolade brauchen wir nicht, es ist zu warm."
-    ]
-   ]
-  },
-  "H3": [
-   {
-    "D": [
-     [
-      "T",
-      "Haben Sie schon gewählt?"
-     ],
-     [
-      "K",
-      "Ja, ich nehme den Fisch. Ach nein, Moment. Was ist die Tagessuppe?"
-     ],
-     [
-      "T",
-      "Tomatensuppe."
-     ],
-     [
-      "K",
-      "Hm, dann bleibe ich beim Fisch. Und ein Wasser bitte."
-     ]
-    ],
-    "q": [
-     "Was bestellt die Frau zu essen?",
-     [
-      "Fisch",
-      "Tomatensuppe",
-      "Salat"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "E",
-      "Entschuldigung, ich glaube, die Rechnung stimmt nicht."
-     ],
-     [
-      "A",
-      "Zwei Kaffee, zwei Stück Kuchen, ein Wasser ..."
-     ],
-     [
-      "E",
-      "Wasser hatten wir nicht."
-     ],
-     [
-      "A",
-      "Oh, das tut mir leid. Dann sind es zwölf Euro."
-     ]
-    ],
-    "q": [
-     "Was ist das Problem?",
-     [
-      "Die Rechnung ist falsch.",
-      "Der Kuchen schmeckt nicht.",
-      "Der Kaffee ist kalt."
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "K",
-      "Wie viele Eier brauchst du für den Kuchen? Vier?"
-     ],
-     [
-      "T",
-      "Nein, im Rezept stehen drei."
-     ],
-     [
-      "K",
-      "Gut, dann bleiben noch fünf für das Frühstück."
-     ]
-    ],
-    "q": [
-     "Wie viele Eier braucht man für den Kuchen?",
-     [
-      "Drei",
-      "Vier",
-      "Fünf"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "A",
-      "Wo wollen wir am Freitag essen? Beim Griechen?"
-     ],
-     [
-      "E",
-      "Da waren wir erst letzte Woche. Und das chinesische Restaurant hat geschlossen."
-     ],
-     [
-      "A",
-      "Dann gehen wir zum Italiener."
-     ],
-     [
-      "E",
-      "Einverstanden."
-     ]
-    ],
-    "q": [
-     "Wo essen die beiden am Freitag?",
-     [
-      "Im italienischen Restaurant",
-      "Im griechischen Restaurant",
-      "Im chinesischen Restaurant"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "K",
-      "Möchtest du noch ein Stück Fleisch, Tim?"
-     ],
-     [
-      "T",
-      "Nein danke, ich bin satt. Aber es hat sehr gut geschmeckt."
-     ],
-     [
-      "K",
-      "Und einen Nachtisch? Es gibt Eis."
-     ],
-     [
-      "T",
-      "Na ja, für Eis habe ich immer Platz!"
-     ]
-    ],
-    "q": [
-     "Was möchte Tim noch essen?",
-     [
-      "Eis",
-      "Fleisch",
-      "Nichts mehr"
-     ]
-    ]
-   }
-  ],
-  "H4": {
-   "i": "Sie hören im Radio ein Interview mit der Köchin Marlene Fuchs.",
+   "i": "Sie hören im Radio ein Interview mit einer Frau, die einen Tauschladen gegründet hat.",
    "D": [
     [
      "T",
-     "Frau Fuchs, Sie kochen in einer Schule für dreihundert Kinder. Was essen Kinder am liebsten?"
+     "Herzlich willkommen beim „Thema am Mittag“. In Bremen gibt es ein Geschäft, in dem man ohne Geld einkaufen kann. Gegründet hat es Annette Wiegand. Frau Wiegand, wie funktioniert das?"
     ],
     [
-     "K",
-     "Nudeln! Nudeln mit Tomatensoße könnte ich jeden Tag kochen."
-    ],
-    [
-     "T",
-     "Und was mögen sie nicht?"
-    ],
-    [
-     "K",
-     "Fisch und Spinat sind schwierig. Aber wenn die Kinder selbst kochen, essen sie fast alles. Deshalb kommt jeden Montag eine Klasse zu mir in die Küche."
+     "R",
+     "Hallo! Wer etwas bringt, bekommt dafür Punkte, und mit diesen Punkten kann er sich etwas anderes aussuchen. Eine Jacke hat zum Beispiel fünf Punkte, ein Buch hat einen. Wichtig ist, dass die Sachen sauber sind und funktionieren."
     ],
     [
      "T",
-     "Haben Sie früher auch in einer Schule gearbeitet?"
+     "Wie sind Sie auf die Idee gekommen?"
     ],
     [
-     "K",
-     "Nein, ich war Köchin in einem teuren Hotel. Dort musste ich immer bis Mitternacht arbeiten. Jetzt bin ich um fünfzehn Uhr fertig."
-    ],
-    [
-     "T",
-     "Woher kommen Ihre Lebensmittel?"
-    ],
-    [
-     "K",
-     "Gemüse und Obst kaufen wir bei Bauern aus der Region. Das ist ein bisschen teurer, aber es schmeckt besser."
+     "R",
+     "Nach dem Tod meiner Tante musste ich ihr Haus ausräumen. Auf dem Dachboden standen Kisten mit Geschirr, noch originalverpackt. Sie hatte es für besondere Gelegenheiten aufgehoben, und die kamen nie. Da habe ich gedacht: Diese Dinge müssen zu Menschen, die sie benutzen."
     ],
     [
      "T",
-     "Kochen Sie zu Hause auch?"
+     "Wer kommt zu Ihnen?"
     ],
     [
-     "K",
-     "Zu Hause kocht mein Mann! Er ist Lehrer, aber er kocht hervorragend."
+     "R",
+     "Am Anfang dachte ich, dass vor allem Menschen mit wenig Geld kommen. Das stimmt nur zum Teil. Viele könnten sich alles neu kaufen, wollen es aber nicht. Und erstaunlich viele junge Eltern sind dabei, denn Kinder wachsen ja schnell aus allem heraus."
+    ],
+    [
+     "T",
+     "Gibt es Dinge, die Sie nicht annehmen?"
+    ],
+    [
+     "R",
+     "Ja, große Möbel, weil uns der Platz fehlt. Und leider auch Lexika. Die will wirklich niemand mehr haben. Am schnellsten sind Fahrräder weg, die stehen oft nicht einmal eine Stunde bei uns."
+    ],
+    [
+     "T",
+     "Wie bezahlen Sie die Miete, wenn bei Ihnen kein Geld fließt?"
+    ],
+    [
+     "R",
+     "Das ist unser schwierigster Punkt. Die Stadt hat uns im ersten Jahr unterstützt, danach nicht mehr. Seit letztem Herbst haben wir im hinteren Raum ein kleines Café. Dort bezahlt man ganz normal, und davon können wir die Miete finanzieren."
+    ],
+    [
+     "T",
+     "Sind alle Kunden ehrlich?"
+    ],
+    [
+     "R",
+     "Fast alle. Einmal hat jemand etwas bei uns geholt und danach im Internet verkauft. Das hat mich geärgert. Aber deshalb kontrolliere ich nicht jeden. Ohne Vertrauen würde so ein Laden keinen Sinn ergeben."
+    ],
+    [
+     "T",
+     "Und was wünschen Sie sich für die Zukunft?"
+    ],
+    [
+     "R",
+     "Dass ich nicht mehr alles allein organisieren muss. Wir haben zwar zwölf freiwillige Helfer, aber ich suche jemanden, der die Leitung mit mir teilt."
+    ],
+    [
+     "T",
+     "Vielleicht hört ja gerade jemand zu. Danke für Ihren Besuch, Frau Wiegand!"
     ]
    ],
    "Q": [
     [
-     "Kinder essen gern Nudeln.",
+     "Wie kauft man im Laden von Frau Wiegand ein?",
+     [
+      "Man sammelt Punkte mit gebrauchten Dingen.",
+      "Man bezahlt für jede Sache einen festen Preis.",
+      "Man arbeitet einige Stunden im Laden mit."
+     ]
+    ],
+    [
+     "Wie kam sie auf die Idee?",
+     [
+      "Sie fand unbenutzte Sachen im Haus einer Verwandten.",
+      "Sie hatte zu wenig Geld für neues Geschirr.",
+      "Sie hatte selbst zu viele Dinge gekauft."
+     ]
+    ],
+    [
+     "Was sagt sie über ihre Kunden?",
+     [
+      "Viele hätten genug Geld für neue Dinge.",
+      "Die meisten haben sehr wenig Geld.",
+      "Junge Leute kommen nur selten."
+     ]
+    ],
+    [
+     "Was ist im Laden besonders beliebt?",
+     [
+      "Räder",
+      "Bücher",
+      "Möbel"
+     ]
+    ],
+    [
+     "Womit wird die Miete heute bezahlt?",
+     [
+      "Mit den Einnahmen aus dem Café",
+      "Mit der Unterstützung der Stadt",
+      "Mit dem Verkauf im Internet"
+     ]
+    ],
+    [
+     "Was wünscht sich Frau Wiegand?",
+     [
+      "Eine zweite Person für die Leitung",
+      "Einen größeren Raum für den Laden",
+      "Eine bessere Kontrolle der Kunden"
+     ]
+    ]
+   ]
+  },
+  "H3": {
+   "i": "Sie hören im Radio ein Gespräch zum Thema „Sollten Geschäfte auch am Sonntag öffnen?“.",
+   "s": [
+    "Moderator",
+    "Frau Pohl, Ladenbesitzerin",
+    "Herr Seidel, Gewerkschafter"
+   ],
+   "D": [
+    [
+     "T",
+     "In Deutschland bleiben die meisten Geschäfte sonntags geschlossen. Soll das so bleiben? Das diskutiere ich mit Frau Pohl, die ein Schuhgeschäft besitzt, und mit Herrn Seidel von der Gewerkschaft. Frau Pohl, was meinen Sie?"
+    ],
+    [
+     "E",
+     "Ich würde gern selbst entscheiden, wann ich öffne. Im Internet kann man rund um die Uhr Schuhe bestellen, und ich muss zusehen, wie meine Kunden abwandern. Das ist kein fairer Wettbewerb."
+    ],
+    [
+     "A",
+     "Ich verstehe Ihre Sorge. Aber denken Sie an die Verkäuferinnen. Viele arbeiten schon jeden Samstag. Der Sonntag ist oft der einzige Tag, an dem die ganze Familie zusammen ist."
+    ],
+    [
+     "E",
+     "Bei mir würde niemand gezwungen. Zwei meiner Mitarbeiterinnen sind Studentinnen, die würden gern sonntags arbeiten, weil sie unter der Woche Vorlesungen haben."
+    ],
+    [
+     "T",
+     "Ich gebe zu, dass ich mich als Kunde manchmal ärgere, wenn am Sonntag die Milch fehlt und alles zu ist."
+    ],
+    [
+     "A",
+     "Dann müssen Sie besser planen! Im Ernst: Die Menschen haben nicht mehr Geld, nur weil länger geöffnet ist. Sie verteilen ihre Einkäufe bloß auf sieben Tage. Der Umsatz steigt also nicht."
+    ],
+    [
+     "E",
+     "Das sehe ich anders. An den vier Sonntagen, an denen wir im Jahr öffnen dürfen, verdiene ich mehr als an einem normalen Samstag."
+    ],
+    [
+     "A",
+     "Eben weil es selten ist! Wäre jeder Sonntag offen, gäbe es diesen Effekt nicht mehr."
+    ],
+    [
+     "T",
+     "Es geht aber auch um die Stimmung in der Stadt. Sonntags wirken manche Innenstädte wie ausgestorben."
+    ],
+    [
+     "A",
+     "Dafür braucht man keine Kaufhäuser. Man könnte Konzerte veranstalten oder Museen gratis öffnen. Eine Stadt ist mehr als ein Einkaufszentrum."
+    ],
+    [
+     "E",
+     "Da stimme ich Ihnen sogar zu. Aber warum nicht beides? Nach dem Museum könnten die Leute bei mir vorbeischauen."
+    ],
+    [
+     "T",
+     "Vielleicht wäre das ein Kompromiss. Ich danke Ihnen für die lebhafte Diskussion!"
+    ]
+   ],
+   "Q": [
+    [
+     "Der Onlinehandel hat einen ungerechten Vorteil.",
      1
     ],
     [
-     "Die Kinder dürfen nicht in die Küche.",
+     "Der freie Sonntag ist für Familien wichtig.",
+     2
+    ],
+    [
+     "Manche Angestellte hätten Interesse an Sonntagsarbeit.",
+     1
+    ],
+    [
+     "Es ist lästig, sonntags nichts einkaufen zu können.",
      0
     ],
     [
-     "Frau Fuchs hat früher in einem Hotel gearbeitet.",
-     1
+     "Durch längere Öffnungszeiten wird insgesamt nicht mehr gekauft.",
+     2
     ],
     [
-     "Das Gemüse kommt aus dem Ausland.",
-     0
+     "Kulturelle Angebote könnten die Innenstadt beleben.",
+     2
+    ]
+   ]
+  },
+  "H4": {
+   "i": "Sie hören einen Vortrag zum Thema „Was passiert mit unserer alten Kleidung?“.",
+   "D": [
+    [
+     "K",
+     "Liebe Gäste, schön, dass Sie heute in unser Umweltzentrum gekommen sind. Ich heiße Dorothea Lang und habe zwanzig Jahre lang als Einkäuferin für ein großes Modehaus gearbeitet. Vor sechs Jahren habe ich die Seite gewechselt. Heute erzähle ich Ihnen, was mit unserer Kleidung geschieht, wenn wir sie nicht mehr tragen wollen."
     ],
     [
-     "Zu Hause kocht ihr Mann.",
-     1
+     "K",
+     "Beginnen wir in Ihrem Schrank. Wenn ich Menschen frage, wie viele Kleidungsstücke sie besitzen, nennen sie meistens die Hälfte der richtigen Zahl. Und vieles davon wurde höchstens zweimal getragen. Zählen Sie heute Abend einmal nach!"
+    ],
+    [
+     "K",
+     "Irgendwann kommt die Hose in den Container an der Straßenecke. Viele denken, dass sie dann direkt an arme Menschen in der eigenen Stadt verschenkt wird. Das ist nur selten der Fall. Das meiste wird verkauft, sortiert und ins Ausland transportiert."
+    ],
+    [
+     "K",
+     "In den Sortierbetrieben entscheiden Mitarbeiter in wenigen Sekunden: Ist das Stück noch gut, oder wird daraus ein Putzlappen? Diese Arbeit kann bis heute keine Maschine wirklich ersetzen, denn man muss den Stoff fühlen."
+    ],
+    [
+     "K",
+     "Warum macht man aus alten Pullovern nicht einfach neue? Das Problem sind die gemischten Stoffe. Wenn Baumwolle und Kunststoff miteinander verbunden sind, lassen sie sich kaum noch trennen. Ein Pullover aus reiner Wolle ist dagegen viel leichter wiederzuverwerten. Schauen Sie deshalb beim Kauf auf das kleine Etikett."
+    ],
+    [
+     "K",
+     "Was können Sie noch tun? Am besten ist es, Kleidung länger zu tragen. Lernen Sie, einen Knopf anzunähen. Das klingt altmodisch, aber in meinen Kursen sitzen inzwischen mehr Zwanzigjährige als Rentner, und auch immer mehr Männer."
+    ],
+    [
+     "K",
+     "Kritisch sehe ich dagegen die Rabatte, die manche Geschäfte geben, wenn man alte Kleidung zurückbringt. Das klingt umweltfreundlich. In Wirklichkeit sollen Sie damit nur dazu gebracht werden, sofort wieder etwas Neues zu kaufen."
+    ],
+    [
+     "K",
+     "Zum Abschluss lade ich Sie herzlich ein: Am ersten Sonntag im Monat findet hier unsere Tauschparty statt. Bringen Sie höchstens zehn Teile mit, und nehmen Sie mit, was Ihnen gefällt. Der Eintritt ist frei, wir bitten nur um einen Kuchen für das Büfett. Vielen Dank für Ihr Interesse!"
+    ]
+   ],
+   "Q": [
+    [
+     "Was hat Frau Lang früher gemacht?",
+     [
+      "Sie hat für ein Modeunternehmen gearbeitet.",
+      "Sie hat ein Umweltzentrum gegründet.",
+      "Sie hat selbst Kleidung entworfen."
+     ]
+    ],
+    [
+     "Was passiert, wenn sie nach der Zahl der Kleidungsstücke fragt?",
+     [
+      "Die Leute schätzen viel zu niedrig.",
+      "Die Leute wollen nicht antworten.",
+      "Die Leute zählen sofort alles nach."
+     ]
+    ],
+    [
+     "Was geschieht mit den meisten Sachen aus dem Container?",
+     [
+      "Sie werden in andere Länder gebracht.",
+      "Sie werden in der Stadt verschenkt.",
+      "Sie werden sofort verbrannt."
+     ]
+    ],
+    [
+     "Was sagt sie über die Arbeit in den Sortierbetrieben?",
+     [
+      "Man braucht dafür noch immer Menschen.",
+      "Man braucht dafür moderne Maschinen.",
+      "Man braucht dafür eine lange Ausbildung."
+     ]
+    ],
+    [
+     "Welche Kleidung lässt sich gut wiederverwerten?",
+     [
+      "Kleidung aus nur einem Material",
+      "Kleidung aus gemischten Stoffen",
+      "Kleidung mit einem kleinen Etikett"
+     ]
+    ],
+    [
+     "Wer besucht ihre Nähkurse?",
+     [
+      "Vor allem junge Leute",
+      "Vor allem ältere Leute",
+      "Nur Männer"
+     ]
+    ],
+    [
+     "Wie bewertet sie die Rabatte für alte Kleidung?",
+     [
+      "Sie dienen vor allem dem Verkauf.",
+      "Sie schützen die Umwelt wirklich.",
+      "Sie sind viel zu niedrig."
+     ]
+    ],
+    [
+     "Was soll man zur Tauschparty mitbringen?",
+     [
+      "Etwas zu essen",
+      "Etwas Kleingeld",
+      "Mindestens zehn Teile"
+     ]
     ]
    ]
   },
   "S1": {
-   "i": "Sie möchten heute Abend mit Ihrer Freundin Nina kochen. Schreiben Sie ihr eine SMS.",
+   "t": "Reparieren statt wegwerfen",
+   "i": "Sie schreiben einen Forumsbeitrag zum Thema „Wegwerfgesellschaft“.",
    "p": [
-    "Laden Sie Nina ein.",
-    "Schreiben Sie, was Sie kochen möchten.",
-    "Schreiben Sie, was Nina kaufen soll."
+    "Äußern Sie Ihre Meinung dazu, dass viele Dinge schnell weggeworfen werden.",
+    "Nennen Sie Gründe für dieses Verhalten.",
+    "Nennen Sie andere Möglichkeiten, mit alten oder kaputten Dingen umzugehen.",
+    "Nennen Sie Vorteile dieser Möglichkeiten."
    ],
-   "m": "Liebe Nina, hast du heute Abend Zeit? Ich möchte mit dir Pizza machen. Komm bitte um 18 Uhr zu mir. Kannst du Käse und Tomaten kaufen? Bis später! …"
+   "m": "In unserer Gesellschaft werden Dinge oft weggeworfen, obwohl man sie noch benutzen könnte. Ich finde diese Entwicklung sehr bedenklich, denn sie schadet der Umwelt und kostet viel Geld.\n\nEin Grund dafür ist, dass neue Geräte häufig billiger sind als eine Reparatur. Außerdem lassen sich viele Produkte gar nicht mehr öffnen, sodass nicht einmal ein Fachmann sie reparieren kann. Auch die Werbung spielt eine Rolle, weil sie uns ständig neue Wünsche einredet.\n\nEs gibt jedoch gute Alternativen. Kaputte Sachen können in einem Reparaturcafé mit Hilfe von Freiwilligen in Ordnung gebracht werden. Was man nicht mehr braucht, kann man verschenken, verkaufen oder tauschen.\n\nDie Vorteile liegen auf der Hand: Es entsteht weniger Müll, wertvolle Rohstoffe werden gespart, und andere Menschen freuen sich über die Dinge. Nebenbei lernt man etwas Neues.\n\nMeines Erachtens sollten auch die Hersteller verpflichtet werden, Ersatzteile anzubieten. Sonst wird der Müllberg immer weiter wachsen, und unsere Kinder müssen später die Folgen tragen."
   },
   "S2": {
-   "i": "Ihre Nachbarin, Frau Holm, hat Sie am Samstag zum Essen eingeladen. Schreiben Sie ihr eine E-Mail.",
+   "i": "Sie arbeiten in einem Kaufhaus. Am Samstag sollen Sie bei einem großen Sonderverkauf arbeiten, aber an diesem Tag heiratet Ihre Schwester. Schreiben Sie eine Nachricht an Ihre Vorgesetzte, Frau Maurer.",
    "p": [
-    "Bedanken Sie sich und sagen Sie, dass Sie kommen.",
-    "Schreiben Sie, was Sie nicht essen.",
-    "Fragen Sie, was Sie mitbringen können."
+    "Zeigen Sie Verständnis dafür, dass am Samstag viele Verkäufer gebraucht werden.",
+    "Beschreiben Sie Ihre Situation.",
+    "Machen Sie einen Vorschlag, wie das Problem gelöst werden kann.",
+    "Bitten Sie um eine Antwort."
    ],
-   "m": "Liebe Frau Holm,\nvielen Dank für die Einladung. Ich komme am Samstag sehr gern. Leider esse ich kein Fleisch, aber ich mag Fisch und Gemüse. Kann ich etwas mitbringen, zum Beispiel einen Nachtisch oder Getränke?\nViele Grüße\n…"
+   "m": "Sehr geehrte Frau Maurer,\n\nich habe gesehen, dass ich für den Sonderverkauf am Samstag eingeteilt bin. Mir ist klar, dass an diesem Tag besonders viele Kunden kommen und deshalb jede Verkäuferin gebraucht wird.\n\nLeider heiratet meine Schwester genau an diesem Samstag. Die Feier findet in einer anderen Stadt statt, sodass ich auch nicht früher oder später kommen kann. Es tut mir leid, dass ich Ihnen das erst jetzt mitteile.\n\nIch habe bereits nach einer Lösung gesucht: Meine Kollegin Frau Demir wäre bereit, meinen Dienst zu übernehmen. Dafür würde ich am folgenden Samstag für sie arbeiten. Außerdem könnte ich am Freitagabend länger bleiben und die Ware vorbereiten.\n\nWären Sie damit einverstanden? Ich würde mich über eine kurze Antwort sehr freuen.\n\nMit freundlichen Grüßen\n[Ihr Name]"
   },
   "P1": [
-   "Lieblingsessen?",
-   "Frühstück?",
-   "Kochen?",
-   "Restaurant?"
+   [
+    "Einkaufen heute",
+    [
+     "Beschreiben Sie mehrere Möglichkeiten (zum Beispiel Supermarkt, Wochenmarkt, Internet).",
+     "Beschreiben Sie eine Möglichkeit genauer.",
+     "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+    ]
+   ],
+   [
+    "Weniger Müll im Alltag",
+    [
+     "Beschreiben Sie mehrere Möglichkeiten (zum Beispiel Mehrweg, Reparieren, Tauschen).",
+     "Beschreiben Sie eine Möglichkeit genauer.",
+     "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+    ]
+   ]
   ],
   "P2": {
-   "q": "Wie essen Sie an einem normalen Tag?",
+   "q": "Sollte Plastikverpackung im Supermarkt verboten werden?",
    "p": [
-    "Was?",
-    "Wann?",
-    "Mit wem?",
-    "Selbst kochen?"
-   ]
-  },
-  "P3": {
-   "i": "Sie möchten am Samstag zusammen für eine Party einkaufen und kochen. Finden Sie einen Termin.",
-   "A": [
-    [
-     "8–10 Uhr",
-     "schlafen"
-    ],
-    [
-     "10–12 Uhr",
-     "Arzt und Apotheke"
-    ],
-    [
-     "15–16 Uhr",
-     "mit Mutter telefonieren"
-    ]
-   ],
-   "B": [
-    [
-     "9–11 Uhr",
-     "Tennis"
-    ],
-    [
-     "13–15 Uhr",
-     "Besuch von Onkel"
-    ],
-    [
-     "19–21 Uhr",
-     "Kino"
-    ]
-   ],
-   "r": "Zum Beispiel um 16 Uhr: Dann haben beide Zeit bis 19 Uhr."
-  },
-  "M": {
-   "q": [
-    [
-     "Was ist Ihr Lieblingsessen?",
-     "Mein Lieblingsessen ist Fisch mit Reis."
-    ],
-    [
-     "Was essen Sie zum Frühstück?",
-     "Meistens esse ich Brot mit Käse, und ich trinke Tee."
-    ],
-    [
-     "Können Sie gut kochen?",
-     "Ja, das hat mir meine Mutter gezeigt."
-    ],
-    [
-     "Wie oft gehen Sie ins Restaurant?",
-     "Einmal im Monat, meistens mit meiner Familie."
-    ]
-   ],
-   "t": "An einem normalen Tag esse ich dreimal. Um sieben Uhr frühstücke ich mit meiner Familie. Es gibt Brot, Käse, Eier und schwarzen Tee. Zu Mittag esse ich bei der Arbeit. Ich nehme oft einen Salat oder ein Brötchen mit, weil die Kantine teuer ist. Am Abend essen wir warm. Meine Frau und ich kochen zusammen, zum Beispiel Suppe, Gemüse mit Reis oder Fisch. Als Kind mochte ich kein Gemüse, aber heute esse ich es jeden Tag. Ich glaube, dass gesundes Essen sehr wichtig ist.",
-   "d": [
-    "Wir wollten doch am Samstag für die Party einkaufen und kochen. Hast du am Vormittag Zeit?",
-    "Von 9 bis 11 Uhr spiele ich Tennis. Vielleicht um 11 Uhr?",
-    "Das geht nicht, da bin ich noch beim Arzt und in der Apotheke. Und um 14 Uhr?",
-    "Da habe ich Besuch von meinem Onkel. Er bleibt bis 15 Uhr.",
-    "Um 15 Uhr telefoniere ich mit meiner Mutter. Passt dir 16 Uhr?",
-    "Ja, um 16 Uhr kann ich. Aber um 19 Uhr gehe ich ins Kino.",
-    "Drei Stunden sind genug. Was sollen wir kochen?",
-    "Ich möchte gern Pizza machen. Dann treffen wir uns um 16 Uhr am Supermarkt."
+    "Umwelt",
+    "Haltbarkeit der Lebensmittel",
+    "Preise für die Kunden",
+    "Situation in Ihrem Heimatland"
    ]
   }
  },
  {
   "n": 4,
-  "t": "Im Büro",
-  "s": "Termine, Telefon, Kollegen",
+  "t": "Städte und Gebäude",
   "G": [
    [
-    "Der Chef gibt ___ Mitarbeiter eine Aufgabe.",
+    "Das neue Rathaus ist viel ___ als das alte.",
+    [
+     "höher",
+     "hoher",
+     "höchsten",
+     "mehr hoch"
+    ],
+    "hoch – höher – am höchsten"
+   ],
+   [
+    "Von allen Stadtteilen gefällt mir die Altstadt ___.",
+    [
+     "am besten",
+     "am guten",
+     "besser",
+     "die beste"
+    ],
+    "gut – besser – am besten; beim Verb steht am + Superlativ."
+   ],
+   [
+    "Der Fernsehturm gehört zu den ___ Bauwerken des Landes.",
+    [
+     "höchsten",
+     "hohe",
+     "am höchsten",
+     "höchste"
+    ],
+    "Superlativ vor dem Nomen, Dativ Plural: den höchsten"
+   ],
+   [
+    "Die Wohnung ist nicht so hell, ___ ich gehofft hatte.",
+    [
+     "wie",
+     "als",
+     "dass",
+     "ob"
+    ],
+    "nicht so + Adjektiv + wie"
+   ],
+   [
+    "Die Renovierung hat länger gedauert, ___ wir erwartet hatten.",
+    [
+     "als",
+     "wie",
+     "dass",
+     "da"
+    ],
+    "Komparativ + als"
+   ],
+   [
+    "Je weiter man aus dem Zentrum hinausfährt, ___.",
+    [
+     "desto billiger werden die Wohnungen",
+     "desto die Wohnungen werden billiger",
+     "desto werden die Wohnungen billiger",
+     "die Wohnungen werden desto billiger"
+    ],
+    "je + Komparativ + Nebensatz, desto + Komparativ + Verb"
+   ],
+   [
+    "Das ist das Hochhaus, von ___ ich dir erzählt habe.",
     [
      "dem",
+     "das",
+     "dessen",
+     "der"
+    ],
+    "erzählen von + Dativ; das Hochhaus: von dem"
+   ],
+   [
+    "Die Nachbarn, mit ___ wir uns gut verstehen, ziehen leider aus.",
+    [
+     "denen",
      "den",
+     "deren",
+     "die"
+    ],
+    "Relativpronomen im Dativ Plural: denen"
+   ],
+   [
+    "Die Architektin, ___ Entwurf den Wettbewerb gewann, kommt aus Graz.",
+    [
+     "deren",
+     "dessen",
      "der",
-     "des"
+     "die"
     ],
-    "geben + Dativ (Person): dem Mitarbeiter"
+    "Relativpronomen im Genitiv, feminin: deren"
    ],
    [
-    "Können Sie ___ bitte helfen? Ich verstehe das Programm nicht.",
+    "Der Stadtteil, ___ wir gewohnt haben, wurde komplett umgebaut.",
     [
-     "mir",
-     "mich",
-     "ich",
-     "mein"
+     "in dem",
+     "in den",
+     "wohin",
+     "woher"
     ],
-    "helfen + Dativ: mir"
+    "wohnen in + Dativ (Wo?): in dem"
    ],
    [
-    "Wo ist Frau Rot? Ich habe ___ heute noch nicht gesehen.",
+    "Alles, ___ der Vermieter versprochen hat, steht im Vertrag.",
     [
-     "sie",
-     "ihr",
-     "ihn",
-     "ihnen"
+     "was",
+     "das",
+     "welches",
+     "wo"
     ],
-    "sehen + Akkusativ: sie"
+    "Nach alles, nichts, etwas steht das Relativpronomen was."
    ],
    [
-    "Herr Kurz hat angerufen. Bitte rufen Sie ___ zurück.",
+    "In Berlin gibt es viele Altbauten, ___ in meiner Heimatstadt fast nur moderne Häuser stehen.",
     [
-     "ihn",
-     "ihm",
-     "er",
-     "sein"
+     "während",
+     "dagegen",
+     "im Gegensatz zu",
+     "trotzdem"
     ],
-    "zurückrufen + Akkusativ: ihn"
+    "während leitet einen Nebensatz mit einem Gegensatz ein."
    ],
    [
-    "Passt ___ der Termin am Montag, Frau Schulz?",
+    "Im Erdgeschoss ist es dunkel. Die oberen Etagen sind ___ sehr hell.",
     [
-     "Ihnen",
-     "Sie",
-     "Ihr",
-     "sie"
+     "dagegen",
+     "während",
+     "wohingegen",
+     "gegenüber"
     ],
-    "passen + Dativ, formell: Ihnen"
+    "dagegen steht im Hauptsatz und zeigt einen Gegensatz."
    ],
    [
-    "Der Drucker ist neu. Ich erkläre ___ gern, wie er funktioniert.",
+    "Wir haben uns für eine Wohnung mit ___ Blick auf den Fluss entschieden.",
     [
-     "euch",
-     "du",
-     "euer",
-     "eure"
+     "schönem",
+     "schönen",
+     "schöner",
+     "schönes"
     ],
-    "erklären + Dativ (Person): euch"
+    "Adjektiv ohne Artikel, Dativ maskulin (der Blick): -em"
    ],
    [
-    "Die Besprechung beginnt ___ 14 Uhr.",
+    "Trotz ___ Lage ist die Miete nicht besonders hoch.",
     [
-     "um",
-     "am",
-     "im",
-     "von"
+     "zentraler",
+     "zentralen",
+     "zentrale",
+     "zentralem"
     ],
-    "Uhrzeit: um"
-   ],
-   [
-    "Mein Urlaub beginnt ___ 3. August.",
-    [
-     "am",
-     "im",
-     "um",
-     "an"
-    ],
-    "Datum: am"
-   ],
-   [
-    "___ Winter haben wir weniger Aufträge.",
-    [
-     "Im",
-     "Am",
-     "Um",
-     "In"
-    ],
-    "Jahreszeiten und Monate: im"
-   ],
-   [
-    "Ich arbeite schon ___ fünf Jahren in dieser Firma.",
-    [
-     "seit",
-     "vor",
-     "ab",
-     "für"
-    ],
-    "seit + Dativ: Es dauert bis heute."
-   ],
-   [
-    "___ dem Essen wasche ich mir die Hände, dann setze ich mich an den Tisch.",
-    [
-     "Vor",
-     "Nach",
-     "Bis",
-     "Seit"
-    ],
-    "Zuerst Hände waschen, dann essen: vor dem Essen"
-   ],
-   [
-    "Heute ist der ___ Mai.",
-    [
-     "zwölfte",
-     "zwölf",
-     "zwölften",
-     "zwölfter"
-    ],
-    "Datum im Nominativ: der zwölfte"
-   ],
-   [
-    "Können Sie mir sagen, ___ Herr Lang heute im Büro ist?",
-    [
-     "ob",
-     "dass",
-     "wenn",
-     "was"
-    ],
-    "Indirekte Ja/Nein-Frage: ob"
-   ],
-   [
-    "Wissen Sie, ___?",
-    [
-     "wann der Chef kommt",
-     "wann kommt der Chef",
-     "der Chef wann kommt",
-     "wann der Chef kommen"
-    ],
-    "Indirekte Frage: Das Verb steht am Ende."
-   ],
-   [
-    "Ich schicke ___ die Rechnung.",
-    [
-     "der Kundin",
-     "die Kundin",
-     "den Kunde",
-     "das Kunde"
-    ],
-    "schicken + Dativ (Person) + Akkusativ (Sache)"
+    "Adjektiv ohne Artikel, Genitiv feminin (die Lage): -er"
    ]
   ],
   "L1": {
-   "h": "Ein Hund im Büro",
-   "x": [
-    "In der Firma Webdesign Krüger in Kiel gibt es einen besonderen Kollegen. Er heißt Bruno, ist vier Jahre alt und liegt meistens unter dem Schreibtisch. Bruno ist ein Hund. Er gehört der Chefin, Katja Krüger.",
-    "„Am Anfang war Bruno nur einmal in der Woche hier“, sagt sie. „Mein Mann hatte dann einen neuen Job, und Bruno konnte nicht mehr allein zu Hause bleiben.“ Zuerst fragte sie alle zehn Mitarbeiter, ob das ein Problem ist. Nur ein Kollege hatte Angst vor Hunden. Er bekam ein Büro in einem anderen Stock. Heute geht er mit Bruno spazieren!",
-    "Es gibt aber auch Regeln: Bruno darf nicht in die Küche, und bei Besprechungen mit Kunden wartet er im Nebenzimmer. „Der Hund ist gut für uns“, meint der Mitarbeiter Sven Otte. „Wir machen mehr Pausen und lachen öfter.“ Eine Studie zeigt auch, dass Menschen mit Tieren im Büro weniger Stress haben."
+   "i": "Sie lesen in einem Forum, wie Menschen wohnen.",
+   "P": [
+    [
+     "Milan",
+     "Seit einem halben Jahr lebe ich in einer Wohngemeinschaft mit drei Rentnern. Für mein Zimmer bezahle ich fast nichts, dafür helfe ich im Garten und beim Einkaufen. Meine Freunde haben mich zuerst ausgelacht. Inzwischen kommen sie gern vorbei, weil Herr Krause wunderbar kocht. Nur laute Musik ist nach zwanzig Uhr nicht erlaubt. Daran musste ich mich erst gewöhnen, aber für mein Studium ist die Ruhe eigentlich gut."
+    ],
+    [
+     "Nadja",
+     "Wir haben fünf Jahre lang nach einem Haus im Grünen gesucht und es endlich gefunden. Die Kinder waren begeistert, doch ich habe den Schritt schon bereut. Mein Weg zur Arbeit dauert jetzt neunzig Minuten statt fünfzehn. Der letzte Bus fährt um neunzehn Uhr, sodass ich abends ständig jemanden abholen muss. Mein Mann arbeitet zu Hause und versteht nicht, warum ich zurück in die Stadt möchte."
+    ],
+    [
+     "Oskar",
+     "Meine Wohnung liegt im vierzehnten Stock. Viele rümpfen die Nase, wenn sie Hochhaus hören, und denken an Lärm und Schmutz. Dabei kennt man sich bei uns, und jeden Sommer feiern wir gemeinsam auf der Wiese. Der Blick über die Stadt ist großartig. Ärgerlich ist nur der Aufzug, der mindestens einmal im Monat ausfällt. Ausziehen würde ich deswegen aber nie, ich wohne hier seit meiner Kindheit."
+    ],
+    [
+     "Petra",
+     "Ich habe mir ein Haus auf Rädern gebaut, zweiundzwanzig Quadratmeter groß. Nach meiner Scheidung wollte ich mit weniger auskommen. Das Bauen habe ich mir mit Videos selbst beigebracht, nur für die Elektrik kam ein Fachmann. Am schwierigsten war nicht das Bauen, sondern einen Platz zu finden, auf dem ich legal stehen darf. Die Behörden wussten einfach nicht, wie sie mit mir umgehen sollten."
+    ]
    ],
    "Q": [
     [
-     "Wem gehört Bruno?",
-     [
-      "Der Chefin",
-      "Einem Kunden",
-      "Sven Otte"
-     ]
+     "Wer ist mit dem neuen Wohnort unzufrieden?",
+     1
     ],
     [
-     "Warum kommt Bruno jeden Tag ins Büro?",
-     [
-      "Zu Hause hat niemand Zeit für ihn.",
-      "Die Kunden mögen ihn.",
-      "Der Mann der Chefin arbeitet dort."
-     ]
+     "Wer arbeitet für einen Teil der Miete?",
+     0
     ],
     [
-     "Was machte die Chefin zuerst?",
-     [
-      "Sie sprach mit allen Mitarbeitern.",
-      "Sie suchte ein neues Büro.",
-      "Sie kaufte einen zweiten Hund."
-     ]
+     "Wer hatte Schwierigkeiten mit Ämtern?",
+     3
     ],
     [
-     "Wo darf Bruno nicht sein?",
-     [
-      "In der Küche",
-      "Unter dem Schreibtisch",
-      "Im Nebenzimmer"
-     ]
+     "Wer lebt schon sehr lange am selben Ort?",
+     2
     ],
     [
-     "Was sagt Sven Otte?",
-     [
-      "Die Stimmung ist besser.",
-      "Die Arbeit dauert länger.",
-      "Der Hund ist zu laut."
-     ]
+     "Wer muss am Abend Rücksicht auf Mitbewohner nehmen?",
+     0
+    ],
+    [
+     "Wer hat sich handwerkliche Fähigkeiten selbst angeeignet?",
+     3
+    ],
+    [
+     "Wer ärgert sich über Vorurteile gegenüber der eigenen Wohnform?",
+     2
+    ],
+    [
+     "Wer verliert viel Zeit durch den Arbeitsweg?",
+     1
+    ],
+    [
+     "Wer hat das Leben nach einer Trennung verändert?",
+     3
     ]
    ]
   },
   "L2": {
-   "h": "Bürohaus Am Markt",
-   "b": [
-    [
-     "4. Stock",
-     "Direktion, Konferenzraum"
-    ],
-    [
-     "3. Stock",
-     "Personalabteilung, Buchhaltung"
-    ],
-    [
-     "2. Stock",
-     "Marketing, Verkauf"
-    ],
-    [
-     "1. Stock",
-     "Technik und Computer, Poststelle"
-    ],
-    [
-     "Erdgeschoss",
-     "Empfang, Kantine, Garderobe"
-    ]
+   "h": "Ein Garten auf dem Dach",
+   "x": [
+    "Wer im Sommer durch die Innenstadt von Essen geht, spürt die Hitze zwischen den Häusern. {1} Dort oben, auf dem Dach eines ehemaligen Parkhauses, summen Bienen, und es riecht nach Tomaten.",
+    "Den Garten hat eine Gruppe von Nachbarn angelegt. {2} Erst als ein Gutachter bestätigt hatte, dass das Dach das Gewicht der Erde trägt, durften sie beginnen. {3} Einen Aufzug gab es nämlich nicht.",
+    "Heute arbeiten hier rund sechzig Menschen. {4} Bezahlt wird mit Zeit: Wer eine Fläche nutzt, hilft zwei Stunden im Monat bei gemeinsamen Aufgaben. {5} Eine Rentnerin aus Portugal zeigt zum Beispiel den Studenten, wie man Bohnen richtig pflanzt.",
+    "Auch die Stadt ist inzwischen überzeugt. Messungen haben ergeben, dass die Wohnungen unter dem Dach im Sommer deutlich kühler bleiben. {6} Drei Schulen und ein Krankenhaus haben bereits Interesse angemeldet."
    ],
-   "Q": [
-    [
-     "Ihr Computer ist kaputt.",
-     "1. Stock",
-     "2. Stock",
-     0
-    ],
-    [
-     "Sie haben eine Frage zu Ihrem Arbeitsvertrag.",
-     "4. Stock",
-     "3. Stock",
-     1
-    ],
-    [
-     "Sie möchten zu Mittag essen.",
-     "2. Stock",
-     "4. Stock",
-     2
-    ],
-    [
-     "Sie haben eine Besprechung mit vielen Leuten.",
-     "4. Stock",
-     "1. Stock",
-     0
-    ],
-    [
-     "Sie möchten ein Paket schicken.",
-     "Erdgeschoss",
-     "2. Stock",
-     2
-    ]
+   "S": [
+    "Fünf Stockwerke höher ist es dagegen angenehm.",
+    "Zwei Jahre lang mussten sie auf die Genehmigung warten.",
+    "Tausende Eimer wurden anschließend zu Fuß nach oben getragen.",
+    "Jeder von ihnen hat ein eigenes kleines Beet.",
+    "Dabei lernen sich Leute kennen, die sonst kaum miteinander sprechen würden.",
+    "Deshalb sollen in den nächsten Jahren weitere Dächer bepflanzt werden.",
+    "Aus diesem Grund sind dort keine Besucher erlaubt.",
+    "Das Parkhaus wird jeden Morgen um sechs Uhr geöffnet."
    ]
   },
   "L3": {
-   "b": "Besuch aus Spanien",
+   "h": "Das Kaufhaus, in dem man jetzt lernt",
    "x": [
-    "Lieber Herr Winter,",
-    "vielen Dank für Ihre E-Mail. Wir freuen uns sehr, dass Sie am 14. März nach Stuttgart kommen. Leider hat sich der Plan etwas geändert: Unsere Besprechung beginnt nicht um neun, sondern erst um elf Uhr. Frau Doktor Haller kommt an diesem Tag direkt aus Paris.",
-    "Ich habe für Sie ein Zimmer im Hotel Park reserviert. Es liegt nur fünf Minuten von unserem Büro entfernt, Sie können also zu Fuß gehen. Vom Flughafen nehmen Sie am besten die S-Bahn, denn ein Taxi braucht am Morgen sehr lange.",
-    "Am Abend möchten wir Sie gern zum Essen einladen. Können Sie mir bitte noch schreiben, ob Sie Vegetarier sind? Die Unterlagen für die Besprechung schicke ich Ihnen am Montag.",
-    "Mit freundlichen Grüßen",
-    "Monika Seidel"
+    "Dreißig Jahre lang kauften die Bewohner von Hollerstadt im Kaufhaus am Markt ihre Hemden, Töpfe und Weihnachtsgeschenke. Dann schloss es, und der graue Bau mit den verklebten Fenstern wurde zum Symbol für die sterbende Innenstadt. Heute stehen dort, wo früher Parfüm verkauft wurde, Bücherregale. Seit September befindet sich in dem Gebäude die Gesamtschule.",
+    "Dass es so weit kam, ist der Architektin Yvonne Tesch zu verdanken. Der Stadtrat hatte den Abriss bereits beschlossen, als sie in einer Bürgerversammlung aufstand und ihre Zeichnungen zeigte. „Ein Kaufhaus hat hohe Räume, breite Treppen und stabile Decken“, erklärte sie damals. „Genau das braucht eine Schule.“ Außerdem werde bei einem Umbau viel weniger Material verbraucht als bei einem Neubau.",
+    "Billig war das Projekt nicht. Weil Kaufhäuser kaum Fenster haben, fehlte im Inneren das Tageslicht. Man schnitt deshalb eine große Öffnung in alle Decken und setzte ein Glasdach darauf. Allein das verschlang ein Fünftel des Geldes. Am Ende kostete der Umbau etwa so viel wie ein neues Haus, dafür war er anderthalb Jahre früher fertig.",
+    "Die Schülerinnen und Schüler haben sich schnell eingelebt. Besonders die alten Rolltreppen gefallen ihnen, obwohl sie nicht mehr fahren: Auf den Stufen sitzen sie in den Pausen. Die Lehrerin Britta Heim ist ebenfalls zufrieden, hat aber einen Wunsch. Einen richtigen Schulhof gibt es nicht, und der Marktplatz vor der Tür ist mittwochs und samstags voller Stände.",
+    "Den größten Gewinn hatte wohl die Nachbarschaft. Mit achthundert Jugendlichen kehrte das Leben zurück. Zwei Bäckereien und eine Buchhandlung haben neu eröffnet. Einige Anwohner klagen zwar über den Lärm, doch die Mehrheit freut sich. Aus anderen Städten reisen inzwischen Delegationen an. Tesch rät ihnen, nichts zu kopieren: Jedes Gebäude müsse man zuerst genau kennenlernen, bevor man entscheide, was daraus werden könne."
    ],
    "Q": [
     [
-     "Die Besprechung beginnt",
+     "Was wollte die Stadt ursprünglich mit dem Kaufhaus machen?",
      [
-      "um elf Uhr.",
-      "um neun Uhr.",
-      "am Montag."
+      "Sie wollte es abreißen lassen.",
+      "Sie wollte es wieder eröffnen.",
+      "Sie wollte es günstig verkaufen."
      ]
     ],
     [
-     "Der Plan ist anders, weil",
+     "Warum hielt Yvonne Tesch das Gebäude für geeignet?",
      [
-      "Frau Haller später kommt.",
-      "Herr Winter krank ist.",
-      "das Hotel voll ist."
+      "Es hat viel Platz und ist solide gebaut.",
+      "Es liegt sehr nah an der alten Schule.",
+      "Es hat große Fenster und viel Licht."
      ]
     ],
     [
-     "Vom Hotel zum Büro kann Herr Winter",
+     "Was sagt der Text über die Kosten?",
      [
-      "laufen.",
-      "mit dem Taxi fahren.",
-      "mit der S-Bahn fahren."
+      "Der Umbau war ungefähr so teuer wie ein Neubau.",
+      "Der Umbau war viel billiger als ein Neubau.",
+      "Der Umbau wurde wegen der Treppen sehr teuer."
      ]
     ],
     [
-     "Frau Seidel möchte wissen,",
+     "Was machen die Jugendlichen mit den Rolltreppen?",
      [
-      "was Herr Winter isst.",
-      "wann Herr Winter ankommt.",
-      "ob Herr Winter ein Hotel braucht."
+      "Sie nutzen sie als Sitzplätze.",
+      "Sie fahren damit in ihre Klassen.",
+      "Sie haben sie selbst repariert."
      ]
     ],
     [
-     "Am Montag bekommt Herr Winter",
+     "Was fehlt der Lehrerin Britta Heim?",
      [
-      "Papiere für die Besprechung.",
-      "eine Einladung zum Essen.",
-      "ein Flugticket."
+      "Ein eigener Platz im Freien",
+      "Ein ruhiger Raum für Lehrer",
+      "Ein größerer Unterrichtsraum"
+     ]
+    ],
+    [
+     "Was empfiehlt Yvonne Tesch anderen Städten?",
+     [
+      "Für jedes Haus eine eigene Lösung zu suchen",
+      "Das Modell von Hollerstadt zu übernehmen",
+      "Zuerst die Anwohner nach ihrer Meinung zu fragen"
      ]
     ]
    ]
   },
   "L4": {
-   "i": "Sechs Personen suchen im Internet nach Angeboten für Beruf und Büro.",
-   "A": [
-    [
-     "www.buero-moebel.de",
-     "Schreibtische, Stühle und Regale für Ihr Büro. Wir liefern kostenlos."
-    ],
-    [
-     "www.telefontraining.de",
-     "Sicher telefonieren im Beruf: Kurs an zwei Abenden, auch auf Englisch."
-    ],
-    [
-     "www.druck-express.de",
-     "Wir drucken Ihre Visitenkarten und Einladungen in 24 Stunden."
-    ],
-    [
-     "www.putzteam.de",
-     "Wir putzen Ihr Büro, auch nachts und am Wochenende."
-    ],
-    [
-     "www.jobs-teilzeit.de",
-     "Stellen für 10 bis 20 Stunden pro Woche. Finden Sie Arbeit in Ihrer Stadt!"
-    ],
-    [
-     "www.mittag-im-buero.de",
-     "Frische Salate und Suppen, wir bringen sie direkt an Ihren Schreibtisch."
-    ]
+   "i": "Eine Zeitschrift fragt: Sollten Autos aus der Innenstadt verbannt werden?",
+   "T": [
+    "Seit bei uns die Hauptstraße gesperrt ist, kann ich wieder bei offenem Fenster schlafen. Keine Motoren, kein Hupen. Ich wünsche allen Städten diese Stille.",
+    "Mein Mann sitzt im Rollstuhl. Ohne Auto kommen wir weder zum Arzt noch ins Theater. Bei solchen Plänen vergisst man gern, dass nicht jeder zu Fuß gehen kann.",
+    "Ich führe ein Möbelgeschäft im Zentrum. Niemand trägt einen Tisch in die Straßenbahn. Wenn die Kunden nicht mehr vor die Tür fahren können, muss ich schließen.",
+    "Bevor man etwas verbietet, müssen Busse und Bahnen besser werden. Bei uns fährt nur zweimal pro Stunde ein Bus, und der ist überfüllt. Erst das Angebot, dann das Verbot!",
+    "Wo heute Autos parken, könnten Kinder spielen und Bäume wachsen. In unserer Straße wurden Parkplätze durch Bänke ersetzt, und plötzlich reden die Nachbarn wieder miteinander.",
+    "Man sollte es erst einmal an einem Sonntag im Monat versuchen. Dann sieht man, was funktioniert und was nicht. Danach kann man immer noch über den nächsten Schritt entscheiden.",
+    "Elektroautos sind zurzeit noch viel zu teuer. Ich habe mich beim Händler beraten lassen und dann doch wieder einen gebrauchten Diesel gekauft.",
+    "Radfahrer halten sich oft an keine Regeln. Neulich wäre ich fast mit einem zusammengestoßen, der bei Rot gefahren ist. Hier müsste die Polizei strenger kontrollieren."
    ],
-   "Q": [
-    [
-     "Tina hat ein Baby und möchte nur am Vormittag arbeiten.",
-     4
-    ],
-    [
-     "Herr Sauer braucht bis morgen neue Karten mit seinem Namen.",
-     2
-    ],
-    [
-     "Bei Frau Lind gibt es keine Kantine, und sie hat mittags wenig Zeit.",
-     5
-    ],
-    [
-     "Tom hat einen kaputten Computer und sucht einen Techniker.",
-     -1
-    ],
-    [
-     "Ines hat Angst, wenn sie mit Kunden am Telefon sprechen muss.",
-     1
-    ]
+   "H": [
+    "Endlich Ruhe vor der Tür",
+    "Nicht jeder kann verzichten",
+    "Schlecht für den Handel",
+    "Zuerst bessere Verbindungen",
+    "Mehr Platz zum Leben",
+    "Langsam testen statt sofort verbieten"
+   ]
+  },
+  "L5": {
+   "h": "Hausordnung Lindenstraße 14",
+   "i": "Sie sind in eine neue Wohnung eingezogen und lesen die Hausordnung.",
+   "H": [
+    "Ruhezeiten",
+    "Reinigung des Treppenhauses",
+    "Haustiere",
+    "Müllentsorgung",
+    "Sicherheit und Brandschutz",
+    "Benutzung des Aufzugs",
+    "Heizen und Lüften",
+    "Gäste und Untervermietung"
+   ],
+   "P": [
+    "Musizieren und laute Tätigkeiten sind zwischen 13 und 15 Uhr sowie ab 22 Uhr zu unterlassen. An Sonn- und Feiertagen gilt dies ganztägig. Fernseher sind so einzustellen, dass andere Mietparteien nicht gestört werden. Feiern sind den Nachbarn rechtzeitig anzukündigen.",
+    "Die Bewohner einer Etage sind abwechselnd dafür zuständig, Stufen und Fenster einmal wöchentlich zu säubern. Wer verreist, hat selbst für eine Vertretung zu sorgen. Außergewöhnliche Verschmutzungen sind von demjenigen zu beseitigen, der sie verursacht hat.",
+    "Für kleine Tiere wie Vögel oder Fische ist keine Erlaubnis nötig. Hunde und Katzen dürfen nur nach schriftlicher Zustimmung des Vermieters gehalten werden. Auf dem Spielplatz sind sie nicht gestattet, im Hof müssen sie an der Leine geführt werden."
    ]
   },
   "H1": [
    {
     "D": [
      [
-      "K",
-      "Guten Tag, Herr Baumann, hier ist Sabine Koch von der Firma Elektra. Unser Termin am Dienstag um zehn Uhr passt mir leider nicht mehr. Haben Sie am Mittwoch um zehn Zeit? Bitte rufen Sie mich zurück."
+      "R",
+      "Hallo, ich rufe wegen der Wohnung in der Gartenstraße an. Ist sie noch frei?"
+     ],
+     [
+      "A",
+      "Ja, aber es gibt schon einige Interessenten. Sie hat drei Zimmer, einen Balkon und kostet neunhundert Euro warm."
+     ],
+     [
+      "R",
+      "Das klingt gut. Darf man denn eine Katze halten?"
+     ],
+     [
+      "A",
+      "Das ist kein Problem, die Nachbarn haben auch eine. Allerdings liegt die Wohnung im vierten Stock, und es gibt keinen Aufzug."
+     ],
+     [
+      "R",
+      "Das macht mir nichts aus. Wann kann ich sie ansehen?"
+     ],
+     [
+      "A",
+      "Morgen um siebzehn Uhr."
      ]
     ],
+    "rf": [
+     "In dem Haus sind Haustiere erlaubt.",
+     1
+    ],
     "q": [
-     "Was möchte Frau Koch?",
+     "Was ist der Nachteil der Wohnung?",
      [
-      "Den Termin verschieben",
-      "Den Termin absagen",
-      "Am Dienstag früher kommen"
+      "Man muss viele Treppen steigen.",
+      "Sie hat leider keinen Balkon.",
+      "Sie liegt an einer lauten Straße."
      ]
     ]
    },
@@ -2775,15 +2876,31 @@ const DATA=[
     "D": [
      [
       "T",
-      "Liebe Mitarbeiterinnen und Mitarbeiter, der Aufzug funktioniert heute nicht. Der Techniker kommt erst am Nachmittag. Bitte benutzen Sie die Treppe. Vielen Dank."
+      "Und, wie gefällt es dir in Dresden?"
+     ],
+     [
+      "K",
+      "Die Stadt ist wunderschön, vor allem abends am Fluss. Nur Leute kennenzulernen ist schwerer, als ich dachte. Im Büro sind alle nett, aber nach Feierabend geht jeder nach Hause."
+     ],
+     [
+      "T",
+      "Hast du es schon mit einem Verein versucht? Ich habe in Köln im Chor meine besten Freunde gefunden."
+     ],
+     [
+      "K",
+      "Singen kann ich leider gar nicht! Aber vielleicht gehe ich in eine Klettergruppe, das wollte ich schon immer."
      ]
     ],
+    "rf": [
+     "Die Frau hat in Dresden schnell Freunde gefunden.",
+     0
+    ],
     "q": [
-     "Was sollen die Mitarbeiter tun?",
+     "Was will die Frau vielleicht machen?",
      [
-      "Zu Fuß nach oben gehen",
-      "Bis zum Nachmittag warten",
-      "Den Techniker anrufen"
+      "Klettern gehen",
+      "In einem Chor singen",
+      "Nach Köln umziehen"
      ]
     ]
    },
@@ -2791,15 +2908,55 @@ const DATA=[
     "D": [
      [
       "E",
-      "Sie sprechen mit der Firma Holzmann. Leider rufen Sie außerhalb unserer Bürozeiten an. Wir sind montags bis donnerstags von acht bis siebzehn Uhr für Sie da, freitags nur bis vierzehn Uhr."
+      "Und hier die Verkehrsmeldungen für unsere Stadt. Wegen Bauarbeiten bleibt die Alte Brücke von Freitagabend bis Montag früh gesperrt. Autofahrer benutzen bitte die Nordbrücke. Dort ist mit langen Wartezeiten zu rechnen. Fußgänger und Radfahrer können die Alte Brücke weiterhin passieren. Die Straßenbahnlinie vier fährt nur bis zum Museum, von dort bringen Busse Sie auf die andere Seite des Flusses. Lassen Sie das Auto also am besten stehen."
      ]
     ],
+    "rf": [
+     "Mit dem Fahrrad kann man die Alte Brücke benutzen.",
+     1
+    ],
     "q": [
-     "Bis wann kann man am Freitag anrufen?",
+     "Was gilt für die Straßenbahnlinie vier?",
      [
-      "Bis 14 Uhr",
-      "Bis 17 Uhr",
-      "Bis 8 Uhr"
+      "Sie fährt nur einen Teil der Strecke.",
+      "Sie fährt über die Nordbrücke.",
+      "Sie fährt am Wochenende gar nicht."
+     ]
+    ]
+   },
+   {
+    "D": [
+     [
+      "R",
+      "Entschuldigung, Herr Nachbar, haben Sie einen Moment? Bei mir tropft Wasser von der Decke im Bad."
+     ],
+     [
+      "T",
+      "Oh nein! Das kommt bestimmt von meiner Waschmaschine. Ich schalte sie sofort aus."
+     ],
+     [
+      "R",
+      "Danke. Der Fleck ist zum Glück noch klein."
+     ],
+     [
+      "T",
+      "Ich melde den Schaden gleich meiner Versicherung. Und ich rufe einen Handwerker, der sich beide Wohnungen ansieht. Haben Sie morgen Vormittag Zeit?"
+     ],
+     [
+      "R",
+      "Ab zehn bin ich zu Hause."
+     ]
+    ],
+    "rf": [
+     "Der Schaden wurde durch den Regen verursacht.",
+     0
+    ],
+    "q": [
+     "Was macht der Nachbar?",
+     [
+      "Er kümmert sich um einen Handwerker.",
+      "Er repariert die Decke selbst.",
+      "Er kauft eine neue Waschmaschine."
      ]
     ]
    },
@@ -2807,760 +2964,748 @@ const DATA=[
     "D": [
      [
       "A",
-      "Hallo Lisa, hier ist Mark. Ich sitze im Zug und habe meine Präsentation zu Hause vergessen. Kannst du sie mir bitte noch einmal per E-Mail schicken? Du findest sie auf meinem Computer. Vielen Dank!"
+      "Meine Damen und Herren, wir stehen jetzt vor dem alten Wasserturm. Er wurde 1902 gebaut und versorgte die ganze Stadt mit Wasser. Seit 1985 ist er außer Betrieb. Lange wusste niemand, was man damit anfangen sollte. Vor zehn Jahren hat ihn dann ein Künstlerpaar gekauft und acht Wohnungen darin eingerichtet. Von innen können wir ihn deshalb leider nicht besichtigen. Einen herrlichen Ausblick haben Sie aber gleich vom Turm der Kirche, zu der wir jetzt gehen."
      ]
     ],
-    "q": [
-     "Was soll Lisa tun?",
-     [
-      "Eine Datei schicken",
-      "Den Zug nehmen",
-      "Zu Mark nach Hause gehen"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "K",
-      "Und zum Schluss noch eine Information aus der Kantine: Heute gibt es keinen Fisch, sondern Hähnchen mit Reis. Das Essen ohne Fleisch ist wie geplant Gemüseauflauf. Guten Appetit!"
-     ]
+    "rf": [
+     "Die Gruppe besichtigt den Wasserturm von innen.",
+     0
     ],
     "q": [
-     "Was gibt es heute nicht?",
+     "Wozu wird der Wasserturm heute genutzt?",
      [
-      "Fisch",
-      "Hähnchen",
-      "Gemüse"
+      "Als Wohnhaus",
+      "Als Museum",
+      "Als Aussichtspunkt"
      ]
     ]
    }
   ],
   "H2": {
-   "i": "Sie hören ein Gespräch im Büro. Wer macht welche Aufgabe?",
-   "l": [
-    "Frau Neumann",
-    "Herr Fischer",
-    "Tobias",
-    "Frau Aydin",
-    "Herr Lang"
-   ],
-   "o": [
-    "Gäste abholen",
-    "Kaffee kochen",
-    "Einladungen schreiben",
-    "Raum reservieren",
-    "Preisliste drucken",
-    "Hotel buchen",
-    "Rechnungen bezahlen",
-    "Fotos machen"
-   ],
-   "D": [
-    [
-     "T",
-     "So, Frau Neumann, morgen kommen die Gäste aus Japan. Ist alles fertig?"
-    ],
-    [
-     "E",
-     "Fast, Herr Lang. Ich fahre um neun Uhr zum Flughafen und hole die Gäste ab."
-    ],
-    [
-     "T",
-     "Sehr gut. Und der Konferenzraum?"
-    ],
-    [
-     "E",
-     "Den hat Frau Aydin gestern reserviert, das Hotel ist auch schon gebucht. Herr Fischer kocht Kaffee und Tee."
-    ],
-    [
-     "T",
-     "Schön. Haben alle Kollegen eine Einladung für das Abendessen?"
-    ],
-    [
-     "E",
-     "Die Einladungen schreibt Tobias heute noch."
-    ],
-    [
-     "T",
-     "Dann drucke ich jetzt die Preisliste aus. Die habe ich auf meinem Computer."
-    ],
-    [
-     "E",
-     "Wunderbar, Herr Lang. Dann kann nichts passieren!"
-    ]
-   ]
-  },
-  "H3": [
-   {
-    "D": [
-     [
-      "K",
-      "Firma Berg, Müller, guten Tag."
-     ],
-     [
-      "A",
-      "Guten Tag, Schneider hier. Kann ich bitte Herrn Berg sprechen?"
-     ],
-     [
-      "K",
-      "Er ist gerade in einer Besprechung. In einer halben Stunde ist er wieder da."
-     ],
-     [
-      "A",
-      "Gut, dann rufe ich noch einmal an."
-     ]
-    ],
-    "q": [
-     "Wo ist Herr Berg?",
-     [
-      "In einer Besprechung",
-      "Im Urlaub",
-      "Beim Mittagessen"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "T",
-      "Wann haben Sie Zeit, Frau Kaya? Am Montag?"
-     ],
-     [
-      "E",
-      "Am Montag bin ich in Köln. Dienstag oder Donnerstag?"
-     ],
-     [
-      "T",
-      "Dienstag ist schlecht. Dann nehmen wir Donnerstag."
-     ]
-    ],
-    "q": [
-     "Wann treffen sie sich?",
-     [
-      "Am Donnerstag",
-      "Am Montag",
-      "Am Dienstag"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "K",
-      "Wo sind denn die Dokumente? Ich habe sie auf den Schreibtisch gelegt."
-     ],
-     [
-      "A",
-      "Ich habe sie in den Schrank gelegt, weil Gäste da waren."
-     ],
-     [
-      "K",
-      "Ach so. Ich habe schon in meiner Tasche gesucht!"
-     ]
-    ],
-    "q": [
-     "Wo sind die Dokumente?",
-     [
-      "Im Schrank",
-      "Auf dem Schreibtisch",
-      "In der Tasche"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "A",
-      "Wie ist deine neue Telefonnummer, Eva? Am Ende drei sieben?"
-     ],
-     [
-      "E",
-      "Nein, sieben drei. Null eins sieben, fünf fünf, sieben drei."
-     ],
-     [
-      "A",
-      "Danke, jetzt habe ich sie."
-     ]
-    ],
-    "q": [
-     "Wie ist Evas Nummer am Ende?",
-     [
-      "73",
-      "37",
-      "55"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "K",
-      "Was ist denn mit dir los, Jan? Hast du Kopfschmerzen?"
-     ],
-     [
-      "T",
-      "Nein, ich bin nur sehr müde. Ich habe gestern bis Mitternacht gearbeitet."
-     ],
-     [
-      "K",
-      "Dann geh heute früher nach Hause!"
-     ]
-    ],
-    "q": [
-     "Was ist mit Jan?",
-     [
-      "Er ist müde.",
-      "Er hat Kopfschmerzen.",
-      "Er hat Urlaub."
-     ]
-    ]
-   }
-  ],
-  "H4": {
-   "i": "Sie hören im Radio ein Interview mit der Büroleiterin Claudia Richter.",
+   "i": "Sie hören im Radio ein Interview mit einer Architektin.",
    "D": [
     [
      "A",
-     "Frau Richter, Sie arbeiten in einem Büro mit sechzig Kollegen in einem Raum. Ist das nicht laut?"
+     "Guten Tag und herzlich willkommen zur „Stadtstunde“. Zu Gast ist die Architektin Judith Amann. Sie baut Häuser aus Holz, und zwar mitten in der Großstadt. Frau Amann, warum gerade Holz?"
     ],
     [
      "K",
-     "Am Anfang war es schrecklich. Aber wir haben Regeln. Wer lange telefonieren muss, geht in ein kleines Zimmer."
+     "Ein Grund ist natürlich die Umwelt. Holz wächst nach, und bei der Herstellung von Beton entstehen viele schädliche Gase. Aber für mich persönlich war etwas anderes entscheidend: Mein Großvater war Zimmermann. In seiner Werkstatt habe ich als Kind meine Ferien verbracht, und diesen Geruch habe ich nie vergessen."
     ],
     [
      "A",
-     "Haben Sie einen festen Schreibtisch?"
+     "Viele Menschen denken bei Holz sofort an Feuer. Ist das nicht gefährlich?"
     ],
     [
      "K",
-     "Nein. Ich komme morgens und nehme einen freien Platz. So lerne ich alle Kollegen kennen."
+     "Diese Frage höre ich in jedem Gespräch. Dicke Holzbalken brennen sehr langsam. Außen entsteht eine schwarze Schicht, die das Innere schützt. Stahl dagegen wird bei großer Hitze plötzlich weich. Die Feuerwehr weiß bei Holz also ziemlich genau, wie viel Zeit bleibt."
     ],
     [
      "A",
-     "Wann beginnen Sie mit der Arbeit?"
+     "Sie haben gerade ein Haus mit sieben Stockwerken fertiggestellt. Was war die größte Herausforderung?"
     ],
     [
      "K",
-     "Schon um sieben. Dann ist es noch ruhig, und ich beantworte meine E-Mails."
+     "Nicht die Technik, sondern die Genehmigung. Vierzehn Monate haben wir darauf gewartet, während das Bauen selbst nur sechs Monate gedauert hat. Die Wände wurden nämlich in einer Halle vorbereitet und auf der Baustelle bloß noch zusammengesetzt."
     ],
     [
      "A",
-     "Arbeiten Sie auch zu Hause?"
+     "Wie haben die Nachbarn das erlebt?"
     ],
     [
      "K",
-     "Am Freitag, ja. Das finde ich gut, aber die Gespräche beim Kaffee fehlen mir dann."
+     "Sehr positiv! Auf einer normalen Baustelle leidet man monatelang unter Lärm und Staub. Bei uns war es so ruhig, dass eine ältere Dame gefragt hat, wann wir denn endlich anfangen. Da stand schon der dritte Stock."
     ],
     [
      "A",
-     "Und was machen Sie nach der Arbeit?"
+     "Sind die Wohnungen teurer als andere?"
     ],
     [
      "K",
-     "Mein Handy bleibt aus. Ich gehe schwimmen oder arbeite im Garten."
+     "Beim Bau zahlt man ungefähr acht Prozent mehr. Dafür sind die Heizkosten niedriger. Nach etwa fünfzehn Jahren hat sich das ausgeglichen."
+    ],
+    [
+     "A",
+     "Wohnen Sie selbst in einem Holzhaus?"
+    ],
+    [
+     "K",
+     "Leider nein! Ich lebe in einem Altbau aus dem Jahr 1910, in dem alles knarrt und zieht. Mein Mann möchte dort nicht weg, weil er vom Balkon aus das Fußballstadion sieht."
+    ],
+    [
+     "A",
+     "Und welches Gebäude würden Sie gern einmal entwerfen?"
+    ],
+    [
+     "K",
+     "Kein Museum und keinen Turm. Ich träume von einem Kindergarten, in dem die Kinder die Wände selbst verändern können."
+    ],
+    [
+     "A",
+     "Das klingt wunderbar. Vielen Dank, Frau Amann."
     ]
    ],
    "Q": [
     [
-     "Im großen Büro darf man lange telefonieren.",
-     0
+     "Warum arbeitet Frau Amann vor allem mit Holz?",
+     [
+      "Sie verbindet damit Erinnerungen an ihre Kindheit.",
+      "Sie hat früher als Zimmerin gearbeitet.",
+      "Sie hält Holz für das billigste Material."
+     ]
     ],
     [
-     "Frau Richter hat keinen eigenen Schreibtisch.",
+     "Was sagt sie über Holz und Feuer?",
+     [
+      "Man kann das Verhalten von Holz gut vorhersagen.",
+      "Holz wird bei großer Hitze plötzlich weich.",
+      "Holz ist gefährlicher als Stahl."
+     ]
+    ],
+    [
+     "Was war beim letzten Projekt am schwierigsten?",
+     [
+      "Das lange Warten auf die Erlaubnis",
+      "Die Arbeit in großer Höhe",
+      "Der Transport der fertigen Wände"
+     ]
+    ],
+    [
+     "Wie war die Bauzeit für die Nachbarn?",
+     [
+      "Sie wurden kaum gestört.",
+      "Sie beschwerten sich über Staub.",
+      "Sie mussten zeitweise ausziehen."
+     ]
+    ],
+    [
+     "Was erfährt man über die Kosten?",
+     [
+      "Langfristig gleichen sich die Kosten aus.",
+      "Der Bau ist billiger als mit Beton.",
+      "Die Bewohner bezahlen mehr für die Heizung."
+     ]
+    ],
+    [
+     "Was möchte Frau Amann gern bauen?",
+     [
+      "Ein Gebäude für Kinder",
+      "Ein Museum aus Holz",
+      "Ein eigenes Holzhaus"
+     ]
+    ]
+   ]
+  },
+  "H3": {
+   "i": "Sie hören im Radio ein Gespräch zum Thema „Leben in der Stadt oder auf dem Land?“.",
+   "s": [
+    "Moderatorin",
+    "Herr Brandt, Landarzt",
+    "Frau Celik, Stadtplanerin"
+   ],
+   "D": [
+    [
+     "R",
+     "Immer mehr junge Familien denken darüber nach, aufs Land zu ziehen. Eine gute Idee? Bei mir sind Herr Brandt, der in einem Dorf mit achthundert Einwohnern als Arzt arbeitet, und die Stadtplanerin Frau Celik. Herr Brandt, Sie sind vor zehn Jahren aus Berlin weggezogen. Warum?"
+    ],
+    [
+     "T",
+     "Ich wollte meine Patienten wirklich kennen. In der Klinik in Berlin habe ich manche Leute nur einmal gesehen. Hier weiß ich, wer Kummer hat und wer nicht genug isst."
+    ],
+    [
+     "K",
+     "Das kann ich gut nachvollziehen. Trotzdem mache ich mir Gedanken, wenn alle ins Grüne ziehen. Für jedes neue Haus verschwindet ein Stück Natur, und die Leute fahren dann wieder mit dem Auto in die Stadt."
+    ],
+    [
+     "R",
+     "Ich bin selbst auf einem Bauernhof groß geworden und konnte es mit achtzehn kaum erwarten, in die Stadt zu gehen. Heute fehlt mir manchmal der Sternenhimmel."
+    ],
+    [
+     "T",
+     "Romantisch ist es allerdings nicht immer. Wer hier einen Facharzt braucht, fährt fünfzig Kilometer. Für ältere Leute ohne Führerschein ist das ein echtes Problem."
+    ],
+    [
+     "K",
+     "Deshalb brauchen wir in den Dörfern neue Ideen. Ich begleite gerade ein Projekt, bei dem ein alter Gasthof zum Zentrum wird: unten ein Laden, oben Arbeitsplätze mit schnellem Internet."
+    ],
+    [
+     "T",
+     "So etwas würde ich mir bei uns auch wünschen. In unserem Dorf stehen elf Häuser leer. Man sollte zuerst diese renovieren, bevor man am Rand neue baut."
+    ],
+    [
+     "K",
+     "Allerdings kostet eine Renovierung oft mehr als ein Neubau. Dafür müsste es Geld vom Staat geben."
+    ],
+    [
+     "R",
+     "Und wie ist es mit den Kosten insgesamt? Lebt man auf dem Land billiger?"
+    ],
+    [
+     "K",
+     "Das glauben viele. Die Miete ist niedriger, aber oft braucht eine Familie zwei Autos. Wenn man das mitrechnet, bleibt vom Vorteil wenig übrig."
+    ],
+    [
+     "T",
+     "Dafür kommt jeden Herbst jemand mit einem Korb Äpfel vorbei. So etwas kann man nicht in Euro ausrechnen."
+    ],
+    [
+     "R",
+     "Ein schönes Schlusswort. Ich danke Ihnen beiden."
+    ]
+   ],
+   "Q": [
+    [
+     "Auf dem Land hat man einen engeren Kontakt zu den Menschen.",
      1
     ],
     [
-     "Sie arbeitet früh am Morgen.",
+     "Der Umzug aufs Land kann der Umwelt schaden.",
+     2
+    ],
+    [
+     "Als junger Mensch wollte ich unbedingt in die Stadt.",
+     0
+    ],
+    [
+     "Die medizinische Versorgung auf dem Land ist nicht einfach.",
      1
     ],
     [
-     "Am Freitag arbeitet sie im Büro.",
-     0
+     "Leere Gebäude sollten vor Neubauten genutzt werden.",
+     1
     ],
     [
-     "Am Abend beantwortet sie berufliche Anrufe.",
-     0
+     "Das Leben auf dem Land ist finanziell kaum günstiger.",
+     2
+    ]
+   ]
+  },
+  "H4": {
+   "i": "Sie hören einen Vortrag zum Thema „Was macht eine Stadt lebenswert?“.",
+   "D": [
+    [
+     "T",
+     "Meine Damen und Herren, ich begrüße Sie herzlich in unserem Stadtmuseum. Mein Name ist Ulrich Senn. Ich bin von Haus aus Geograf und habe in den letzten vier Jahren in siebzehn Städten gelebt, immer für einige Monate. Ich wollte herausfinden, wann Menschen sich in ihrer Stadt wohlfühlen."
+    ],
+    [
+     "T",
+     "Ich habe erwartet, dass die Menschen über Theater, Einkaufsstraßen oder berühmte Gebäude sprechen. Doch auf meine Frage, was ihnen an ihrer Stadt am wichtigsten sei, nannten die meisten etwas ganz Kleines: eine Bank unter einem Baum, den Bäcker, der ihren Namen kennt, den Platz, auf dem abends Leute sitzen."
+    ],
+    [
+     "T",
+     "Entscheidend ist also, was man zu Fuß erreicht. Fachleute sprechen von der Stadt der kurzen Wege. Schule, Arzt, Supermarkt und Park sollten nicht weiter als fünfzehn Minuten entfernt sein. In einer Stadt, die ich nicht nennen möchte, brauchte ich für einen Liter Milch eine halbe Stunde mit dem Auto."
+    ],
+    [
+     "T",
+     "Der zweite Punkt ist das Tempo. Wo Autos nur dreißig fahren dürfen, bleiben die Menschen öfter stehen und unterhalten sich. Ich habe das auf zwei fast gleichen Straßen gezählt. In der ruhigen Straße gab es dreimal so viele Gespräche."
+    ],
+    [
+     "T",
+     "Nun könnte man meinen, dass vor allem reiche Städte lebenswert sind. Das kann ich nicht bestätigen. Am wohlsten habe ich mich in einer ehemaligen Industriestadt gefühlt, die kaum Geld hat. Dort haben die Bewohner selbst Verantwortung übernommen und zum Beispiel ein Schwimmbad gerettet, das geschlossen werden sollte."
+    ],
+    [
+     "T",
+     "Vorsichtig bin ich bei sehr teuren Prachtbauten. Ein neues Opernhaus bringt Touristen, das ist richtig. Aber wenn in den Wohnvierteln gleichzeitig die Bibliotheken schließen, ist den Bewohnern nicht geholfen."
+    ],
+    [
+     "T",
+     "Mein Rat an die Politik lautet daher: Fragen Sie die Kinder! Sie sehen, wo ein Zebrastreifen fehlt und wo es dunkel und unheimlich ist. In einer der Städte gibt es ein Kinderparlament, dessen Vorschläge tatsächlich umgesetzt werden müssen."
+    ],
+    [
+     "T",
+     "Zum Schluss möchte ich Sie zu einem Spaziergang einladen. Wir treffen uns am Sonntag um elf Uhr vor dem Museum und schauen uns gemeinsam das Viertel an. Bringen Sie bitte einen Fotoapparat oder Ihr Handy mit, denn wir wollen schöne und hässliche Orte fotografieren. Aus den Bildern entsteht im Mai eine Ausstellung. Herzlichen Dank."
+    ]
+   ],
+   "Q": [
+    [
+     "Wie hat Herr Senn seine Erfahrungen gesammelt?",
+     [
+      "Er hat in vielen Städten eine Zeit lang gewohnt.",
+      "Er hat viele Städte kurz als Tourist besucht.",
+      "Er hat viele Briefe von Bewohnern gelesen."
+     ]
+    ],
+    [
+     "Was ist den meisten Menschen in ihrer Stadt wichtig?",
+     [
+      "Kleine Dinge in ihrer Umgebung",
+      "Bekannte Sehenswürdigkeiten",
+      "Ein großes Angebot an Geschäften"
+     ]
+    ],
+    [
+     "Was bedeutet „Stadt der kurzen Wege“?",
+     [
+      "Alles Wichtige ist schnell zu Fuß erreichbar.",
+      "Die Straßen im Zentrum sind sehr kurz.",
+      "Man kommt mit dem Auto schnell ans Ziel."
+     ]
+    ],
+    [
+     "Was hat er auf den zwei Straßen beobachtet?",
+     [
+      "Bei langsamem Verkehr reden die Leute mehr.",
+      "Bei schnellem Verkehr gibt es mehr Unfälle.",
+      "Beide Straßen waren gleich beliebt."
+     ]
+    ],
+    [
+     "Was gefiel ihm in der ehemaligen Industriestadt?",
+     [
+      "Das Engagement der Einwohner",
+      "Das neu gebaute Schwimmbad",
+      "Das viele Geld für Kultur"
+     ]
+    ],
+    [
+     "Was denkt er über teure Prachtbauten?",
+     [
+      "Sie nützen den Bewohnern nicht immer.",
+      "Sie locken kaum Touristen an.",
+      "Sie sind für jede Stadt notwendig."
+     ]
+    ],
+    [
+     "Was empfiehlt er der Politik?",
+     [
+      "Kinder nach ihrer Meinung zu fragen",
+      "Mehr Schulen im Zentrum zu bauen",
+      "Die Beleuchtung überall zu erneuern"
+     ]
+    ],
+    [
+     "Was sollen die Teilnehmer am Sonntag machen?",
+     [
+      "Fotos vom Viertel aufnehmen",
+      "Die neue Ausstellung ansehen",
+      "Müll im Viertel einsammeln"
+     ]
     ]
    ]
   },
   "S1": {
-   "i": "Sie sind krank und können heute nicht zur Arbeit gehen. Schreiben Sie Ihrer Kollegin Eva eine SMS.",
+   "t": "Bezahlbares Wohnen",
+   "i": "Sie schreiben einen Forumsbeitrag zum Thema „Hohe Mieten in den Großstädten“.",
    "p": [
-    "Schreiben Sie, was los ist.",
-    "Schreiben Sie, wann Sie wieder kommen.",
-    "Bitten Sie Eva, einen Termin abzusagen."
+    "Äußern Sie Ihre Meinung zu den hohen Mieten in vielen Großstädten.",
+    "Nennen Sie Gründe, warum trotzdem so viele Menschen in der Großstadt leben möchten.",
+    "Nennen Sie andere Möglichkeiten zu wohnen.",
+    "Nennen Sie Vorteile dieser Wohnformen."
    ],
-   "m": "Hallo Eva, ich bin krank und habe Fieber. Ich komme heute nicht. Ich bin am Donnerstag wieder da. Kannst du bitte den Termin mit Herrn Vogt absagen? Vielen Dank! …"
+   "m": "In vielen Großstädten sind die Mieten in den letzten Jahren stark gestiegen. Meiner Ansicht nach ist das ungerecht, weil sich Familien und Studierende eine Wohnung im Zentrum kaum noch leisten können.\n\nTrotzdem wollen viele Menschen in der Großstadt leben. Dort gibt es mehr Arbeitsplätze als auf dem Land, die Verkehrsverbindungen sind besser, und das kulturelle Angebot ist größer. Besonders junge Leute, die studieren möchten, haben oft keine andere Wahl.\n\nEs gibt aber Alternativen. Man kann zum Beispiel in einer Wohngemeinschaft leben oder in eine kleinere Stadt ziehen, die in der Nähe liegt. Interessant finde ich auch Häuser, in denen Jung und Alt zusammen wohnen.\n\nDiese Wohnformen haben viele Vorteile: Je mehr Personen sich die Kosten teilen, desto günstiger wird es. Außerdem ist man nicht allein und kann sich gegenseitig helfen. In kleineren Städten ist es zudem ruhiger und grüner.\n\nAbschließend möchte ich betonen, dass auch der Staat mehr bezahlbare Wohnungen bauen sollte."
   },
   "S2": {
-   "i": "Sie haben am Montag um 9 Uhr einen Termin mit Frau Graf, aber Sie haben keine Zeit. Schreiben Sie ihr eine E-Mail.",
+   "i": "In Ihrer Firma ziehen am Montag alle Abteilungen in ein neues Gebäude um, und alle sollen beim Packen helfen. Sie bekommen aber am selben Tag eine neue Küche in Ihre Wohnung geliefert. Schreiben Sie eine Nachricht an Ihren Vorgesetzten, Herrn Lorenz.",
    "p": [
-    "Entschuldigen Sie sich und sagen Sie den Termin ab.",
-    "Schreiben Sie, warum Sie nicht kommen können.",
-    "Schlagen Sie einen neuen Termin vor."
+    "Zeigen Sie Verständnis dafür, dass alle beim Umzug gebraucht werden.",
+    "Beschreiben Sie Ihre Situation.",
+    "Machen Sie einen Vorschlag, wie Sie trotzdem helfen können.",
+    "Bitten Sie um eine Antwort."
    ],
-   "m": "Sehr geehrte Frau Graf,\nleider kann ich am Montag um 9 Uhr nicht kommen. Es tut mir leid. Ich muss an diesem Tag nach Berlin fahren. Passt Ihnen auch Mittwoch um 10 Uhr? Bitte schreiben Sie mir.\nMit freundlichen Grüßen\n…"
+   "m": "Sehr geehrter Herr Lorenz,\n\nam kommenden Montag zieht unsere Abteilung in das neue Gebäude um. Ich verstehe natürlich, dass an diesem Tag alle mithelfen sollen, damit wir schnell wieder arbeiten können.\n\nLeider wird genau am Montag meine neue Küche geliefert. Auf diesen Termin habe ich drei Monate gewartet, und die Firma kann mir erst im nächsten Monat einen anderen anbieten. Da ich allein wohne, muss ich selbst zu Hause sein.\n\nIch möchte meine Kollegen aber nicht im Stich lassen. Deshalb schlage ich vor, dass ich meine Unterlagen und die gemeinsamen Schränke bereits am Freitagabend packe. Außerdem könnte ich am Dienstag zwei Stunden früher kommen und beim Einrichten der Büros helfen.\n\nWären Sie damit einverstanden? Für eine kurze Antwort wäre ich Ihnen sehr dankbar.\n\nMit freundlichen Grüßen\n[Ihr Name]"
   },
   "P1": [
-   "Arbeitszeit?",
-   "Kollegen?",
-   "Telefon?",
-   "Urlaub?"
+   [
+    "Wohnformen",
+    [
+     "Beschreiben Sie mehrere Formen (zum Beispiel allein, in einer Wohngemeinschaft, mit mehreren Generationen).",
+     "Beschreiben Sie eine Form genauer.",
+     "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+    ]
+   ],
+   [
+    "Unterwegs in der Stadt",
+    [
+     "Beschreiben Sie mehrere Möglichkeiten (zum Beispiel Fahrrad, Bus und Bahn, Auto).",
+     "Beschreiben Sie eine Möglichkeit genauer.",
+     "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+    ]
+   ]
   ],
   "P2": {
-   "q": "Erzählen Sie von Ihrer Arbeit oder Ihrem Studium.",
+   "q": "Sollten alte Gebäude erhalten oder durch moderne ersetzt werden?",
    "p": [
-    "Wo?",
-    "Wann?",
-    "Mit wem?",
-    "Was gefällt Ihnen?"
-   ]
-  },
-  "P3": {
-   "i": "Sie möchten am Mittwoch zusammen eine Präsentation vorbereiten. Finden Sie einen Termin.",
-   "A": [
-    [
-     "8–10 Uhr",
-     "Besprechung"
-    ],
-    [
-     "12–13 Uhr",
-     "Mittagessen mit Kunden"
-    ],
-    [
-     "15–17 Uhr",
-     "Computerkurs"
-    ]
-   ],
-   "B": [
-    [
-     "9–11 Uhr",
-     "E-Mails beantworten"
-    ],
-    [
-     "11–13 Uhr",
-     "Gäste empfangen"
-    ],
-    [
-     "16–17 Uhr",
-     "Zahnarzt"
-    ]
-   ],
-   "r": "Zum Beispiel um 13 Uhr: Dann haben beide Zeit bis 15 Uhr."
-  },
-  "M": {
-   "q": [
-    [
-     "Wann beginnt Ihre Arbeit?",
-     "Sie beginnt um acht Uhr und endet um 16 Uhr."
-    ],
-    [
-     "Wie sind Ihre Kollegen?",
-     "Sie sind sehr nett und helfen mir oft."
-    ],
-    [
-     "Telefonieren Sie oft bei der Arbeit?",
-     "Ja, ich spreche jeden Tag mit vielen Kunden."
-    ],
-    [
-     "Wann haben Sie Urlaub?",
-     "Im August. Dann fahre ich mit meiner Familie ans Meer."
-    ]
-   ],
-   "t": "Ich arbeite seit fünf Jahren in einer kleinen Firma. Mein Büro liegt im Zentrum, und ich fahre mit dem Bus dorthin. Meine Arbeit beginnt um neun Uhr und endet um 17 Uhr. Ich arbeite mit vier Kollegen in einem Zimmer. Wir verstehen uns gut und essen jeden Mittag zusammen. Ich beantworte E-Mails, schreibe Rechnungen und helfe den Kunden am Telefon. Am besten gefällt mir der Kontakt mit Menschen. Nur die vielen Besprechungen finde ich langweilig. Vor dem Urlaub gibt es immer besonders viel Arbeit.",
-   "d": [
-    "Wir müssen am Mittwoch die Präsentation vorbereiten. Können Sie um 10 Uhr?",
-    "Da beantworte ich noch meine E-Mails. Und danach empfange ich Gäste, bis 13 Uhr.",
-    "Ich esse von 12 bis 13 Uhr mit Kunden. Haben Sie danach Zeit?",
-    "Ja, um 13 Uhr bin ich frei. Und Sie?",
-    "Ich auch, aber um 15 Uhr beginnt mein Computerkurs.",
-    "Sind zwei Stunden genug für die Präsentation?",
-    "Ja, ich denke schon. Treffen wir uns im Konferenzraum?",
-    "Einverstanden. Dann bis Mittwoch um 13 Uhr!"
+    "Kosten",
+    "Aussehen und Geschichte der Stadt",
+    "Umwelt und Energie",
+    "Bedarf an neuen Wohnungen"
    ]
   }
  },
  {
   "n": 5,
-  "t": "Tagesablauf und Ausbildung",
-  "s": "Alltag, Schule, Studium",
+  "t": "Risiken und Nebenwirkungen",
   "G": [
    [
-    "Ich ___ jeden Morgen um sieben Uhr.",
+    "Herr Adler hustet stark und hat hohes Fieber. Er ___ krank sein.",
     [
-     "dusche mich",
-     "dusche sich",
-     "mich dusche",
-     "duscht mich"
+     "muss",
+     "darf",
+     "möchte",
+     "will"
     ],
-    "Reflexives Verb: ich dusche mich"
+    "müssen + Infinitiv: Der Sprecher ist sich fast sicher."
    ],
    [
-    "Lukas und Anna ___ jeden Tag in der Mensa.",
+    "Das ___ nicht Frau Kern gewesen sein, sie liegt doch im Krankenhaus.",
     [
-     "treffen sich",
-     "treffen uns",
-     "trifft sich",
-     "treffen euch"
+     "kann",
+     "will",
+     "möchte",
+     "musste"
     ],
-    "sie (Plural) treffen sich"
+    "nicht können: Der Sprecher hält etwas für unmöglich."
    ],
    [
-    "Wann habt ihr ___ kennengelernt?",
+    "Die Behandlung ___ ungefähr zwei Wochen dauern, genau weiß es die Ärztin noch nicht.",
     [
-     "euch",
-     "sich",
-     "uns",
-     "dich"
+     "dürfte",
+     "durfte",
+     "dürfen",
+     "darf"
     ],
-    "Reflexivpronomen: ihr – euch"
+    "dürfte (Konjunktiv II) drückt eine wahrscheinliche Vermutung aus."
    ],
    [
-    "Beeil ___, der Bus kommt gleich!",
+    "„Wo ist Jan?“ – „Er ___ wohl noch im Wartezimmer sitzen.“",
     [
-     "dich",
-     "dir",
-     "sich",
-     "du"
+     "wird",
+     "wurde",
+     "werde",
+     "worden"
     ],
-    "Imperativ (du): Beeil dich!"
+    "werden + wohl + Infinitiv drückt eine Vermutung aus."
    ],
    [
-    "Ich ziehe ___ eine warme Jacke an.",
+    "Der Patient ist nicht zum Termin erschienen. Vielleicht ___ er ihn vergessen haben.",
     [
-     "mir",
-     "mich",
-     "sich",
-     "ich"
+     "könnte",
+     "konnte",
+     "können",
+     "gekonnt"
     ],
-    "Mit Akkusativ (die Jacke) steht das Pronomen im Dativ: mir"
+    "könnte + Infinitiv Perfekt: Vermutung über die Vergangenheit"
    ],
    [
-    "Katja interessiert sich ___ Medizin.",
+    "Die Tabletten lagen gestern noch hier. Jemand muss sie ___.",
     [
-     "für",
-     "an",
-     "auf",
-     "über"
+     "weggenommen haben",
+     "wegnehmen haben",
+     "weggenommen sein",
+     "weggenommen worden"
     ],
-    "sich interessieren für + Akkusativ"
+    "Vermutung über die Vergangenheit: Modalverb + Partizip II + haben"
    ],
    [
-    "Die Schüler freuen sich schon ___ die Ferien im Juli.",
+    "___ wirkt das neue Mittel sehr schnell, bewiesen ist das aber noch nicht.",
     [
-     "auf",
-     "über",
-     "an",
-     "für"
+     "Vermutlich",
+     "Zweifellos",
+     "Tatsächlich",
+     "Selbstverständlich"
     ],
-    "sich freuen auf: Es kommt noch."
+    "vermutlich zeigt, dass man etwas nicht sicher weiß."
    ],
    [
-    "Erinnerst du dich noch ___ unsere Lehrerin?",
-    [
-     "an",
-     "auf",
-     "über",
-     "für"
-    ],
-    "sich erinnern an + Akkusativ"
-   ],
-   [
-    "Mein Bruder bewirbt sich ___ einen Ausbildungsplatz.",
+    "Sie geht jeden Tag eine Stunde spazieren, ___ gesund zu bleiben.",
     [
      "um",
-     "an",
-     "zu",
-     "mit"
-    ],
-    "sich bewerben um + Akkusativ"
-   ],
-   [
-    "Paul ärgert sich ___ seine schlechte Note.",
-    [
-     "über",
-     "auf",
-     "an",
-     "von"
-    ],
-    "sich ärgern über + Akkusativ"
-   ],
-   [
-    "In der Pause sprechen wir oft ___ die Prüfung.",
-    [
-     "über",
-     "an",
+     "damit",
      "für",
-     "um"
+     "zum"
     ],
-    "sprechen über + Akkusativ"
+    "um … zu + Infinitiv: Das Subjekt ist in beiden Sätzen gleich."
    ],
    [
-    "Ich muss mich noch zu ___ Kurs anmelden.",
+    "Die Ärztin spricht langsam, ___ der Patient alles versteht.",
     [
-     "dem",
-     "den",
-     "das",
-     "der"
+     "damit",
+     "um",
+     "dafür",
+     "zum"
     ],
-    "sich anmelden zu + Dativ: zu dem (zum) Kurs"
+    "damit: Die Subjekte sind verschieden, das Verb steht am Ende."
    ],
    [
-    "___ ich die Prüfung bestehe, mache ich eine Party.",
+    "___ Schutz vor Ansteckung tragen hier alle Besucher eine Maske.",
     [
-     "Wenn",
-     "Dass",
-     "Ob",
-     "Denn"
+     "Zum",
+     "Um",
+     "Damit",
+     "Zur"
     ],
-    "wenn nennt eine Bedingung."
+    "zum + Nomen nennt ein Ziel; der Schutz: zum Schutz"
    ],
    [
-    "Wenn du gute Noten hast, ___ studieren.",
+    "Dieses Gerät braucht man ___ Messen des Blutdrucks.",
     [
-     "kannst du Medizin",
-     "du kannst Medizin",
-     "Medizin du kannst",
-     "kannst Medizin du"
+     "zum",
+     "um",
+     "für",
+     "damit"
     ],
-    "Nach dem Nebensatz kommt zuerst das Verb."
+    "zum + Infinitiv als Nomen: zum Messen"
    ],
    [
-    "Du verstehst die Übung besser, wenn du sie zweimal ___.",
+    "Ich trinke abends keinen Kaffee mehr, ___ ich besser einschlafen kann.",
     [
-     "liest",
-     "lest",
-     "lesen",
-     "gelesen"
+     "damit",
+     "um",
+     "zum",
+     "dafür"
     ],
-    "Im wenn-Satz steht das Verb am Ende: du liest"
+    "damit + Nebensatz; nach um steht kein Subjekt."
+   ],
+   [
+    "Sie hat eine Versicherung abgeschlossen, um im Notfall gut ___.",
+    [
+     "versorgt zu werden",
+     "versorgen zu werden",
+     "zu versorgt werden",
+     "werden versorgt"
+    ],
+    "Infinitiv Passiv mit zu: Partizip II + zu + werden"
+   ],
+   [
+    "___ einer schnelleren Heilung sollten Sie das Bein ruhig halten.",
+    [
+     "Zwecks",
+     "Damit",
+     "Um",
+     "Dafür"
+    ],
+    "zwecks + Genitiv nennt ein Ziel und klingt sehr formell."
+   ],
+   [
+    "Man erzählt, dass ein Forscher ein Wundermittel entdeckt hat. Er ___ es im Urwald gefunden haben.",
+    [
+     "soll",
+     "will",
+     "muss",
+     "darf"
+    ],
+    "sollen + Infinitiv Perfekt: Man gibt weiter, was andere erzählen."
    ]
   ],
   "L1": {
-   "h": "Mit 45 wieder in die Schule",
-   "x": [
-    "Jeden Abend um halb sechs packt Heike Wolf ihre Tasche. Darin sind Bücher, Hefte und ein Butterbrot. Die 45-jährige Verkäuferin aus Bochum geht wieder zur Schule. Sie möchte das Abitur machen.",
-    "Als junge Frau hat sie die Schule nach der zehnten Klasse verlassen, weil sie Geld verdienen wollte. „Später habe ich mich oft darüber geärgert“, sagt sie. Als ihre Tochter Abitur machte, half Heike ihr beim Lernen. „Da habe ich gemerkt, dass mir das Spaß macht.“",
-    "Der Unterricht dauert von 18 bis 21.30 Uhr, viermal in der Woche. Am schwersten findet sie Mathematik. Englisch ist ihr Lieblingsfach. Ihr Mann kocht jetzt das Abendessen, und ihre Kinder machen die Wäsche. In einem Jahr ist sie fertig. Und danach? „Ich möchte Geschichte studieren“, sagt sie. „Aber nur, wenn ich die Prüfung schaffe.“"
+   "i": "Sie lesen in einem Forum, wie Menschen mit ihrer Gesundheit umgehen.",
+   "P": [
+    [
+     "Gudrun",
+     "Früher bin ich wegen jeder Kleinigkeit zum Arzt gelaufen. Dann ist mein Hausarzt in Rente gegangen, und bei uns im Ort gibt es keinen Nachfolger. Jetzt überlege ich genau, ob sich die lange Fahrt lohnt. Gegen Husten trinke ich Salbeitee aus dem eigenen Garten, so wie es schon meine Großmutter gemacht hat. Meistens bin ich nach einer Woche wieder gesund. Nur bei Schmerzen in der Brust würde ich keine Minute warten."
+    ],
+    [
+     "Tarek",
+     "Ich gebe zu, dass ich lange im Internet nach Krankheiten gesucht habe. Einmal hatte ich Kopfschmerzen und war nach zwei Stunden überzeugt, dass ich nur noch ein Jahr zu leben habe. In Wirklichkeit brauchte ich bloß eine Brille! Meine Ärztin hat mich danach gebeten, sie direkt zu fragen. Daran halte ich mich. Heute schreibe ich meine Fragen auf einen Zettel und nehme ihn in die Praxis mit."
+    ],
+    [
+     "Silvia",
+     "Vor drei Jahren bin ich beim Skifahren schwer gestürzt. Die Ärzte meinten, ich könne vielleicht nie wieder richtig laufen. Das wollte ich nicht akzeptieren. Jeden Morgen habe ich zwei Stunden geübt, auch wenn es wehgetan hat. Im letzten Herbst habe ich an einem Stadtlauf teilgenommen, fünf Kilometer! Ski fahre ich allerdings nicht mehr. Das Risiko ist mir einfach zu groß, seit ich zwei kleine Kinder habe."
+    ],
+    [
+     "Norbert",
+     "Meine Frau sagt, ich sei der schlechteste Patient der Welt. Sie hat recht. Ich lese jeden Beipackzettel, und wenn dort zwanzig Nebenwirkungen stehen, nehme ich die Tablette lieber nicht. Neulich hatte ich deshalb eine schwere Entzündung und musste ins Krankenhaus. Seitdem rufe ich in der Apotheke an, wenn mir etwas Angst macht. Dort erklärt man mir geduldig, wie selten die meisten dieser Nebenwirkungen sind."
+    ]
    ],
    "Q": [
     [
-     "Was macht Heike Wolf am Abend?",
-     [
-      "Sie besucht eine Schule.",
-      "Sie arbeitet als Verkäuferin.",
-      "Sie gibt Unterricht."
-     ]
+     "Wer hat eine Sportart aufgegeben, um sich nicht wieder zu verletzen?",
+     2
     ],
     [
-     "Warum hat sie früher die Schule verlassen?",
-     [
-      "Sie wollte arbeiten.",
-      "Sie hatte schlechte Noten.",
-      "Sie hat ein Kind bekommen."
-     ]
+     "Wer hat wegen eines Verdachts unnötig Angst gehabt?",
+     1
     ],
     [
-     "Wann hat sie gemerkt, dass Lernen Spaß macht?",
-     [
-      "Als sie ihrer Tochter half",
-      "Als sie in Bochum wohnte",
-      "Als sie Mathematik lernte"
-     ]
+     "Wer benutzt ein Hausmittel aus der Familie?",
+     0
     ],
     [
-     "Wie hilft ihr die Familie?",
-     [
-      "Sie macht die Arbeit im Haushalt.",
-      "Sie lernt mit ihr Englisch.",
-      "Sie bringt sie zur Schule."
-     ]
+     "Wer lässt sich telefonisch beraten?",
+     3
     ],
     [
-     "Was ist Heikes Plan?",
-     [
-      "Ein Studium",
-      "Eine neue Arbeit im Geschäft",
-      "Eine Reise mit der Familie"
-     ]
+     "Wer hat sich trotz einer schlechten Prognose erholt?",
+     2
+    ],
+    [
+     "Wer bereitet sich auf den Arztbesuch vor?",
+     1
+    ],
+    [
+     "Wer hat keinen Arzt mehr in der Nähe?",
+     0
+    ],
+    [
+     "Wer musste wegen des eigenen Verhaltens in eine Klinik?",
+     3
+    ],
+    [
+     "Wer hat heute aus familiären Gründen weniger Mut zum Risiko?",
+     2
     ]
    ]
   },
   "L2": {
-   "h": "Volkshochschule Lindenstadt",
-   "b": [
-    [
-     "4. Stock",
-     "Prüfungsräume, Direktor"
-    ],
-    [
-     "3. Stock",
-     "Sprachkurse"
-    ],
-    [
-     "2. Stock",
-     "Computerkurse, Fotografie"
-    ],
-    [
-     "1. Stock",
-     "Kochen, Nähen, Musik"
-    ],
-    [
-     "Erdgeschoss",
-     "Anmeldung, Beratung, Cafeteria, Bücherei"
-    ]
+   "h": "Lachen auf Rezept",
+   "x": [
+    "Im Kinderkrankenhaus von Erfurt klopft es an der Zimmertür. {1} Die Frau trägt eine rote Nase, viel zu große Schuhe und einen weißen Kittel mit bunten Knöpfen.",
+    "Sie heißt Doktor Pustekuchen und ist natürlich keine echte Ärztin. {2} Drei Jahre lang hat sie auf Bühnen gespielt, bevor sie eine spezielle Ausbildung zur Klinikclownin machte.",
+    "Die Arbeit verlangt viel Gefühl. {3} Deshalb fragt sie immer zuerst an der Tür, ob sie eintreten darf. Sagt ein Kind Nein, dann geht sie wieder.",
+    "Dass Humor den kleinen Patienten guttut, beobachten die Pflegekräfte jeden Tag. {4} Manche vergessen vor einer Operation sogar für einige Minuten ihre Angst.",
+    "Bezahlt wird das Angebot nicht von den Krankenkassen. {5} Vor Weihnachten kommt besonders viel Geld zusammen, im Sommer dagegen wird es manchmal knapp.",
+    "Inzwischen besuchen die Clowns auch Altenheime. {6} Oft genügt dann ein altes Lied, und plötzlich singt der ganze Raum mit."
    ],
-   "Q": [
-    [
-     "Sie haben heute eine Deutschprüfung.",
-     "3. Stock",
-     "4. Stock",
-     1
-    ],
-    [
-     "Sie möchten Türkisch lernen.",
-     "3. Stock",
-     "2. Stock",
-     0
-    ],
-    [
-     "Sie wissen nicht, welcher Kurs gut für Sie ist, und haben Fragen.",
-     "1. Stock",
-     "4. Stock",
-     2
-    ],
-    [
-     "Sie möchten besser mit dem Computer arbeiten.",
-     "1. Stock",
-     "2. Stock",
-     1
-    ],
-    [
-     "Sie möchten Kleider selbst machen.",
-     "1. Stock",
-     "3. Stock",
-     0
-    ]
+   "S": [
+    "Herein kommt aber keine Krankenschwester mit Tabletten.",
+    "Hinter der Figur steckt die Schauspielerin Ines Volkmer.",
+    "Nicht jedes Kind möchte nämlich zum Lachen gebracht werden.",
+    "Nach dem Besuch essen viele Kinder wieder mit mehr Appetit.",
+    "Der Verein ist vollständig auf Spenden angewiesen.",
+    "Dort treffen sie auf Menschen, die sich an vieles nicht mehr erinnern können.",
+    "Das Krankenhaus wurde deshalb vor zwei Jahren geschlossen.",
+    "Aus diesem Grund dürfen Clowns keine Schuhe tragen."
    ]
   },
   "L3": {
-   "b": "Mein Studium in Wien",
+   "h": "Die Stadt, die gemeinsam abnahm",
    "x": [
-    "Liebe Frau Brenner,",
-    "ich hoffe, es geht Ihnen gut. Erinnern Sie sich noch an mich? Ich war vor zwei Jahren in Ihrem Deutschkurs. Jetzt studiere ich in Wien Biologie. Das Studium gefällt mir, aber am Anfang war es schwer. Die Professoren sprechen schnell, und viele Wörter kannte ich nicht.",
-    "Ich wohne in einem Studentenheim und teile die Küche mit fünf Leuten. Das ist manchmal laut, aber nie langweilig. Jeden Morgen stehe ich um halb sieben auf, weil ich vor der Vorlesung noch zwei Stunden in einer Bäckerei arbeite. Das Geld brauche ich für die Miete.",
-    "Im Dezember bin ich wieder zu Hause. Wenn Sie möchten, komme ich in Ihren Unterricht und erzähle den Schülern von meinem Studium. Schreiben Sie mir doch, welcher Tag Ihnen passt.",
-    "Herzliche Grüße",
-    "Dana"
+    "Alles begann mit einem kaputten Stuhl. Als Bürgermeister Rolf Hagedorn bei einer Sitzung mit seinem Stuhl zusammenbrach, lachte zuerst der ganze Saal und am Ende auch er selbst. „An diesem Abend habe ich mich zum ersten Mal seit Jahren auf eine Waage gestellt“, erzählt er. Eine Woche später machte er den 6000 Einwohnern von Neuwalde einen ungewöhnlichen Vorschlag: Zusammen sollten sie in einem Jahr zehn Tonnen abnehmen.",
+    "Auf dem Marktplatz wurde eine alte Waage für Tiere aufgestellt. Jeden ersten Samstag im Monat stiegen die Teilnehmer in Gruppen darauf. So erfuhr niemand das Gewicht eines Einzelnen, was vielen den Schritt erleichterte. Auf einer großen Tafel stand nur, wie viel die Stadt insgesamt verloren hatte.",
+    "Entscheidend war aber nicht die Waage, sondern das, was drumherum entstand. Eine Bäckerin entwickelte ein Brot mit weniger Salz, der Sportverein öffnete seine Halle auch für Anfänger, und zwei pensionierte Lehrer gründeten eine Gruppe, die jeden Abend eine Stunde durch den Wald ging. Diese Gruppe gibt es heute noch.",
+    "Kritik kam von der Ernährungsberaterin Miriam Stolz. Sie befürchtete, dass sich schlanke und dicke Bürger gegenseitig beobachten würden. Auch schnelle Diäten machten ihr Sorgen. Sie überzeugte den Bürgermeister deshalb davon, kostenlose Beratungen anzubieten. „Wer in vier Wochen zehn Kilo verlieren will, wird eher krank als gesund“, sagt sie.",
+    "Das Ziel hat die Stadt übrigens nicht erreicht. Nach zwölf Monaten waren es knapp sieben Tonnen. Enttäuscht war trotzdem kaum jemand. Der Hausarzt des Ortes berichtet, dass viele seiner Patienten jetzt niedrigere Blutdruckwerte haben und weniger Medikamente benötigen.",
+    "Und der Bürgermeister? Er hat elf Kilo verloren und drei davon wieder zugenommen. Den kaputten Stuhl hat er behalten. Er steht in seinem Büro, damit er nicht vergisst, wie alles angefangen hat."
    ],
    "Q": [
     [
-     "Frau Brenner war Danas",
+     "Was war der Anlass für die Aktion?",
      [
-      "Deutschlehrerin.",
-      "Professorin.",
-      "Nachbarin."
+      "Dem Bürgermeister passierte etwas Peinliches.",
+      "Der Hausarzt hatte vor Krankheiten gewarnt.",
+      "Viele Bürger beschwerten sich über das Essen."
      ]
     ],
     [
-     "Am Anfang war das Studium schwer, weil",
+     "Warum wog man die Menschen in Gruppen?",
      [
-      "Dana nicht alles verstand.",
-      "Dana kein Zimmer hatte.",
-      "Dana keine Freunde hatte."
+      "Man wollte die Daten der Einzelnen schützen.",
+      "Man wollte an den Samstagen Zeit sparen.",
+      "Man hatte nur für einen Monat eine Waage."
      ]
     ],
     [
-     "Im Studentenheim",
+     "Was gibt es noch immer in Neuwalde?",
      [
-      "benutzen mehrere Personen eine Küche.",
-      "ist es immer ruhig.",
-      "wohnt Dana allein."
+      "Regelmäßige Spaziergänge am Abend",
+      "Eine offene Sporthalle für Lehrer",
+      "Einen Markt mit gesundem Brot"
      ]
     ],
     [
-     "Vor der Vorlesung",
+     "Was kritisierte Miriam Stolz?",
      [
-      "arbeitet Dana.",
-      "lernt Dana.",
-      "frühstückt Dana lange."
+      "Dass einige zu schnell abnehmen könnten",
+      "Dass die Beratungen zu teuer waren",
+      "Dass zu wenige Bürger mitmachten"
      ]
     ],
     [
-     "Im Dezember möchte Dana",
+     "Welches Ergebnis hatte die Aktion?",
      [
-      "die Schule besuchen.",
-      "einen Deutschkurs machen.",
-      "in Wien bleiben."
+      "Man verfehlte das Ziel, war aber zufrieden.",
+      "Man erreichte das Ziel schon vor Jahresende.",
+      "Man war vom Ergebnis allgemein enttäuscht."
+     ]
+    ],
+    [
+     "Warum hat der Bürgermeister den Stuhl noch?",
+     [
+      "Er soll ihn an den Anfang erinnern.",
+      "Er möchte ihn noch reparieren lassen.",
+      "Er will ihn für einen guten Zweck verkaufen."
      ]
     ]
    ]
   },
   "L4": {
-   "i": "Sechs Personen suchen im Internet nach Kursen und Ausbildungen.",
-   "A": [
-    [
-     "www.nachhilfe-plus.de",
-     "Schlechte Noten in Mathematik? Unsere Lehrer helfen Schülern, auch online."
-    ],
-    [
-     "www.ausbildung-hotel.de",
-     "Werden Sie Koch oder Hotelfachfrau! Start im September, Zimmer im Hotel möglich."
-    ],
-    [
-     "www.studium-osterreich.at",
-     "Alles über Universitäten in Österreich: Fächer, Kosten, Anmeldung."
-    ],
-    [
-     "www.abendschule-west.de",
-     "Machen Sie das Abitur nach der Arbeit! Unterricht von 18 bis 21 Uhr."
-    ],
-    [
-     "www.buecher-tausch.de",
-     "Schulbücher billig kaufen und verkaufen, für alle Klassen."
-    ],
-    [
-     "www.schwimmschule-blau.de",
-     "Schwimmkurse für Kinder ab fünf Jahren und für Erwachsene."
-    ]
+   "i": "Eine Zeitschrift fragt: Sollten Krankenkassen Menschen belohnen, die gesund leben?",
+   "T": [
+    "Wer dreimal pro Woche Sport treibt und nicht raucht, verursacht viel weniger Kosten. Es ist nur gerecht, wenn diese Menschen am Ende des Jahres etwas Geld zurückbekommen.",
+    "Meine Schwester hat seit ihrer Geburt ein krankes Herz. Sie kann keinen Marathon laufen, egal, wie sehr sie sich bemüht. Bei solchen Modellen bezahlen am Ende immer die, die ohnehin schon Pech gehabt haben.",
+    "Damit man die Belohnung bekommt, muss man ständig Daten über Schritte und Schlaf senden. Was macht die Kasse damit in zehn Jahren? Ich möchte nicht, dass jemand weiß, wann ich auf dem Sofa liege.",
+    "Bei mir hat es funktioniert. Ohne den kleinen Bonus hätte ich nie mit dem Schwimmen angefangen. Inzwischen gehe ich, weil es mir Freude macht, und nicht mehr wegen der dreißig Euro.",
+    "Viel sinnvoller wäre es, schon in der Grundschule anzusetzen. Dort könnten Kinder lernen, gesund zu kochen und sich zu bewegen. Mit vierzig ändert kaum noch jemand seine Gewohnheiten.",
+    "Wer kontrolliert denn, ob das alles stimmt? Mein Nachbar bindet seinen Schrittzähler dem Hund um. So sammelt er Punkte, ohne einen Meter zu gehen.",
+    "In unserem Krankenhaus fehlen seit Jahren Pflegekräfte. Meine Kollegen arbeiten oft zehn Tage ohne Pause. Darüber sollte man endlich einmal in der Politik sprechen.",
+    "Ich habe die Krankenkasse vor Kurzem gewechselt. Der Antrag war in zehn Minuten ausgefüllt, und die neue Karte kam schon nach einer Woche mit der Post."
    ],
-   "Q": [
-    [
-     "Nele möchte in Salzburg studieren und braucht Informationen.",
-     2
-    ],
-    [
-     "Herr Rau sucht für seinen Sohn Hilfe beim Rechnen.",
-     0
-    ],
-    [
-     "Olga möchte einen Beruf lernen und braucht auch eine Wohnung.",
-     1
-    ],
-    [
-     "Emre möchte einen Tanzkurs machen.",
-     -1
-    ],
-    [
-     "Frau Lorenz braucht Bücher für ihre drei Kinder, hat aber wenig Geld.",
-     4
-    ]
+   "H": [
+    "Wer auf sich achtet, soll profitieren",
+    "Unfair gegenüber Kranken",
+    "Meine Daten gehören mir",
+    "Der erste Schritt fällt leichter",
+    "Früh beginnen statt spät belohnen",
+    "Betrug ist zu einfach"
+   ]
+  },
+  "L5": {
+   "h": "Hausordnung der Klinik am Stadtwald",
+   "i": "Sie werden im Krankenhaus aufgenommen und lesen die Hausordnung.",
+   "H": [
+    "Besuchszeiten",
+    "Wertsachen",
+    "Verlassen der Klinik",
+    "Mahlzeiten",
+    "Aufnahme und Anmeldung",
+    "Rauchverbot",
+    "Telefon und Fernsehen",
+    "Eigene Medikamente"
+   ],
+   "P": [
+    "Angehörige und Freunde sind täglich zwischen 14 und 19 Uhr willkommen. Mehr als zwei Personen sollen sich nicht gleichzeitig im Zimmer aufhalten. Bei ärztlichen Untersuchungen haben sie den Raum zu verlassen. Wer erkältet ist, wird gebeten, zu Hause zu bleiben.",
+    "Schmuck und größere Geldbeträge sollten nach Möglichkeit nicht mitgebracht werden. Andernfalls können sie gegen eine Quittung an der Kasse hinterlegt werden. Für Gegenstände, die im Zimmer aufbewahrt werden, übernimmt die Klinik keine Haftung.",
+    "Patientinnen und Patienten dürfen sich im Haus und im Park frei bewegen, sofern der Arzt nichts anderes angeordnet hat. Ein Aufenthalt außerhalb des Geländes ist nur mit schriftlicher Genehmigung erlaubt. Die Station ist in jedem Fall vorher zu informieren."
    ]
   },
   "H1": [
    {
     "D": [
      [
-      "K",
-      "Guten Tag, Herr Demir, hier ist das Goethe-Gymnasium. Ihr Sohn Can hat Bauchschmerzen und möchte nach Hause. Können Sie ihn bitte abholen? Er wartet im Sekretariat."
+      "E",
+      "Apotheke am Markt, guten Tag."
+     ],
+     [
+      "A",
+      "Guten Tag, mein Name ist Vogt. Ich habe gestern bei Ihnen Tropfen für meine Tochter bestellt. Sind sie schon da?"
+     ],
+     [
+      "E",
+      "Ich sehe nach. Ja, sie sind heute früh gekommen. Sie müssen aber im Kühlschrank liegen, sonst verlieren sie ihre Wirkung."
+     ],
+     [
+      "A",
+      "Gut, dass Sie das sagen. Ich hole sie nach der Arbeit ab, so gegen halb sieben."
+     ],
+     [
+      "E",
+      "Dann beeilen Sie sich bitte, mittwochs schließen wir schon um sechs. Wir können sie Ihnen aber auch nach Hause bringen."
+     ],
+     [
+      "A",
+      "Das wäre wunderbar!"
      ]
     ],
+    "rf": [
+     "Die Tropfen sind schon in der Apotheke.",
+     1
+    ],
     "q": [
-     "Was soll Herr Demir tun?",
+     "Wie bekommt Herr Vogt die Tropfen?",
      [
-      "In die Schule kommen",
-      "Einen Arzt anrufen",
-      "Medikamente kaufen"
+      "Die Apotheke liefert sie ihm.",
+      "Er holt sie nach der Arbeit ab.",
+      "Seine Tochter holt sie ab."
      ]
     ]
    },
@@ -3568,15 +3713,35 @@ const DATA=[
     "D": [
      [
       "T",
-      "Liebe Studierende, der Kurs Spanisch eins findet heute nicht in Raum hundertzwölf statt, sondern in Raum zweihundertzwölf im zweiten Stock. Die Uhrzeit bleibt gleich, vierzehn Uhr."
+      "Na, wie war dein erster Abend beim Yoga?"
+     ],
+     [
+      "K",
+      "Furchtbar! Alle konnten mit den Händen den Boden berühren, nur ich nicht. Und am nächsten Tag tat mir alles weh."
+     ],
+     [
+      "T",
+      "Dann gehst du also nicht wieder hin?"
+     ],
+     [
+      "K",
+      "Doch, schon. Die Lehrerin hat gesagt, das sei am Anfang normal. Und ehrlich gesagt habe ich danach so gut geschlafen wie seit Monaten nicht mehr."
+     ],
+     [
+      "T",
+      "Das könnte ich auch gebrauchen. Nimmst du mich nächsten Dienstag mit?"
      ]
     ],
+    "rf": [
+     "Die Frau will mit dem Yoga aufhören.",
+     0
+    ],
     "q": [
-     "Was ist heute neu?",
+     "Was war für die Frau positiv?",
      [
-      "Der Raum",
-      "Die Uhrzeit",
-      "Der Lehrer"
+      "Sie konnte danach besser schlafen.",
+      "Sie war beweglicher als die anderen.",
+      "Sie hatte danach keine Schmerzen."
      ]
     ]
    },
@@ -3584,31 +3749,19 @@ const DATA=[
     "D": [
      [
       "E",
-      "Hallo Jonas, hier ist Pia. Wir wollten doch morgen um neun zusammen lernen. Ich habe verschlafen und meinen Zahnarzttermin vergessen, der ist jetzt morgen um neun. Können wir uns um elf in der Bibliothek treffen?"
+      "Und nun ein Hinweis des Gesundheitsamts. Seit einer Woche steigt die Zahl der Grippekranken in unserer Region stark an. Ältere Menschen und Personen mit chronischen Krankheiten sollten sich möglichst bald impfen lassen. Am Donnerstag und Freitag ist das ohne Termin im Rathaus möglich, jeweils von neun bis siebzehn Uhr. Bringen Sie bitte Ihren Impfpass mit. Wer schon Fieber hat, kommt bitte nicht, sondern ruft zuerst in der Hausarztpraxis an."
      ]
     ],
-    "q": [
-     "Wann möchte Pia Jonas treffen?",
-     [
-      "Um elf Uhr",
-      "Um neun Uhr",
-      "Um zehn Uhr"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "A",
-      "Haben Sie Ihr Abitur, aber noch keinen Plan? Am Samstag ist Tag der offenen Tür an der Universität. Von zehn bis sechzehn Uhr können Sie mit Studenten und Professoren sprechen. Um zwölf Uhr gibt es eine Führung durch die Labore."
-     ]
+    "rf": [
+     "Für die Impfung im Rathaus braucht man einen Termin.",
+     0
     ],
     "q": [
-     "Was gibt es um zwölf Uhr?",
+     "Was sollen Menschen mit Fieber tun?",
      [
-      "Eine Führung",
-      "Ein Mittagessen",
-      "Einen Vortrag"
+      "Ihre Arztpraxis anrufen",
+      "Mit dem Impfpass ins Rathaus gehen",
+      "Eine Woche zu Hause bleiben"
      ]
     ]
    },
@@ -3616,767 +3769,780 @@ const DATA=[
     "D": [
      [
       "K",
-      "Und jetzt eine Nachricht für alle Eltern: Am ersten Schultag brauchen die Kinder noch keine Bücher. Bitte bringen Sie nur einen Stift und ein Heft mit. Die Bücher bekommen die Kinder in der zweiten Woche von der Schule."
+      "Herr Lukas, was ist denn mit Ihrer Hand passiert?"
+     ],
+     [
+      "A",
+      "Ach, ich wollte am Wochenende ein Regal aufbauen und bin mit dem Messer abgerutscht. Es musste genäht werden."
+     ],
+     [
+      "K",
+      "Das klingt ja schlimm. Können Sie denn überhaupt am Computer arbeiten?"
+     ],
+     [
+      "A",
+      "Mit der linken Hand geht es, nur eben langsam. Der Arzt wollte mich krankschreiben, aber wir haben doch morgen die Sitzung."
+     ],
+     [
+      "K",
+      "Gehen Sie nach Hause! Die Sitzung schaffen wir auch ohne Sie."
      ]
     ],
+    "rf": [
+     "Herr Lukas hat sich bei der Arbeit im Büro verletzt.",
+     0
+    ],
     "q": [
-     "Was brauchen die Kinder am ersten Tag?",
+     "Was möchte die Kollegin?",
      [
-      "Stift und Heft",
-      "Alle Bücher",
-      "Geld für Bücher"
+      "Herr Lukas soll sich ausruhen.",
+      "Herr Lukas soll zum Arzt gehen.",
+      "Herr Lukas soll die Sitzung leiten."
+     ]
+    ]
+   },
+   {
+    "D": [
+     [
+      "T",
+      "Guten Tag, Frau Mertens, hier spricht Doktor Seifert von der Praxis am Kanal. Ihre Blutwerte sind heute angekommen. Machen Sie sich keine Sorgen, es ist nichts Ernstes. Ihnen fehlt nur Eisen, und das erklärt auch Ihre Müdigkeit. Ich habe Ihnen ein Rezept ausgestellt, das Sie am Empfang abholen können. In drei Monaten sollten wir die Werte noch einmal kontrollieren. Den Termin dafür machen Sie bitte gleich mit meiner Kollegin aus."
+     ]
+    ],
+    "rf": [
+     "Der Arzt findet die Ergebnisse nicht gefährlich.",
+     1
+    ],
+    "q": [
+     "Was soll Frau Mertens abholen?",
+     [
+      "Ein Rezept",
+      "Neue Blutwerte",
+      "Eine Krankmeldung"
      ]
     ]
    }
   ],
   "H2": {
-   "i": "Sie hören ein Gespräch zwischen Nora und ihrem Vater. Was hat Nora in dieser Woche gemacht?",
-   "l": [
-    "Montag",
-    "Dienstag",
-    "Mittwoch",
-    "Donnerstag",
-    "Freitag"
-   ],
-   "o": [
-    "Prüfung geschrieben",
-    "im Café gearbeitet",
-    "beim Arzt gewesen",
-    "Referat gehalten",
-    "Wohnung aufgeräumt",
-    "Fahrrad repariert",
-    "Freunde besucht",
-    "Bücher zurückgebracht"
-   ],
+   "i": "Sie hören im Radio ein Interview mit einer Schlafmedizinerin.",
    "D": [
     [
      "T",
-     "Hallo Nora! Wie war deine Woche an der Uni?"
+     "Guten Morgen und willkommen bei „Gesund am Vormittag“. Zu Gast ist heute Doktor Helga Rottmann. Sie leitet seit zwölf Jahren ein Schlaflabor. Frau Doktor Rottmann, schlafen wir wirklich schlechter als früher?"
     ],
     [
-     "K",
-     "Anstrengend, Papa! Am Montag hatte ich gleich die Matheprüfung."
-    ],
-    [
-     "T",
-     "Oh! Und wie war sie?"
-    ],
-    [
-     "K",
-     "Ganz gut, glaube ich. Am Dienstag habe ich den ganzen Tag im Café gearbeitet, weil eine Kollegin krank war."
+     "E",
+     "Guten Morgen! Das lässt sich gar nicht so leicht beantworten. Wir schlafen im Durchschnitt nur ein paar Minuten weniger als unsere Großeltern. Aber wir machen uns viel mehr Gedanken darüber. Wer nachts auf die Uhr schaut und rechnet, wie viele Stunden ihm noch bleiben, der schläft garantiert nicht ein."
     ],
     [
      "T",
-     "Du arbeitest zu viel. Warst du mal beim Arzt wegen deines Rückens?"
+     "Wer kommt denn zu Ihnen ins Labor?"
     ],
     [
-     "K",
-     "Ja, am Mittwoch. Er sagt, ich soll mehr Sport machen. Am Donnerstag war dann mein Referat. Alle haben geklatscht!"
-    ],
-    [
-     "T",
-     "Super! Und heute ist Freitag. Hast du heute frei?"
-    ],
-    [
-     "K",
-     "Ja, aber ich habe nur aufgeräumt. Meine Wohnung sah furchtbar aus. Freunde treffe ich erst morgen."
-    ]
-   ]
-  },
-  "H3": [
-   {
-    "D": [
-     [
-      "A",
-      "Wann stehst du normalerweise auf?"
-     ],
-     [
-      "E",
-      "Um sechs. Aber heute hat mein Wecker nicht geklingelt, und ich bin erst um halb acht aufgestanden."
-     ],
-     [
-      "A",
-      "Und wann beginnt dein Kurs?"
-     ],
-     [
-      "E",
-      "Um acht!"
-     ]
-    ],
-    "q": [
-     "Wann ist die Frau heute aufgestanden?",
-     [
-      "Um 7.30 Uhr",
-      "Um 6.00 Uhr",
-      "Um 8.00 Uhr"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "K",
-      "Was möchtest du später werden, Leo? Arzt wie dein Vater?"
-     ],
-     [
-      "T",
-      "Nein, ich kann kein Blut sehen. Früher wollte ich Pilot werden, aber jetzt interessiere ich mich für Computer."
-     ],
-     [
-      "K",
-      "Also Informatiker!"
-     ],
-     [
-      "T",
-      "Genau."
-     ]
-    ],
-    "q": [
-     "Was möchte Leo werden?",
-     [
-      "Informatiker",
-      "Arzt",
-      "Pilot"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "E",
-      "Wie fährst du zur Schule, Finn?"
-     ],
-     [
-      "A",
-      "Meistens mit dem Rad. Aber wenn es regnet, bringt mich meine Mutter mit dem Auto."
-     ],
-     [
-      "E",
-      "Und heute?"
-     ],
-     [
-      "A",
-      "Heute scheint doch die Sonne!"
-     ]
-    ],
-    "q": [
-     "Wie ist Finn heute zur Schule gekommen?",
-     [
-      "Mit dem Fahrrad",
-      "Mit dem Auto",
-      "Zu Fuß"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "K",
-      "Was war dein Lieblingsfach in der Schule?"
-     ],
-     [
-      "T",
-      "Sport nicht, das war schrecklich. Musik war gut, aber am liebsten hatte ich Geschichte."
-     ]
-    ],
-    "q": [
-     "Welches Fach mochte der Mann am meisten?",
-     [
-      "Geschichte",
-      "Musik",
-      "Sport"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "A",
-      "Kommst du heute Abend mit in den Club?"
-     ],
-     [
-      "E",
-      "Ich kann nicht. Ich muss für die Prüfung lernen."
-     ],
-     [
-      "A",
-      "Und morgen?"
-     ],
-     [
-      "E",
-      "Morgen habe ich Zeit, die Prüfung ist um zehn Uhr vorbei."
-     ]
-    ],
-    "q": [
-     "Warum kommt die Frau heute nicht mit?",
-     [
-      "Sie muss lernen.",
-      "Sie ist müde.",
-      "Sie muss arbeiten."
-     ]
-    ]
-   }
-  ],
-  "H4": {
-   "i": "Sie hören im Radio ein Interview mit dem Lehrer Andreas Beck.",
-   "D": [
-    [
-     "K",
-     "Herr Beck, Sie sind Lehrer an einer kleinen Schule auf einer Insel. Wie viele Schüler haben Sie?"
+     "E",
+     "Ganz unterschiedliche Menschen. Auffällig ist, dass viele erst dann kommen, wenn der Partner es nicht mehr aushält, meistens wegen des Schnarchens. Der Patient selbst sagt oft: Ich habe doch gar kein Problem!"
     ],
     [
      "T",
-     "Im Moment sind es elf. Alle lernen zusammen in einem Raum, die Kleinen und die Großen."
+     "Und was passiert in so einer Nacht bei Ihnen?"
     ],
     [
-     "K",
-     "Ist das nicht schwierig?"
-    ],
-    [
-     "T",
-     "Nein, denn die Älteren helfen den Jüngeren. Das gefällt beiden."
-    ],
-    [
-     "K",
-     "Haben Sie immer auf der Insel gelebt?"
+     "E",
+     "Die Patienten bekommen ein normales Zimmer, das eher an ein Hotel erinnert als an ein Krankenhaus. Dann befestigen wir ungefähr zwanzig Kabel am Kopf und am Körper. Alle fragen, wie man damit schlafen soll. Überraschenderweise klappt es fast immer. Manche schlafen bei uns sogar besser als zu Hause."
     ],
     [
      "T",
-     "Nein, ich komme aus Frankfurt. Vor acht Jahren habe ich mich um diese Stelle beworben. Meine Frau wollte zuerst nicht mitkommen, aber heute möchte sie nicht mehr weg."
+     "Woran liegt das?"
     ],
     [
-     "K",
-     "Was machen die Schüler nach der zehnten Klasse?"
-    ],
-    [
-     "T",
-     "Dann müssen sie auf das Festland. Viele wohnen dort in der Woche bei Verwandten."
-    ],
-    [
-     "K",
-     "Was vermissen Sie auf der Insel?"
+     "E",
+     "Vermutlich daran, dass bei uns niemand erwartet, dass sie gut schlafen. Der Druck ist weg. Außerdem müssen die Handys draußen bleiben, das ist bei uns Pflicht."
     ],
     [
      "T",
-     "Das Kino! Hier gibt es leider keins. Dafür gehe ich jeden Tag am Meer spazieren."
+     "Viele Leute nehmen Schlaftabletten. Was halten Sie davon?"
+    ],
+    [
+     "E",
+     "Für einige Tage können sie sinnvoll sein, zum Beispiel nach einem Todesfall in der Familie. Aber der Körper gewöhnt sich schnell daran. Ich habe eine Patientin, die nach zwanzig Jahren von den Tabletten losgekommen ist. Das hat Monate gedauert."
+    ],
+    [
+     "T",
+     "Haben Sie einen Tipp, den jeder sofort umsetzen kann?"
+    ],
+    [
+     "E",
+     "Stehen Sie jeden Tag zur gleichen Zeit auf, auch am Sonntag. Das ist wichtiger als die Uhrzeit, zu der man ins Bett geht. Und wenn Sie nachts wach liegen, stehen Sie auf und lesen Sie etwas Langweiliges."
+    ],
+    [
+     "T",
+     "Schlafen Sie selbst eigentlich gut?"
+    ],
+    [
+     "E",
+     "Meistens ja. Nur wenn ich am nächsten Tag ein Interview habe, liege ich wach. Letzte Nacht zum Beispiel habe ich bis zwei Uhr die Bedienungsanleitung meiner Waschmaschine gelesen!"
+    ],
+    [
+     "T",
+     "Dann danke ich Ihnen besonders herzlich, dass Sie gekommen sind."
     ]
    ],
    "Q": [
     [
-     "Die Schüler lernen in verschiedenen Räumen.",
-     0
+     "Was sagt Frau Rottmann über den Schlaf früher und heute?",
+     [
+      "Wir sorgen uns heute mehr um den Schlaf.",
+      "Wir schlafen heute viel weniger als früher.",
+      "Unsere Großeltern hatten schlechtere Betten."
+     ]
     ],
     [
-     "Die großen Schüler helfen den kleinen.",
+     "Warum kommen viele Patienten ins Schlaflabor?",
+     [
+      "Weil sich der Partner gestört fühlt",
+      "Weil sie selbst sehr darunter leiden",
+      "Weil der Hausarzt sie dazu zwingt"
+     ]
+    ],
+    [
+     "Was überrascht viele im Labor?",
+     [
+      "Dass man trotz der Kabel schlafen kann",
+      "Dass die Zimmer so unbequem sind",
+      "Dass man sein Handy benutzen darf"
+     ]
+    ],
+    [
+     "Wie beurteilt sie Schlaftabletten?",
+     [
+      "Sie helfen nur für kurze Zeit.",
+      "Man sollte sie grundsätzlich verbieten.",
+      "Der Körper verträgt sie über Jahre gut."
+     ]
+    ],
+    [
+     "Was empfiehlt sie allen Hörern?",
+     [
+      "Immer zur selben Zeit aufzustehen",
+      "Sonntags etwas länger zu schlafen",
+      "Möglichst früh ins Bett zu gehen"
+     ]
+    ],
+    [
+     "Was hat Frau Rottmann in der letzten Nacht gemacht?",
+     [
+      "Sie hat etwas Uninteressantes gelesen.",
+      "Sie hat sich auf das Interview vorbereitet.",
+      "Sie hat ihre Waschmaschine repariert."
+     ]
+    ]
+   ]
+  },
+  "H3": {
+   "i": "Sie hören im Radio ein Gespräch zum Thema „Extremsport: Mut oder Leichtsinn?“.",
+   "s": [
+    "Moderatorin",
+    "Herr Brunner, Kletterer",
+    "Frau Osei, Notärztin"
+   ],
+   "D": [
+    [
+     "K",
+     "Ohne Seil auf einen Felsen klettern oder mit dem Fallschirm von einer Brücke springen: Warum tun Menschen das? Darüber spreche ich mit Herrn Brunner, der seit fünfundzwanzig Jahren klettert, und mit Frau Osei, die als Notärztin im Rettungshubschrauber arbeitet. Herr Brunner, haben Sie denn gar keine Angst?"
+    ],
+    [
+     "T",
+     "Doch, natürlich! Angst ist sogar notwendig, denn sie macht mich vorsichtig. Gefährlich sind nicht die Ängstlichen, sondern die, die sich für unverletzlich halten."
+    ],
+    [
+     "E",
+     "Das kann ich bestätigen. Ich hole jedes Wochenende Menschen vom Berg, die sich überschätzt haben. Viele tragen Turnschuhe und haben ein Video im Internet gesehen."
+    ],
+    [
+     "K",
+     "Ich selbst bekomme ja schon auf einer Leiter weiche Knie. Aber bei einem Fußballspiel verletzen sich doch auch viele Leute, oder?"
+    ],
+    [
+     "E",
+     "Ja, die meisten Sportunfälle passieren beim Fußball. Nur sind die Folgen selten so schwer. Ein gebrochener Finger ist etwas anderes als ein Sturz aus vierzig Metern Höhe."
+    ],
+    [
+     "T",
+     "Man darf aber nicht vergessen, was der Sport einem gibt. Oben auf dem Gipfel lösen sich meine Sorgen in Luft auf. Dieses Gefühl kann mir kein Medikament ersetzen."
+    ],
+    [
+     "K",
+     "Wer soll die Rettung eigentlich bezahlen? Ein Einsatz mit dem Hubschrauber kostet mehrere tausend Euro."
+    ],
+    [
+     "E",
+     "Wenn wir anfangen, nach der Schuld zu fragen, wo hören wir dann auf? Müssen Raucher ihre Behandlung bald auch selbst bezahlen? Ich rette jeden, ohne zu fragen, wie es passiert ist."
+    ],
+    [
+     "T",
+     "Ich finde trotzdem, dass jeder, der ein solches Risiko eingeht, eine eigene Versicherung haben sollte. Ich bezahle dafür siebzig Euro im Jahr, das kann sich wirklich jeder leisten."
+    ],
+    [
+     "E",
+     "Eine Versicherung ist sicher vernünftig. Noch wichtiger wäre mir aber eine gute Ausbildung. Wer einen Kurs gemacht hat, landet viel seltener bei mir im Hubschrauber."
+    ],
+    [
+     "T",
+     "Da sind wir einer Meinung. Ich habe erst nach drei Jahren mit einem Lehrer meine erste schwierige Tour gemacht."
+    ],
+    [
+     "K",
+     "Dann bleibe ich lieber auf dem Boden. Ich danke Ihnen beiden!"
+    ]
+   ],
+   "Q": [
+    [
+     "Angst ist beim Klettern etwas Nützliches.",
      1
     ],
     [
-     "Herr Beck ist auf der Insel geboren.",
+     "Schon geringe Höhen machen mir Probleme.",
      0
     ],
     [
-     "Seine Frau lebt heute gern auf der Insel.",
+     "Das Internet verführt Menschen zu gefährlichen Touren.",
+     2
+    ],
+    [
+     "Jeder hat ein Recht auf Hilfe, egal, wer schuld ist.",
+     2
+    ],
+    [
+     "Risikosportler sollten sich zusätzlich versichern.",
      1
     ],
     [
-     "Auf der Insel gibt es ein Kino.",
-     0
+     "Mit gutem Unterricht gibt es weniger Unfälle.",
+     2
+    ]
+   ]
+  },
+  "H4": {
+   "i": "Sie hören einen Vortrag zum Thema „Warum wir Risiken falsch einschätzen“.",
+   "D": [
+    [
+     "A",
+     "Liebe Zuhörerinnen und Zuhörer, herzlich willkommen zu unserer Reihe „Wissen am Donnerstag“. Mein Name ist Clemens Hofer. Ich habe viele Jahre bei einer Versicherung gearbeitet und unterrichte heute Mathematik an einer Hochschule. Beruflich beschäftige ich mich also seit Langem mit der Frage, wovor man wirklich Angst haben sollte."
+    ],
+    [
+     "A",
+     "Fangen wir mit einem Beispiel an. Wer hat Angst vor Haien? Ich sehe viele Hände. Und wer hat Angst vor der Treppe zu Hause? Niemand. Dabei verunglücken im Haushalt jedes Jahr Tausende Menschen, während Unfälle mit Haien extrem selten sind."
+    ],
+    [
+     "A",
+     "Woher kommt dieser Irrtum? Unser Gehirn merkt sich Bilder und keine Zahlen. Ein Flugzeugabsturz ist tagelang in den Nachrichten. Dass am selben Tag viele Menschen im Straßenverkehr verletzt wurden, erfahren wir dagegen kaum. Deshalb halten wir das Seltene für häufig."
+    ],
+    [
+     "A",
+     "Ein zweiter Punkt ist das Gefühl der Kontrolle. Im Auto sitze ich selbst am Steuer, im Flugzeug nicht. Also fühle ich mich im Auto sicherer, obwohl das Gegenteil stimmt. Interessant ist, dass Beifahrer viel öfter Angst haben als Fahrer."
+    ],
+    [
+     "A",
+     "Drittens unterschätzen wir alles, was langsam geschieht. Eine einzige Zigarette tut nicht weh, und ein Tag ohne Bewegung auch nicht. Die Folgen kommen erst nach zwanzig Jahren. Gerade solche Gewohnheiten sind aber für unsere Gesundheit am gefährlichsten."
+    ],
+    [
+     "A",
+     "Vorsicht ist auch bei Zahlen in der Werbung geboten. Wenn es heißt, ein Mittel senke das Risiko um fünfzig Prozent, dann klingt das großartig. Vielleicht erkranken aber ohne das Mittel nur zwei von tausend Menschen und mit dem Mittel einer. Fragen Sie deshalb immer: Wie viele Menschen sind das genau?"
+    ],
+    [
+     "A",
+     "Was folgt daraus für den Alltag? Ich will Ihnen nicht den Spaß am Leben verderben. Ein Leben ohne Risiko gibt es nicht, und es wäre auch furchtbar langweilig. Ich selbst fahre leidenschaftlich gern Motorrad, allerdings nie ohne Schutzkleidung und nie bei Regen."
+    ],
+    [
+     "A",
+     "Zum Schluss eine kleine Aufgabe für Sie: Schreiben Sie heute Abend drei Dinge auf, vor denen Sie Angst haben, und suchen Sie dann die passenden Zahlen dazu. Sie werden staunen! In zwei Wochen spricht hier meine Kollegin Frau Doktor Winter über gesunde Ernährung. Und jetzt freue ich mich auf Ihre Fragen."
+    ]
+   ],
+   "Q": [
+    [
+     "Was macht Herr Hofer heute beruflich?",
+     [
+      "Er unterrichtet an einer Hochschule.",
+      "Er arbeitet bei einer Versicherung.",
+      "Er hält Vorträge für Schwimmer."
+     ]
+    ],
+    [
+     "Was sagt er über Unfälle zu Hause?",
+     [
+      "Sie sind viel häufiger als Unfälle mit Haien.",
+      "Sie passieren meistens älteren Menschen.",
+      "Sie stehen jeden Tag in den Zeitungen."
+     ]
+    ],
+    [
+     "Warum halten wir seltene Gefahren für häufig?",
+     [
+      "Weil Medien ausführlich darüber berichten",
+      "Weil wir in der Schule zu wenig rechnen",
+      "Weil wir sie selbst schon erlebt haben"
+     ]
+    ],
+    [
+     "Was sagt er über das Autofahren?",
+     [
+      "Man fühlt sich sicherer, als man ist.",
+      "Beifahrer haben seltener Angst als Fahrer.",
+      "Es ist weniger gefährlich als das Fliegen."
+     ]
+    ],
+    [
+     "Welche Risiken nehmen wir zu wenig ernst?",
+     [
+      "Schlechte Gewohnheiten über viele Jahre",
+      "Plötzliche Krankheiten im Alter",
+      "Unbekannte Medikamente aus dem Ausland"
+     ]
+    ],
+    [
+     "Was soll man bei Werbung für Medikamente tun?",
+     [
+      "Nach den genauen Zahlen fragen",
+      "Den Preis mit anderen vergleichen",
+      "Prozentzahlen immer glauben"
+     ]
+    ],
+    [
+     "Wie geht er selbst mit Risiken um?",
+     [
+      "Er hat ein gefährliches Hobby, schützt sich aber.",
+      "Er vermeidet alles, was gefährlich ist.",
+      "Er fährt bei jedem Wetter Motorrad."
+     ]
+    ],
+    [
+     "Was sollen die Zuhörer am Abend tun?",
+     [
+      "Ihre Ängste notieren und überprüfen",
+      "Eine Frage für Frau Winter aufschreiben",
+      "Ihren Speiseplan für die Woche ändern"
+     ]
     ]
    ]
   },
   "S1": {
-   "i": "Sie kommen heute zu spät zum Deutschkurs. Schreiben Sie Ihrer Freundin Mara eine SMS. Sie sitzt schon im Kurs.",
+   "t": "Gesund leben im Alltag",
+   "i": "Sie schreiben einen Forumsbeitrag zum Thema „Zu wenig Bewegung“.",
    "p": [
-    "Entschuldigen Sie sich.",
-    "Schreiben Sie, warum Sie zu spät kommen.",
-    "Bitten Sie Mara um etwas."
+    "Äußern Sie Ihre Meinung dazu, dass sich viele Menschen zu wenig bewegen.",
+    "Nennen Sie Gründe für dieses Verhalten.",
+    "Nennen Sie Möglichkeiten, mehr Bewegung in den Alltag zu bringen.",
+    "Nennen Sie Vorteile dieser Möglichkeiten."
    ],
-   "m": "Hallo Mara, es tut mir leid, ich komme 20 Minuten später. Mein Bus hatte einen Unfall. Kannst du es bitte der Lehrerin sagen? Danke und bis gleich! …"
+   "m": "Viele Menschen verbringen den größten Teil des Tages im Sitzen. Ich halte das für sehr bedenklich, weil unser Körper für Bewegung gemacht ist.\n\nEin wichtiger Grund dafür ist die Arbeit am Computer. Außerdem sind viele abends so müde, dass sie nur noch auf dem Sofa liegen möchten. Auch das Auto und das Smartphone dürften eine große Rolle spielen, denn sie nehmen uns viele Wege ab.\n\nDabei muss man kein Leistungssportler werden, um etwas für seine Gesundheit zu tun. Man könnte zum Beispiel die Treppe statt des Aufzugs benutzen, mit dem Fahrrad zur Arbeit fahren oder in der Mittagspause spazieren gehen. Firmen könnten zudem Sportkurse anbieten, damit auch Berufstätige mitmachen können.\n\nDiese Möglichkeiten kosten wenig oder gar kein Geld und lassen sich leicht in den Alltag einbauen. Wer sich regelmäßig bewegt, schläft besser, ist seltener krank und hat bessere Laune.\n\nInsgesamt bin ich davon überzeugt, dass schon kleine Schritte viel bewirken. Man muss nur damit anfangen, am besten noch heute."
   },
   "S2": {
-   "i": "Sie möchten im Sommer einen Computerkurs an der Volkshochschule besuchen. Schreiben Sie eine E-Mail an Herrn Kühn.",
+   "i": "Sie arbeiten in einem Büro. Am Donnerstag sollen Sie eine Schulung für neue Kollegen leiten, aber an diesem Tag haben Sie einen wichtigen Untersuchungstermin im Krankenhaus. Schreiben Sie eine Nachricht an Ihre Vorgesetzte, Frau Reinhardt.",
    "p": [
-    "Schreiben Sie, warum Sie den Kurs machen möchten.",
-    "Fragen Sie nach dem Preis und den Uhrzeiten.",
-    "Fragen Sie, wie Sie sich anmelden können."
+    "Zeigen Sie Verständnis dafür, dass die Schulung wichtig ist.",
+    "Beschreiben Sie Ihre Situation.",
+    "Machen Sie einen Vorschlag für eine andere Lösung.",
+    "Bitten Sie um eine Antwort."
    ],
-   "m": "Sehr geehrter Herr Kühn,\nich möchte im Sommer einen Computerkurs besuchen, weil ich für meine Arbeit besser schreiben muss. Wie viel kostet der Kurs, und wann findet er statt? Wie kann ich mich anmelden?\nVielen Dank und freundliche Grüße\n…"
+   "m": "Sehr geehrte Frau Reinhardt,\n\nfür den kommenden Donnerstag haben Sie mich für die Leitung der Schulung eingeplant. Ich weiß, wie wichtig dieser Tag für die neuen Kolleginnen und Kollegen ist.\n\nLeider habe ich genau an diesem Vormittag einen Untersuchungstermin im Krankenhaus. Ich habe drei Monate darauf gewartet, und mein Arzt hat mir dringend geraten, ihn nicht zu verschieben. Deshalb kann ich am Donnerstag erst gegen fünfzehn Uhr im Büro sein.\n\nDamit die Schulung trotzdem stattfinden kann, möchte ich Ihnen einen Vorschlag machen: Herr Bellmann kennt das Programm sehr gut und könnte den ersten Teil übernehmen. Meine Unterlagen würde ich ihm schon am Dienstag geben und alles mit ihm besprechen. Den zweiten Teil am Nachmittag könnte ich dann selbst leiten.\n\nWären Sie damit einverstanden? Über eine kurze Antwort würde ich mich freuen.\n\nMit freundlichen Grüßen\n[Ihr Name]"
   },
   "P1": [
-   "Aufstehen?",
-   "Schule?",
-   "Lieblingsfach?",
-   "Deutsch lernen?"
+   [
+    "Etwas für die Gesundheit tun",
+    [
+     "Beschreiben Sie mehrere Möglichkeiten (zum Beispiel Sport, gesunde Ernährung, genug Schlaf).",
+     "Beschreiben Sie eine Möglichkeit genauer.",
+     "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+    ]
+   ],
+   [
+    "Hilfe bei leichten Krankheiten",
+    [
+     "Beschreiben Sie mehrere Möglichkeiten (zum Beispiel Arztbesuch, Apotheke, Hausmittel).",
+     "Beschreiben Sie eine Möglichkeit genauer.",
+     "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+    ]
+   ]
   ],
   "P2": {
-   "q": "Beschreiben Sie Ihren Tagesablauf.",
+   "q": "Sollte das Rauchen an allen öffentlichen Orten verboten werden?",
    "p": [
-    "Morgen?",
-    "Arbeit oder Schule?",
-    "Essen?",
-    "Abend?"
-   ]
-  },
-  "P3": {
-   "i": "Sie möchten am Samstag zusammen für die Prüfung lernen. Finden Sie einen Termin.",
-   "A": [
-    [
-     "9–11 Uhr",
-     "einkaufen"
-    ],
-    [
-     "13–14 Uhr",
-     "Mittagessen"
-    ],
-    [
-     "18–20 Uhr",
-     "Konzert"
-    ]
-   ],
-   "B": [
-    [
-     "10–13 Uhr",
-     "arbeiten"
-    ],
-    [
-     "14–16 Uhr",
-     "Fußballspiel"
-    ],
-    [
-     "19–21 Uhr",
-     "Freunde treffen"
-    ]
-   ],
-   "r": "Zum Beispiel um 16 Uhr: Dann haben beide Zeit bis 18 Uhr."
-  },
-  "M": {
-   "q": [
-    [
-     "Wann stehen Sie morgens auf?",
-     "Um halb sieben. Am Wochenende schlafe ich länger."
-    ],
-    [
-     "Wie lange sind Sie zur Schule gegangen?",
-     "Zwölf Jahre. Danach habe ich studiert."
-    ],
-    [
-     "Was war Ihr Lieblingsfach in der Schule?",
-     "Mein Lieblingsfach war Biologie."
-    ],
-    [
-     "Warum lernen Sie Deutsch?",
-     "Weil ich in Deutschland arbeiten möchte."
-    ]
-   ],
-   "t": "Mein Tag beginnt um sechs Uhr. Zuerst dusche ich mich, und dann ziehe ich mich an. Um halb sieben frühstücke ich mit meinen Eltern. Danach fahre ich mit der Straßenbahn zur Universität. Die Kurse dauern meistens bis 14 Uhr. In der Pause treffe ich mich mit Freunden in der Mensa. Am Nachmittag lerne ich zwei Stunden Deutsch, weil ich bald eine Prüfung habe. Am Abend essen wir zusammen, und ich helfe in der Küche. Wenn ich noch Zeit habe, sehe ich eine Serie. Um elf Uhr gehe ich ins Bett.",
-   "d": [
-    "Bald ist die Prüfung! Wollen wir am Samstag zusammen lernen? Zum Beispiel um 11 Uhr?",
-    "Tut mir leid, ich arbeite bis 13 Uhr. Geht es bei dir um 13 Uhr?",
-    "Nein, da esse ich zu Mittag. Aber um 14 Uhr habe ich Zeit.",
-    "Um 14 Uhr habe ich ein Fußballspiel. Es dauert bis 16 Uhr.",
-    "Bist du danach nicht zu müde?",
-    "Nein, nein! Ich dusche schnell, und um 16 Uhr fangen wir an.",
-    "Gut. Ich habe bis 18 Uhr Zeit, dann gehe ich ins Konzert.",
-    "Super. Dann lernen wir um 16 Uhr bei mir."
+    "Gesundheit der anderen Menschen",
+    "persönliche Freiheit",
+    "Kontrolle und Strafen",
+    "Situation in Ihrem Heimatland"
    ]
   }
  },
  {
   "n": 6,
-  "t": "Was uns glücklich macht",
-  "s": "Glück, Familie, Geschenke",
+  "t": "Lernen und studieren",
   "G": [
    [
-    "Lena wartet seit einer Stunde ___ ihren Freund.",
+    "An meiner Universität studiert auch ein ___ aus meinem Heimatdorf.",
     [
-     "auf",
-     "für",
-     "an",
-     "über"
+     "Bekannter",
+     "Bekannte",
+     "Bekannten",
+     "Bekanntes"
     ],
-    "warten auf + Akkusativ"
+    "Adjektiv als Nomen, Nominativ maskulin nach ein: ein Bekannter"
    ],
    [
-    "Ich denke oft ___ meine Kindheit.",
+    "Die Bibliothek ist für alle ___ kostenlos.",
     [
-     "an",
-     "auf",
-     "in",
-     "zu"
+     "Studierenden",
+     "Studierende",
+     "Studierender",
+     "Studierendem"
     ],
-    "denken an + Akkusativ"
+    "Nach alle hat das Partizip als Nomen die Endung -en: alle Studierenden"
    ],
    [
-    "Wir gratulieren dir herzlich ___ Geburtstag.",
+    "Der Professor sprach lange mit einer ___ über ihre Abschlussarbeit.",
     [
-     "zum",
-     "zu",
-     "für den",
-     "am"
+     "Studierenden",
+     "Studierende",
+     "Studierender",
+     "Studierendes"
     ],
-    "gratulieren zu + Dativ: zum Geburtstag"
+    "Dativ feminin nach einer: mit einer Studierenden"
    ],
    [
-    "Tim träumt ___ einem Haus am Meer.",
+    "Unsere Firma sucht zwei neue ___ für den Herbst.",
     [
-     "von",
-     "auf",
-     "für",
-     "über"
+     "Auszubildende",
+     "Auszubildenden",
+     "Auszubildender",
+     "Auszubildendem"
     ],
-    "träumen von + Dativ"
+    "Akkusativ Plural ohne Artikel: zwei neue Auszubildende"
    ],
    [
-    "Vielen Dank ___ das schöne Geschenk!",
+    "___ man durch die Prüfung fällt, darf man sie einmal wiederholen.",
     [
-     "für",
-     "über",
-     "um",
-     "an"
+     "Falls",
+     "Bei",
+     "Ob",
+     "Ohne"
     ],
-    "danken / Dank für + Akkusativ"
+    "falls leitet einen Nebensatz mit einer Bedingung ein."
    ],
    [
-    "Maria ist ___ ihrer neuen Arbeit sehr zufrieden.",
+    "___ du Hilfe, kannst du mich jederzeit anrufen.",
     [
-     "mit",
-     "für",
-     "auf",
-     "über"
+     "Brauchst",
+     "Wenn",
+     "Falls",
+     "Bei"
     ],
-    "zufrieden sein mit + Dativ"
+    "Bedingungssatz ohne wenn: Das Verb steht auf Position 1."
    ],
    [
-    "Ich brauche einen Koffer. Hast du ___?",
+    "___ Krankheit muss man dem Prüfungsamt ein Attest vorlegen.",
     [
-     "einen",
-     "ein",
-     "eins",
-     "einer"
+     "Bei",
+     "Wenn",
+     "Falls",
+     "Sofern"
     ],
-    "Unbestimmter Artikel ohne Nomen, Akkusativ maskulin: einen"
+    "bei + Dativ nennt eine Bedingung; danach steht ein Nomen."
    ],
    [
-    "Hier sind viele Hüte. ___ gefällt mir besonders gut.",
+    "___ Abitur kann man an dieser Hochschule nur in Ausnahmefällen studieren.",
     [
-     "Einer",
-     "Ein",
-     "Einen",
-     "Eins"
+     "Ohne",
+     "Wenn",
+     "Sofern",
+     "Sonst"
     ],
-    "Nominativ maskulin ohne Nomen: einer"
+    "ohne + Akkusativ: wenn man kein Abitur hat"
    ],
    [
-    "Möchtest du ein Stück Torte? – Nein danke, ich hatte schon ___.",
+    "Der Kurs findet statt, ___ sich mindestens acht Personen anmelden.",
     [
-     "eins",
-     "ein",
-     "einen",
-     "einer"
+     "sofern",
+     "bei",
+     "sonst",
+     "trotzdem"
     ],
-    "Neutral ohne Nomen: eins"
+    "sofern (= wenn) leitet einen Nebensatz ein."
    ],
    [
-    "Ich habe kein Auto, aber mein Bruder hat ___.",
+    "Ich komme heute zur Lerngruppe, ___, ich muss länger arbeiten.",
     [
-     "eins",
-     "ein",
-     "einen",
-     "eine"
+     "es sei denn",
+     "falls",
+     "sofern",
+     "außer wenn"
     ],
-    "das Auto: Akkusativ neutral ohne Nomen: eins"
+    "Nach es sei denn kann ein Hauptsatz folgen: ich muss …"
    ],
    [
-    "Sie ist glücklich, ___ sie eine große Familie hat.",
+    "Er hat ___ den Text gelesen noch die Aufgaben gelöst.",
     [
-     "weil",
-     "denn",
-     "deshalb",
-     "dass es"
+     "weder",
+     "nicht nur",
+     "entweder",
+     "sowohl"
     ],
-    "weil + Nebensatz: Verb am Ende"
+    "weder … noch: das eine nicht und das andere auch nicht"
    ],
    [
-    "Peter kommt nicht zur Hochzeit, weil er ___.",
+    "Das Studium ist zwar anstrengend, ___ es macht mir großen Spaß.",
     [
-     "arbeiten muss",
-     "muss arbeiten",
-     "arbeitet muss",
-     "müssen arbeiten"
+     "aber",
+     "sondern",
+     "noch",
+     "oder"
     ],
-    "Im weil-Satz steht das Modalverb am Ende."
+    "zwar … aber verbindet zwei gegensätzliche Aussagen."
    ],
    [
-    "Wir haben wenig Geld, weil wir ein Haus ___.",
+    "Sie spricht nicht nur Spanisch, ___ auch Arabisch.",
     [
-     "gekauft haben",
-     "haben gekauft",
-     "gekauft sind",
-     "kaufen haben"
+     "sondern",
+     "aber",
+     "als",
+     "noch"
     ],
-    "Perfekt im weil-Satz: Partizip + haben"
+    "nicht nur … sondern auch"
    ],
    [
-    "Ich schenke ___.",
+    "___ in den Ferien als auch am Wochenende ist der Lesesaal geöffnet.",
     [
-     "meiner Mutter eine Kette",
-     "eine Kette meiner Mutter zu",
-     "meine Mutter eine Kette",
-     "meiner Mutter einer Kette"
+     "Sowohl",
+     "Weder",
+     "Entweder",
+     "Zwar"
     ],
-    "Zuerst Dativ (Person), dann Akkusativ (Sache)"
+    "sowohl … als auch: beides"
    ],
    [
-    "Wir haben ___ gefeiert.",
+    "Einerseits möchte ich im Ausland studieren, ___ würde mir meine Familie fehlen.",
     [
-     "gestern im Garten",
-     "gestern in Garten",
-     "gestern in den Garten",
-     "gestern am dem Garten"
+     "andererseits",
+     "sondern",
+     "weder",
+     "sowohl"
     ],
-    "Wo? im Garten (Dativ). Die Zeit steht vor dem Ort."
+    "einerseits … andererseits nennt zwei Seiten einer Sache."
    ]
   ],
   "L1": {
-   "h": "Die Glücksbank",
-   "x": [
-    "Im Stadtpark von Jena steht eine gelbe Holzbank. Auf einem Schild liest man: „Setz dich, wenn du reden möchtest.“ Die Idee hatte die Rentnerin Gisela Ott. Nach dem Tod ihres Mannes war sie oft allein. „Ich habe manchmal zwei Tage mit niemandem gesprochen“, erzählt die 72-Jährige.",
-    "Im Urlaub in England sah sie eine Bank für Leute, die sich unterhalten wollen. Zu Hause schrieb sie einen Brief an die Stadt. Die Stadt fand die Idee gut, hatte aber kein Geld. Deshalb baute der Nachbar von Frau Ott die Bank selbst.",
-    "Seit April sitzt fast immer jemand dort. Studenten, junge Mütter und alte Leute sprechen über das Wetter, ihre Familie oder den letzten Urlaub. Zwei Personen haben sich auf der Bank sogar verliebt und wollen im nächsten Jahr heiraten. Frau Ott ist natürlich eingeladen. „Glück kostet nicht viel“, sagt sie."
+   "i": "Sie lesen in einem Forum, wie Menschen lernen.",
+   "P": [
+    [
+     "Emil",
+     "Mit siebenundsechzig habe ich mich an der Universität eingeschrieben, für Geschichte. Nach vierzig Jahren als Busfahrer wollte ich endlich wissen, was in all den Büchern steht. Die jungen Leute im Seminar waren zuerst höflich und etwas distanziert. Heute fragen sie mich, wie es früher wirklich war, und helfen mir mit dem Computer. Eine Prüfung muss ich nicht ablegen. Ich habe es trotzdem getan und wurde Zweitbester!"
+    ],
+    [
+     "Farida",
+     "Ich lerne am besten, wenn ich mich bewege. In der Schule hieß es immer, ich solle ruhig sitzen, und meine Noten waren entsprechend schlecht. Jetzt nehme ich den Stoff mit dem Handy auf und höre ihn beim Joggen. Vor der letzten Prüfung bin ich fast hundert Kilometer gelaufen. Meine Mitbewohnerin lacht darüber, aber ich habe bestanden und bin nebenbei richtig fit geworden."
+    ],
+    [
+     "Konrad",
+     "Nach drei Semestern Jura habe ich aufgehört. Es war der Wunsch meines Vaters, nicht meiner. Das Gespräch mit ihm war schrecklich, wir haben danach monatelang kaum miteinander geredet. Inzwischen mache ich eine Ausbildung zum Koch und stehe jeden Morgen gern auf. Letzte Woche saß mein Vater zum ersten Mal in unserem Restaurant. Er hat nichts gesagt, aber zweimal nachbestellt."
+    ],
+    [
+     "Leonie",
+     "Ich studiere Medizin und arbeite an drei Abenden in einer Bar, denn meine Eltern können mich nicht unterstützen. Dafür habe ich gelernt, jede freie Minute zu nutzen. Im Bus wiederhole ich Vokabeln, in der Pause lese ich. Was mir fehlt, ist Schlaf. Im nächsten Semester bekomme ich endlich ein Stipendium, um das ich mich dreimal beworben habe. Dann kann ich die Bar aufgeben."
+    ]
    ],
    "Q": [
     [
-     "Für wen ist die gelbe Bank?",
-     [
-      "Für Menschen, die sprechen möchten",
-      "Für alte Leute, die müde sind",
-      "Für Kinder, die spielen möchten"
-     ]
+     "Wer muss neben dem Studium Geld verdienen?",
+     3
     ],
     [
-     "Woher kam die Idee?",
-     [
-      "Aus einem anderen Land",
-      "Aus einem Buch",
-      "Von der Stadt"
-     ]
+     "Wer hat das Studium abgebrochen?",
+     2
     ],
     [
-     "Wer hat die Bank gemacht?",
-     [
-      "Ein Nachbar",
-      "Studenten",
-      "Der Mann von Frau Ott"
-     ]
+     "Wer lernt freiwillig, ohne einen Abschluss zu brauchen?",
+     0
     ],
     [
-     "Was steht im Text über die Bank?",
-     [
-      "Viele verschiedene Leute benutzen sie.",
-      "Am Anfang kam niemand.",
-      "Man muss etwas bezahlen."
-     ]
+     "Wer hat eine ungewöhnliche Lernmethode?",
+     1
     ],
     [
-     "Was passiert im nächsten Jahr?",
-     [
-      "Es gibt eine Hochzeit.",
-      "Es gibt eine zweite Bank.",
-      "Frau Ott zieht nach England."
-     ]
+     "Wer hat nach mehreren Versuchen Erfolg gehabt?",
+     3
+    ],
+    [
+     "Wer hatte wegen der Berufswahl Streit in der Familie?",
+     2
+    ],
+    [
+     "Wer profitiert vom Austausch mit jüngeren Menschen?",
+     0
+    ],
+    [
+     "Wer hatte früher Schwierigkeiten in der Schule?",
+     1
+    ],
+    [
+     "Wer hat sein Berufsleben schon hinter sich?",
+     0
     ]
    ]
   },
   "L2": {
-   "h": "Kaufhaus Sternberg",
-   "b": [
-    [
-     "4. Stock",
-     "Möbel, Lampen, Restaurant"
-    ],
-    [
-     "3. Stock",
-     "Spielzeug, Kinderkleidung, Sportartikel"
-    ],
-    [
-     "2. Stock",
-     "Herrenmode, Herrenschuhe, Koffer und Taschen"
-    ],
-    [
-     "1. Stock",
-     "Damenmode, Damenschuhe, Hochzeitskleider"
-    ],
-    [
-     "Erdgeschoss",
-     "Schmuck und Uhren, Parfüm, Schreibwaren, Geschenkservice"
-    ]
+   "h": "Die Schule ohne Noten",
+   "x": [
+    "An der Gesamtschule in Lindental gibt es seit fünf Jahren keine Zeugnisse mit Zahlen mehr. {1} Darin steht genau, was ein Kind schon kann und woran es noch arbeiten sollte.",
+    "Die Idee kam von einer Mathematiklehrerin. {2} Kaum hatten sie die Zahl gesehen, legten sie das Heft weg, ohne die Hinweise zu lesen.",
+    "Viele Eltern waren anfangs dagegen. {3} Bei den ersten Elternabenden wurde deshalb laut gestritten, und zwei Familien wechselten sogar die Schule.",
+    "Inzwischen hat sich die Lage beruhigt. {4} Wer etwas nicht verstanden hat, fragt heute eher nach, statt sich zu verstecken.",
+    "Ganz ohne Mühe geht es allerdings nicht. {5} Für eine einzige Klasse sitzen sie oft mehrere Wochenenden am Schreibtisch.",
+    "In der neunten Klasse kehren die Noten dann doch zurück. {6} Die Schüler haben in dieser Zeit aber gelernt, sich selbst einzuschätzen, und erschrecken nicht mehr so leicht."
    ],
-   "Q": [
-    [
-     "Ihre Schwester heiratet und braucht ein Kleid.",
-     "2. Stock",
-     "1. Stock",
-     1
-    ],
-    [
-     "Sie suchen eine Uhr für Ihre Mutter.",
-     "1. Stock",
-     "3. Stock",
-     2
-    ],
-    [
-     "Ihr Neffe wird vier Jahre alt, und Sie suchen ein Geschenk.",
-     "3. Stock",
-     "Erdgeschoss",
-     0
-    ],
-    [
-     "Sie verreisen und haben keinen Koffer.",
-     "4. Stock",
-     "2. Stock",
-     1
-    ],
-    [
-     "Sie möchten eine Glückwunschkarte kaufen.",
-     "1. Stock",
-     "2. Stock",
-     2
-    ]
+   "S": [
+    "Stattdessen bekommen die Schülerinnen und Schüler zweimal im Jahr einen langen Brief.",
+    "Ihr war aufgefallen, dass sich die Kinder nur für die Note am Ende der Arbeit interessierten.",
+    "Sie fürchteten, dass ihre Kinder ohne Druck nicht mehr lernen würden.",
+    "Untersuchungen zeigen, dass die Kinder hier weniger Angst vor Fehlern haben.",
+    "Die Lehrkräfte brauchen viel mehr Zeit für die Bewertung als früher.",
+    "Für eine Bewerbung um einen Ausbildungsplatz sind sie nämlich notwendig.",
+    "Daraufhin wurde der Mathematikunterricht vollständig gestrichen.",
+    "Deswegen beginnt der Unterricht dort erst um zehn Uhr."
    ]
   },
   "L3": {
-   "b": "Einladung zur Hochzeit",
+   "h": "Der Hörsaal im Bus",
    "x": [
-    "Liebe Franzi,",
-    "es gibt tolle Neuigkeiten: Markus und ich heiraten! Die Feier ist am 20. Juni in einem alten Bauernhaus bei Freiburg. Wir haben nur sechzig Gäste eingeladen, weil wir ein kleines Fest möchten. Natürlich musst du kommen!",
-    "Du brauchst kein Hotel, denn meine Tante hat ein Gästezimmer für dich. Sie wohnt gleich neben dem Bauernhaus. Bitte schenkt uns keine Teller oder Gläser, davon haben wir genug. Wir möchten im Herbst nach Island reisen und freuen uns, wenn ihr uns dabei helft.",
-    "Ich habe noch eine Bitte: Du kannst doch so schön fotografieren. Kannst du auf unserer Hochzeit Fotos machen? Ein Fotograf ist uns zu teuer. Ruf mich bitte am Wochenende an, unter der Woche arbeite ich im Moment bis spät.",
-    "Deine Isabel"
+    "Wenn der gelbe Bus auf den Dorfplatz von Niederau rollt, stehen schon zwanzig Leute bereit, einige mit Klappstuhl. Am Steuer sitzt Professorin Anke Wieland, 58, Physikerin. Einmal im Monat fährt sie mit ihren Studierenden in Orte, in denen es keine Hochschule, kein Kino und oft nicht einmal mehr einen Laden gibt. Dort hält sie Vorlesungen, kostenlos und für jeden.",
+    "Die Idee entstand auf einer Zugfahrt. Eine ältere Frau hatte Wieland gefragt, was sie beruflich mache. „Als ich es erklärt hatte, sagte sie: Schade, dass so etwas nie zu uns kommt“, erinnert sich die Professorin. Der Satz ließ sie nicht mehr los. Ein halbes Jahr später kaufte sie von ihrem eigenen Geld einen ausrangierten Schulbus. Die Universität beteiligte sich erst, als eine Zeitung darüber berichtet hatte.",
+    "Im Bus riecht es nach Kaffee und Lötzinn. Statt langer Formeln gibt es Versuche zum Anfassen. Warum fällt ein Kreisel nicht um? Wieso ist der Himmel blau? Die Studierenden müssen antworten, ohne Fachwörter zu benutzen. Das sei schwieriger als jede Prüfung, sagt die Studentin Paula Engel. „Erst wenn ich etwas einem Achtjährigen erklären kann, habe ich es selbst verstanden.“",
+    "Nicht alle Kollegen sind begeistert. Einer warf Wieland vor, die Wissenschaft zum Jahrmarkt zu machen. Sie nimmt das gelassen. Viele Menschen hätten das Vertrauen in die Forschung verloren, meint sie, weil sie nie mit Forschern gesprochen hätten. Bei ihr dürfe jeder widersprechen, und davon werde kräftig Gebrauch gemacht.",
+    "Besonders stolz ist sie auf einen Gast der ersten Stunde. Der Landwirt Jonas Beck kam zunächst nur, weil seine Tochter ihn mitgenommen hatte. Dann stellte er so viele Fragen, dass Wieland ihm ein Buch schenkte. Heute, mit 41 Jahren, studiert er neben der Arbeit Umwelttechnik.",
+    "Im nächsten Jahr soll ein zweiter Bus dazukommen, diesmal mit Themen aus der Medizin. Nur einen Fahrer sucht Wieland noch. Bisher hat sich niemand gefunden, der sowohl einen Busführerschein als auch Freude an langen Diskussionen hat."
    ],
    "Q": [
     [
-     "Isabel und Markus feiern",
+     "Für wen sind die Vorlesungen von Anke Wieland gedacht?",
      [
-      "mit wenigen Leuten.",
-      "in einem Hotel.",
-      "in einem Restaurant."
+      "Für alle Bewohner kleiner Orte",
+      "Für Kinder aus Dörfern ohne Schule",
+      "Für Studierende, die auf dem Land wohnen"
      ]
     ],
     [
-     "Franzi kann schlafen",
+     "Was brachte sie auf die Idee?",
      [
-      "bei Isabels Tante.",
-      "im Bauernhaus.",
-      "bei Isabel."
+      "Die Bemerkung einer Mitreisenden",
+      "Der Artikel einer Zeitung",
+      "Der Auftrag ihrer Universität"
      ]
     ],
     [
-     "Isabel und Markus wünschen sich",
+     "Was ist für die Studierenden besonders schwer?",
      [
-      "Geld für eine Reise.",
-      "neue Gläser.",
-      "ein Fotobuch."
+      "Alles mit einfachen Worten zu erklären",
+      "Die Versuche im Bus vorzubereiten",
+      "So viele Prüfungen zu bestehen"
      ]
     ],
     [
-     "Franzi soll",
+     "Wie reagiert Wieland auf Kritik?",
      [
-      "Fotos machen.",
-      "einen Fotografen suchen.",
-      "ein Zimmer buchen."
+      "Sie lässt sich davon nicht stören.",
+      "Sie ändert ihre Vorlesungen sofort.",
+      "Sie spricht nicht mehr mit den Kollegen."
      ]
     ],
     [
-     "Isabel hat Zeit zum Telefonieren",
+     "Was erfährt man über Jonas Beck?",
      [
-      "am Wochenende.",
-      "jeden Abend.",
-      "im Herbst."
+      "Er hat durch den Bus zu einem Studium gefunden.",
+      "Er hat seine Arbeit als Landwirt aufgegeben.",
+      "Er hat ein Buch über Umwelttechnik geschrieben."
+     ]
+    ],
+    [
+     "Was fehlt für den zweiten Bus noch?",
+     [
+      "Eine geeignete Person am Steuer",
+      "Das Geld für den Kauf",
+      "Ein passendes Thema"
      ]
     ]
    ]
   },
   "L4": {
-   "i": "Sechs Personen suchen im Internet nach Hilfe für Feste und Geschenke.",
-   "A": [
-    [
-     "www.blumen-sofort.de",
-     "Frische Blumen, noch heute bei Ihren Lieben zu Hause. Bestellen Sie bis 15 Uhr."
-    ],
-    [
-     "www.musik-fuer-feste.de",
-     "Unsere Band spielt auf Ihrer Hochzeit oder Party, von Jazz bis Pop."
-    ],
-    [
-     "www.gemeinsam-essen.de",
-     "Sie essen nicht gern allein? Lernen Sie bei einem Abendessen neue Leute kennen!"
-    ],
-    [
-     "www.geschenk-gutschein.de",
-     "Sie wissen nicht, was Sie schenken sollen? Gutscheine für Kino, Bücher und Restaurants."
-    ],
-    [
-     "www.kinder-party.de",
-     "Clown, Spiele und Kuchen: Wir organisieren den Geburtstag Ihres Kindes."
-    ],
-    [
-     "www.hochzeitskleid-second.de",
-     "Schöne Kleider aus zweiter Hand, günstig kaufen oder leihen."
-    ]
+   "i": "Eine Zeitschrift fragt: Sollte ein Studium für alle kostenlos sein?",
+   "T": [
+    "Ob jemand Ärztin wird, darf nicht davon abhängen, was die Eltern verdienen. Sobald eine Hochschule Geld verlangt, bleiben begabte junge Leute zu Hause. Deshalb kommt für mich nur ein freier Zugang infrage.",
+    "Ich bin Bäcker und musste meinen Meisterkurs selbst bezahlen, fast achttausend Euro. Warum soll ich mit meinen Steuern auch noch das Studium anderer finanzieren? Entweder ist jede Ausbildung gratis oder keine.",
+    "In Australien zahlt man die Gebühren erst zurück, wenn man gut verdient. Wer wenig bekommt, muss nichts zahlen. Das finde ich klug, denn am Anfang wird niemand abgeschreckt.",
+    "Was nichts kostet, wird nicht ernst genommen. In meinem Semester waren Leute eingeschrieben, die nur die billige Fahrkarte für Bus und Bahn wollten. Mit einer kleinen Gebühr würde sich mancher genauer überlegen, was er will.",
+    "Die Gebühren sind gar nicht das Hauptproblem. Ein Zimmer kostet in unserer Stadt sechshundert Euro, dazu kommen Bücher und Essen. Wer wirklich helfen will, muss Wohnheime bauen.",
+    "Gut ausgebildete Menschen sind der einzige Rohstoff, den wir haben. Jeder Euro, den der Staat in die Universitäten steckt, kommt später mehrfach zurück. Davon profitieren auch die, die nie studiert haben.",
+    "In der Mensa schmeckt es seit dem neuen Koch viel besser. Sogar die Professoren stehen jetzt in der Schlange. Nur die Portionen könnten etwas größer sein.",
+    "Meine Tochter lernt für das Abitur und schläft kaum noch. Früher war der Stoff meiner Meinung nach übersichtlicher. Die Lehrpläne müssten dringend gekürzt werden."
    ],
-   "Q": [
-    [
-     "Sven hat den Geburtstag seiner Mutter vergessen und möchte, dass sie noch heute ein Geschenk bekommt.",
-     0
-    ],
-    [
-     "Rosa ist neu in der Stadt und sucht Freunde.",
-     2
-    ],
-    [
-     "Kim heiratet bald, möchte aber nicht viel Geld für das Kleid ausgeben.",
-     5
-    ],
-    [
-     "Herr Horn sucht einen großen Raum für seine Feier.",
-     -1
-    ],
-    [
-     "Familie Beier plant ein Fest für ihren sechsjährigen Sohn.",
-     4
-    ]
+   "H": [
+    "Bildung darf keine Frage des Geldes sein",
+    "Ungerecht gegenüber Handwerkern",
+    "Erst verdienen, dann bezahlen",
+    "Ein Preis sorgt für mehr Ernst",
+    "Das Leben ist teurer als die Hochschule",
+    "Eine Investition, die sich für alle lohnt"
+   ]
+  },
+  "L5": {
+   "h": "Prüfungsordnung der Hochschule Rheintal",
+   "i": "Sie beginnen ein Studium und lesen die Prüfungsordnung.",
+   "H": [
+    "Rücktritt von einer Prüfung",
+    "Täuschungsversuche",
+    "Wiederholung von Prüfungen",
+    "Anmeldung zu Prüfungen",
+    "Bekanntgabe der Noten",
+    "Dauer des Studiums",
+    "Abschlussarbeit",
+    "Anerkennung von Leistungen"
+   ],
+   "P": [
+    "Kann eine Studierende oder ein Studierender an einem angemeldeten Termin nicht teilnehmen, ist dies dem Prüfungsamt unverzüglich mitzuteilen. Bei Krankheit ist spätestens nach drei Tagen ein ärztliches Attest einzureichen. Fehlt eine ausreichende Begründung, gilt der Versuch als nicht bestanden.",
+    "Während der Klausur dürfen nur die ausdrücklich erlaubten Hilfsmittel auf dem Tisch liegen. Werden Mobiltelefone oder fremde Aufzeichnungen benutzt, wird die Arbeit mit der Note 5 bewertet. In schweren Fällen kann der Ausschluss vom Studium erfolgen.",
+    "Wurde eine Klausur nicht bestanden, kann sie höchstens zweimal erneut abgelegt werden. Der nächste Versuch hat innerhalb eines Jahres zu erfolgen. Bestandene Klausuren können nicht noch einmal geschrieben werden, um die Note zu verbessern."
    ]
   },
   "H1": [
    {
     "D": [
      [
-      "K",
-      "Hallo Oma, hier ist Sophie. Herzlichen Glückwunsch zum Geburtstag! Ich kann heute leider nicht kommen, weil ich krank bin. Dein Geschenk bringe ich dir am Sonntag. Ich habe dich lieb!"
+      "E",
+      "Studienberatung, Lorenz, guten Tag."
+     ],
+     [
+      "T",
+      "Guten Tag, ich heiße Bakri. Ich interessiere mich für das Fach Maschinenbau und wollte fragen, ob ich vorher ein Praktikum machen muss."
+     ],
+     [
+      "E",
+      "Ja, acht Wochen in einem technischen Betrieb. Sechs davon sollten Sie vor dem ersten Semester schaffen, den Rest können Sie in den Ferien nachholen."
+     ],
+     [
+      "T",
+      "Und bis wann muss ich mich bewerben?"
+     ],
+     [
+      "E",
+      "Bis zum fünfzehnten Juli, ausschließlich über unsere Internetseite. Papierunterlagen schicken wir zurück."
      ]
     ],
-    "q": [
-     "Wann besucht Sophie ihre Oma?",
-     [
-      "Am Sonntag",
-      "Heute",
-      "Am Samstag"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "A",
-      "Liebe Kunden, suchen Sie noch ein Geschenk? Heute bekommen Sie im Erdgeschoss zwanzig Prozent Rabatt auf alle Parfüms. Und unser Geschenkservice im ersten Stock packt Ihre Geschenke kostenlos ein."
-     ]
+    "rf": [
+     "Herr Bakri muss das ganze Praktikum vor dem Studium machen.",
+     0
     ],
     "q": [
-     "Was ist kostenlos?",
+     "Wie soll sich Herr Bakri bewerben?",
      [
-      "Das Einpacken",
-      "Ein Parfüm",
-      "Eine Karte"
+      "Im Internet",
+      "Per Post",
+      "Persönlich in der Beratung"
      ]
     ]
    },
@@ -4384,31 +4550,35 @@ const DATA=[
     "D": [
      [
       "E",
-      "Hallo Nils, hier ist Karo. Wir wollten doch zusammen etwas für Emma kaufen. Ein Buch hat sie schon von Tom bekommen. Ich finde Konzertkarten gut. Ruf mich an, wenn du auch dreißig Euro bezahlen möchtest."
+      "Du siehst ja gut gelaunt aus, Ben. Hast du etwa deine Note bekommen?"
+     ],
+     [
+      "A",
+      "Ja, und zwar eine Eins! Dabei dachte ich nach der mündlichen Prüfung, ich sei durchgefallen. Der Professor hat keine Miene verzogen."
+     ],
+     [
+      "E",
+      "Siehst du, die ganze Aufregung war umsonst. Feierst du heute Abend?"
+     ],
+     [
+      "A",
+      "Eigentlich wollte ich schlafen, denn ich habe drei Wochen lang kaum ein Auge zugemacht. Aber am Samstag koche ich für alle, du kommst doch?"
+     ],
+     [
+      "E",
+      "Gern! Ich bringe den Nachtisch mit."
      ]
     ],
-    "q": [
-     "Was möchte Karo Emma schenken?",
-     [
-      "Karten für ein Konzert",
-      "Ein Buch",
-      "Geld"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "T",
-      "Und nun zu unserer Umfrage: Was macht die Deutschen glücklich? Auf Platz eins liegt die Gesundheit, auf Platz zwei die Familie. Erst auf Platz fünf kommt das Geld."
-     ]
+    "rf": [
+     "Ben hatte nach der Prüfung ein schlechtes Gefühl.",
+     1
     ],
     "q": [
-     "Was ist für die Deutschen am wichtigsten?",
+     "Was macht Ben heute Abend?",
      [
-      "Gesundheit",
-      "Familie",
-      "Geld"
+      "Er ruht sich aus.",
+      "Er kocht für Freunde.",
+      "Er feiert mit dem Professor."
      ]
     ]
    },
@@ -4416,764 +4586,804 @@ const DATA=[
     "D": [
      [
       "K",
-      "Hier ist das Restaurant Seeblick. Frau Marten, Ihre Hochzeitstorte ist bestellt. Wir haben aber noch eine Frage: Wie viele Gäste kommen zum Abendessen, fünfzig oder sechzig? Wir müssen das bis morgen wissen."
+      "Liebe Studierende, hier eine wichtige Durchsage der Universitätsbibliothek. Wegen eines technischen Fehlers schließen wir heute schon um achtzehn Uhr statt um Mitternacht. Bitte räumen Sie Ihre Arbeitsplätze und die Schließfächer bis spätestens viertel vor sechs. Bücher können Sie heute nur noch am Schalter im Erdgeschoss ausleihen, denn die Automaten funktionieren nicht. Rückgaben sind wie immer am Eingang möglich. Ab morgen früh um acht Uhr sind wir wieder normal für Sie da."
      ]
     ],
+    "rf": [
+     "Die Bibliothek ist morgen wieder wie gewohnt geöffnet.",
+     1
+    ],
     "q": [
-     "Was möchte das Restaurant wissen?",
+     "Wo kann man heute noch Bücher ausleihen?",
      [
-      "Die Zahl der Gäste",
-      "Den Tag der Hochzeit",
-      "Die Größe der Torte"
+      "Am Schalter im Erdgeschoss",
+      "An den Automaten",
+      "Am Eingang der Bibliothek"
+     ]
+    ]
+   },
+   {
+    "D": [
+     [
+      "T",
+      "Frau Sandner, Sie wollten wegen des Sprachkurses mit mir sprechen?"
+     ],
+     [
+      "K",
+      "Ja, die Gruppe ist mir ehrlich gesagt zu leicht. Ich habe die meisten Themen schon in der Schule gehabt."
+     ],
+     [
+      "T",
+      "Das ist mir auch aufgefallen. Sie könnten in die höhere Stufe wechseln, die trifft sich allerdings freitags."
+     ],
+     [
+      "K",
+      "Freitags arbeite ich leider bis abends. Gibt es keine andere Möglichkeit?"
+     ],
+     [
+      "T",
+      "Doch, ich könnte Ihnen zusätzliche Aufgaben geben, und Sie helfen im Kurs den Schwächeren. Dabei lernt man selbst am meisten."
+     ],
+     [
+      "K",
+      "Einverstanden, das probieren wir."
+     ]
+    ],
+    "rf": [
+     "Frau Sandner findet den Kurs zu schwierig.",
+     0
+    ],
+    "q": [
+     "Welche Lösung finden die beiden?",
+     [
+      "Sie bekommt zusätzliche Aufgaben.",
+      "Sie wechselt in die höhere Stufe.",
+      "Sie kommt nur noch am Freitag."
+     ]
+    ]
+   },
+   {
+    "D": [
+     [
+      "E",
+      "Hallo Marek, hier ist Svenja aus der Lerngruppe. Es geht um morgen. Bei mir zu Hause wird gerade das Bad renoviert, und bei dem Lärm können wir nicht arbeiten. Ich habe deshalb in der Bibliothek einen Gruppenraum reserviert, Nummer zwölf, von zehn bis vierzehn Uhr. Bring bitte das Statistikbuch mit, meins habe ich Tim geliehen. Kaffee dürfen wir dort leider nicht trinken, aber danach können wir ja in die Mensa gehen. Bis morgen!"
+     ]
+    ],
+    "rf": [
+     "Die Lerngruppe trifft sich morgen bei Svenja zu Hause.",
+     0
+    ],
+    "q": [
+     "Was soll Marek mitbringen?",
+     [
+      "Ein Buch",
+      "Kaffee für alle",
+      "Den Schlüssel für den Raum"
      ]
     ]
    }
   ],
   "H2": {
-   "i": "Sie hören ein Gespräch über Weihnachtsgeschenke. Was schenkt Frau Kern wem?",
-   "l": [
-    "Ehemann",
-    "Tochter",
-    "Sohn",
-    "Schwester",
-    "Nachbarin"
-   ],
-   "o": [
-    "Armbanduhr",
-    "Fahrrad",
-    "Computerspiel",
-    "Kochbuch",
-    "Theaterkarten",
-    "Schal",
-    "Blumen",
-    "Parfüm"
-   ],
+   "i": "Sie hören im Radio ein Interview mit einem Gedächtnistrainer.",
    "D": [
     [
-     "T",
-     "Hallo, Frau Kern! Haben Sie schon alle Geschenke?"
+     "K",
+     "Guten Tag, liebe Hörerinnen und Hörer. Mein Gast kann sich in fünf Minuten hundert Zahlen merken. Er heißt Valentin Krug und bringt anderen Menschen bei, wie man das macht. Herr Krug, hatten Sie schon als Kind ein besonderes Gedächtnis?"
+    ],
+    [
+     "A",
+     "Guten Tag! Nein, überhaupt nicht. Ich war in der Schule bekannt dafür, dass ich ständig etwas vergaß: Sportsachen, Hausaufgaben, einmal sogar meinen kleinen Bruder an der Bushaltestelle. In Latein bin ich fast sitzen geblieben, weil ich mir die Vokabeln nicht merken konnte."
     ],
     [
      "K",
-     "Fast alle. Mein Mann bekommt eine Uhr, seine alte ist kaputt."
+     "Und wie kam die Wende?"
     ],
     [
-     "T",
-     "Und die Kinder? Sicher ein Computerspiel?"
-    ],
-    [
-     "K",
-     "Nur mein Sohn. Meine Tochter wünscht sich schon lange ein rotes Fahrrad, und jetzt bekommt sie endlich eins."
-    ],
-    [
-     "T",
-     "Da freut sie sich bestimmt! Meine Schwester bekommt Parfüm."
+     "A",
+     "Mit neunzehn hatte ich einen Unfall und lag sechs Wochen im Krankenhaus. Mir war furchtbar langweilig. Mein Bettnachbar, ein pensionierter Zauberer, zeigte mir einen Trick, mit dem er sich ganze Kartenspiele merkte. Das hat mich nicht mehr losgelassen."
     ],
     [
      "K",
-     "Meine mag kein Parfüm. Aber sie kocht gern, deshalb schenke ich ihr ein Buch mit Rezepten aus Indien."
+     "Können Sie uns den Trick verraten?"
     ],
     [
-     "T",
-     "Schöne Idee."
+     "A",
+     "Gern, er ist über zweitausend Jahre alt. Man geht in Gedanken durch die eigene Wohnung und legt an jedem Ort etwas ab. Wenn Sie Milch, Brot und Batterien kaufen wollen, stellen Sie sich vor, dass Milch aus dem Briefkasten läuft, auf dem Sofa ein Brot schläft und die Badewanne voller Batterien ist. Je verrückter das Bild ist, desto besser bleibt es im Kopf."
     ],
     [
      "K",
-     "Und für meine Nachbarin habe ich Karten für das Theater. Sie hat im Sommer immer meine Blumen gegossen."
-    ]
-   ]
-  },
-  "H3": [
-   {
-    "D": [
-     [
-      "K",
-      "Wie viele Geschwister hast du, Tom?"
-     ],
-     [
-      "T",
-      "Einen Bruder und zwei Schwestern."
-     ],
-     [
-      "K",
-      "Ich habe leider keine. Wart ihr zu Hause immer sechs am Tisch?"
-     ],
-     [
-      "T",
-      "Ja, und manchmal noch Oma!"
-     ]
-    ],
-    "q": [
-     "Wie viele Geschwister hat Tom?",
-     [
-      "Drei",
-      "Zwei",
-      "Keine"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "E",
-      "Kann ich Ihnen helfen?"
-     ],
-     [
-      "A",
-      "Ja, ich suche einen Pullover für meine Frau. In Blau."
-     ],
-     [
-      "E",
-      "Diesen hier haben wir in Rot und Grün. Blau ist leider ausverkauft."
-     ],
-     [
-      "A",
-      "Dann nehme ich den grünen."
-     ]
-    ],
-    "q": [
-     "Welche Farbe kauft der Mann?",
-     [
-      "Grün",
-      "Blau",
-      "Rot"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "K",
-      "Was kostet diese Kette?"
-     ],
-     [
-      "T",
-      "Sie hat achtzig Euro gekostet, jetzt kostet sie sechzig."
-     ],
-     [
-      "K",
-      "Und die kleine?"
-     ],
-     [
-      "T",
-      "Vierzig."
-     ],
-     [
-      "K",
-      "Ich nehme die große."
-     ]
-    ],
-    "q": [
-     "Wie viel bezahlt die Frau?",
-     [
-      "60 Euro",
-      "80 Euro",
-      "40 Euro"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "A",
-      "Warst du gestern auf Lauras Party?"
-     ],
-     [
-      "E",
-      "Ja, die Musik war super, aber das Essen war nicht gut. Und getroffen habe ich auch niemanden, den ich kenne."
-     ]
-    ],
-    "q": [
-     "Was hat der Frau gefallen?",
-     [
-      "Die Musik",
-      "Das Essen",
-      "Die Gäste"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "K",
-      "Wo habt ihr euch eigentlich kennengelernt? Im Urlaub?"
-     ],
-     [
-      "T",
-      "Nein, das denken alle! Wir haben im selben Haus gewohnt. Ich habe sie im Aufzug getroffen."
-     ]
-    ],
-    "q": [
-     "Wo hat der Mann seine Frau kennengelernt?",
-     [
-      "Im Haus",
-      "Im Urlaub",
-      "Bei der Arbeit"
-     ]
-    ]
-   }
-  ],
-  "H4": {
-   "i": "Sie hören im Radio ein Interview mit Oskar Lindner. Er ist seit 50 Jahren verheiratet.",
-   "D": [
-    [
-     "E",
-     "Herr Lindner, Sie sind seit fünfzig Jahren verheiratet. Wie haben Sie Ihre Frau kennengelernt?"
+     "Wer besucht Ihre Kurse? Vor allem Studierende?"
     ],
     [
-     "T",
-     "In einem Tanzkurs. Ich konnte überhaupt nicht tanzen und bin ihr immer auf die Füße getreten."
+     "A",
+     "Früher ja. Seit einigen Jahren kommen immer mehr Berufstätige, die sich Namen besser merken wollen. Einen Kunden nach einem Jahr mit Namen zu begrüßen, das macht Eindruck."
     ],
     [
-     "E",
-     "Und trotzdem hat sie Sie geheiratet!"
+     "K",
+     "Im Handy steht doch alles. Wozu soll ich mir noch etwas merken?"
     ],
     [
-     "T",
-     "Ja, schon nach sechs Monaten. Ihre Eltern fanden das viel zu schnell."
+     "A",
+     "Das werde ich in jedem Kurs gefragt. Natürlich muss niemand mehr Telefonnummern auswendig lernen. Aber gute Ideen entstehen, wenn wir Dinge verbinden, die schon in unserem Kopf sind. Wer nichts im Kopf hat, der kann auch nichts verbinden."
     ],
     [
-     "E",
-     "Streiten Sie sich manchmal?"
+     "K",
+     "Was machen die meisten Menschen beim Lernen falsch?"
     ],
     [
-     "T",
-     "Natürlich! Aber wir gehen nie schlafen, wenn wir böse sind. Das ist unsere wichtigste Regel."
+     "A",
+     "Sie lesen denselben Text fünfmal. Das fühlt sich gut an, bringt aber wenig. Klappen Sie das Buch zu und erzählen Sie laut, was darin stand. Das ist anstrengend, und genau deshalb wirkt es."
     ],
     [
-     "E",
-     "Machen Sie alles zusammen?"
+     "K",
+     "Vergessen Sie selbst denn nie etwas?"
     ],
     [
-     "T",
-     "Nein, das ist nicht gut. Meine Frau singt in einem Chor, und ich spiele am Dienstag Schach mit Freunden."
+     "A",
+     "Doch, ständig! Heute Morgen habe ich meinen Regenschirm im Zug liegen lassen. Mein Gedächtnis ist nur so gut wie meine Aufmerksamkeit, und ich habe eben an unser Gespräch gedacht."
     ],
     [
-     "E",
-     "Wie haben Sie die fünfzig Jahre gefeiert?"
-    ],
-    [
-     "T",
-     "Mit unseren vier Kindern und neun Enkeln. Und natürlich haben wir getanzt. Heute kann ich es!"
+     "K",
+     "Das nehme ich als Kompliment. Vielen Dank, Herr Krug!"
     ]
    ],
    "Q": [
     [
-     "Herr Lindner hat seine Frau beim Tanzen kennengelernt.",
+     "Wie war Herr Krug als Schüler?",
+     [
+      "Er war sehr vergesslich.",
+      "Er war in Latein der Beste.",
+      "Er war oft allein."
+     ]
+    ],
+    [
+     "Wer hat ihm die Methode gezeigt?",
+     [
+      "Ein anderer Patient",
+      "Ein Arzt im Krankenhaus",
+      "Sein kleiner Bruder"
+     ]
+    ],
+    [
+     "Was ist bei der Methode wichtig?",
+     [
+      "Man stellt sich ungewöhnliche Bilder vor.",
+      "Man geht dabei in der Wohnung herum.",
+      "Man schreibt alles auf eine Liste."
+     ]
+    ],
+    [
+     "Wer kommt heute häufiger in seine Kurse?",
+     [
+      "Menschen, die im Beruf stehen",
+      "Studierende vor den Prüfungen",
+      "Rentner, die viel vergessen"
+     ]
+    ],
+    [
+     "Warum braucht man nach seiner Meinung trotz Handy ein gutes Gedächtnis?",
+     [
+      "Weil dadurch neue Ideen entstehen",
+      "Weil man Telefonnummern wissen muss",
+      "Weil Geräte oft kaputtgehen"
+     ]
+    ],
+    [
+     "Was rät er zum Lernen?",
+     [
+      "Den Inhalt mit eigenen Worten wiederzugeben",
+      "Einen Text mehrmals gründlich zu lesen",
+      "Nur kurze und einfache Texte zu benutzen"
+     ]
+    ]
+   ]
+  },
+  "H3": {
+   "i": "Sie hören im Radio ein Gespräch zum Thema „Hausaufgaben: notwendig oder überflüssig?“.",
+   "s": [
+    "Moderator",
+    "Frau Yildiz, Schulleiterin",
+    "Herr Kampmann, Vater"
+   ],
+   "D": [
+    [
+     "A",
+     "Millionen Kinder sitzen jeden Nachmittag über ihren Heften. Muss das sein? Im Studio begrüße ich Frau Yildiz, die eine Grundschule leitet, und Herrn Kampmann, Vater von drei Kindern. Ich habe meine Hausaufgaben früher meistens im Bus abgeschrieben, das muss ich gestehen. Frau Yildiz, an Ihrer Schule gibt es keine mehr. Warum?"
+    ],
+    [
+     "E",
+     "Weil sie ungerecht sind. Manche Kinder haben Eltern, die ihnen helfen, andere sind nachmittags allein. Die Hausaufgabe misst dann nicht das Kind, sondern die Familie."
+    ],
+    [
+     "T",
+     "Das mag sein. Aber ohne Hausaufgaben erfahre ich überhaupt nicht mehr, was meine Kinder lernen. Wenn ich frage, höre ich nur: nichts Besonderes."
+    ],
+    [
+     "E",
+     "Dafür haben wir eine andere Lösung gefunden. Jeden Freitag bringen die Kinder eine Mappe mit ihren Arbeiten nach Hause. Die dürfen Sie gern in Ruhe anschauen."
+    ],
+    [
+     "A",
+     "Aber muss man nicht auch lernen, allein zu arbeiten? Später im Studium sagt einem ja niemand, was man tun soll."
+    ],
+    [
+     "T",
+     "Genau das ist mein Punkt. Mein Ältester ist aufs Gymnasium gewechselt und war völlig überfordert, weil er es nicht gewohnt war, selbst zu planen."
+    ],
+    [
+     "E",
+     "Selbstständigkeit üben wir auch, nur eben vormittags. Es gibt jeden Tag eine Stunde, in der die Kinder ihre Aufgaben selbst wählen. Eine Lehrerin ist dabei und kann helfen."
+    ],
+    [
+     "T",
+     "Das klingt gut, ich gebe es zu. Und unsere Abende sind tatsächlich friedlicher geworden. Früher gab es bei uns jeden zweiten Tag Tränen wegen Mathematik."
+    ],
+    [
+     "A",
+     "Dann sehe ich hier ja fast einen Konsens! Herr Kampmann, was wünschen Sie sich noch?"
+    ],
+    [
+     "T",
+     "Dass die Kinder wenigstens zu Hause lesen. Zehn Minuten am Abend, das sollte Pflicht sein."
+    ],
+    [
+     "E",
+     "Lesen ja, Pflicht nein. Sobald etwas Pflicht ist, verliert es seinen Zauber. Lesen Sie Ihren Kindern lieber vor, das wirkt am besten."
+    ],
+    [
+     "A",
+     "Mit diesem Tipp verabschiede ich mich. Vielen Dank für Ihren Besuch!"
+    ]
+   ],
+   "Q": [
+    [
+     "Hausaufgaben benachteiligen einen Teil der Kinder.",
      1
     ],
     [
-     "Ihre Eltern fanden die schnelle Hochzeit gut.",
+     "Als Schüler war ich nicht immer ehrlich.",
      0
     ],
     [
-     "Das Paar streitet nie.",
-     0
+     "Ich möchte wissen, was im Unterricht passiert.",
+     2
     ],
     [
-     "Beide haben auch eigene Hobbys.",
+     "Eigene Entscheidungen üben die Kinder am Vormittag.",
      1
     ],
     [
-     "Herr Lindner kann heute tanzen.",
+     "Ohne Hausaufgaben gibt es in der Familie weniger Streit.",
+     2
+    ],
+    [
+     "Zwang nimmt die Freude am Lesen.",
      1
+    ]
+   ]
+  },
+  "H4": {
+   "i": "Sie hören einen Vortrag zum Thema „Fremdsprachen lernen als Erwachsener“.",
+   "D": [
+    [
+     "E",
+     "Guten Abend, meine Damen und Herren! Ich freue mich, dass der Saal so voll ist. Mein Name ist Ursula Bittner. Ich habe Sprachwissenschaft studiert, fünfzehn Jahre als Dolmetscherin gearbeitet und leite seit dem Frühjahr das Sprachenzentrum dieser Stadt. Heute möchte ich Ihnen Mut machen, noch einmal eine neue Sprache zu lernen."
+    ],
+    [
+     "E",
+     "Fast jeder glaubt, dass Kinder Sprachen viel schneller lernen. Das stimmt so nicht. Bei der Aussprache sind Kinder im Vorteil. Regeln und Wörter lernen Erwachsene in derselben Zeit aber sogar schneller, denn sie wissen schon, wie Sprache funktioniert. Kinder haben einfach mehr Zeit und weniger Angst."
+    ],
+    [
+     "E",
+     "Und damit bin ich beim größten Hindernis: der Angst vor Fehlern. Ich habe Teilnehmer erlebt, die nach drei Jahren Unterricht noch nie im Ausland ein Brot gekauft haben. Sie wollten erst perfekt sein. Wer auf die Perfektion wartet, wird nie sprechen."
+    ],
+    [
+     "E",
+     "Wie viel muss man lernen? Lieber jeden Tag eine Viertelstunde als am Samstag zwei Stunden. Unser Gehirn braucht Pausen, um Neues zu speichern. Verbinden Sie das Lernen mit etwas, das Sie ohnehin tun. Ich selbst habe Italienisch beim Bügeln gelernt. Seitdem denke ich bei jedem Hemd an unregelmäßige Verben."
+    ],
+    [
+     "E",
+     "Oft werde ich gefragt, ob Lernprogramme auf dem Handy einen Kurs ersetzen. Für Wörter sind sie wunderbar. Aber ein Programm merkt nicht, wenn Sie traurig sind, und es lacht nicht über Ihre Witze. Sprache ist Begegnung. Suchen Sie sich also echte Gesprächspartner."
+    ],
+    [
+     "E",
+     "Ein Wort zum Alter: In meinem Arabischkurs sitzt eine Dame von einundachtzig Jahren. Sie hat angefangen, weil ihr neuer Nachbar aus Syrien kommt. Inzwischen trinken die beiden jeden Mittwoch zusammen Tee. Sie braucht etwas länger als die anderen, aber sie hat noch keine einzige Stunde versäumt."
+    ],
+    [
+     "E",
+     "Und bitte vergleichen Sie sich nicht mit anderen. Es wird immer jemanden geben, der schneller ist. Vergleichen Sie sich mit sich selbst vor einem halben Jahr. Nehmen Sie heute einen kurzen Text auf und hören Sie ihn sich im Sommer wieder an. Sie werden lachen und stolz sein."
+    ],
+    [
+     "E",
+     "Zum Schluss noch etwas Praktisches. Nächste Woche können Sie bei uns kostenlos an Probestunden in neun Sprachen teilnehmen. Eine Anmeldung ist nicht nötig, kommen Sie einfach vorbei. Das Programm finden Sie auf Ihren Stühlen. Vielen Dank fürs Zuhören!"
+    ]
+   ],
+   "Q": [
+    [
+     "Seit wann leitet Frau Bittner das Sprachenzentrum?",
+     [
+      "Seit dem Frühjahr",
+      "Seit fünfzehn Jahren",
+      "Seit ihrem Studium"
+     ]
+    ],
+    [
+     "Worin sind Kinder nach ihrer Meinung besser?",
+     [
+      "In der Aussprache",
+      "Beim Verstehen von Regeln",
+      "Beim Lernen neuer Wörter"
+     ]
+    ],
+    [
+     "Was ist das größte Problem vieler Erwachsener?",
+     [
+      "Sie wollen keine Fehler machen.",
+      "Sie reisen zu selten ins Ausland.",
+      "Sie besuchen zu wenig Unterricht."
+     ]
+    ],
+    [
+     "Wie sollte man am besten lernen?",
+     [
+      "Täglich eine kurze Zeit",
+      "Zwei Stunden am Wochenende",
+      "Nur dann, wenn man Lust hat"
+     ]
+    ],
+    [
+     "Was sagt sie über Lernprogramme?",
+     [
+      "Sie eignen sich gut für den Wortschatz.",
+      "Sie sind besser als ein teurer Kurs.",
+      "Sie helfen gegen die Angst vor Gesprächen."
+     ]
+    ],
+    [
+     "Warum lernt die alte Dame Arabisch?",
+     [
+      "Wegen eines Nachbarn",
+      "Wegen einer Reise nach Syrien",
+      "Wegen ihrer Enkelkinder"
+     ]
+    ],
+    [
+     "Mit wem soll man sich vergleichen?",
+     [
+      "Mit dem eigenen früheren Können",
+      "Mit den schnellsten Teilnehmern",
+      "Mit Menschen im gleichen Alter"
+     ]
+    ],
+    [
+     "Was kann man nächste Woche machen?",
+     [
+      "Ohne Anmeldung Sprachen ausprobieren",
+      "Einen Kurs zum halben Preis buchen",
+      "Das Programm am Eingang abholen"
+     ]
     ]
    ]
   },
   "S1": {
-   "i": "Ihre Freundin Carla hat eine Prüfung bestanden. Schreiben Sie ihr eine SMS.",
+   "t": "Lernen im Internet",
+   "i": "Sie schreiben einen Forumsbeitrag zum Thema „Digitaler Unterricht statt Klassenzimmer“.",
    "p": [
-    "Gratulieren Sie ihr.",
-    "Schreiben Sie, warum Sie sich freuen.",
-    "Schlagen Sie vor, zusammen zu feiern."
+    "Äußern Sie Ihre Meinung zum Lernen im Internet.",
+    "Nennen Sie Gründe, warum viele Menschen lieber zu Hause lernen.",
+    "Nennen Sie andere Möglichkeiten, etwas Neues zu lernen.",
+    "Nennen Sie Vorteile dieser Möglichkeiten."
    ],
-   "m": "Liebe Carla, herzlichen Glückwunsch zur Prüfung! Ich freue mich sehr, weil du so viel gelernt hast. Wollen wir am Samstag zusammen feiern? Ich lade dich zum Essen ein! …"
+   "m": "Immer mehr Kurse finden heute im Internet statt. Ich sehe diese Entwicklung grundsätzlich positiv, obwohl sie auch Schwächen hat.\n\nViele Menschen lernen lieber zu Hause, weil sie sich ihre Zeit frei einteilen können. Wer auf dem Land wohnt oder kleine Kinder hat, spart sich außerdem den weiten Weg. Nicht zuletzt sind digitale Kurse oft billiger als Unterricht in einer Schule.\n\nEs gibt jedoch auch andere Möglichkeiten. Man kann zum Beispiel einen Kurs an der Volkshochschule besuchen, eine Lerngruppe gründen oder sich mit einem Partner treffen, der die Sprache spricht.\n\nDer größte Vorteil ist der persönliche Kontakt. In einer Gruppe motiviert man sich gegenseitig, und falls man etwas nicht versteht, kann man sofort nachfragen. Zudem entstehen dabei nicht selten Freundschaften.\n\nMeiner Ansicht nach sollte man beide Formen verbinden: Einerseits kann man Wörter und Regeln gut allein am Computer üben, andererseits braucht man für das Sprechen echte Menschen. So lernt man nicht nur schneller, sondern auch mit mehr Freude."
   },
   "S2": {
-   "i": "Ihr Kollege, Herr Stein, hat Sie zu seiner Hochzeit am 5. Juli eingeladen. Schreiben Sie ihm eine E-Mail.",
+   "i": "Sie besuchen an der Universität ein Seminar. Nächste Woche sollen Sie ein Referat halten, aber Ihr Computer ist kaputtgegangen und Sie haben einen Teil Ihrer Arbeit verloren. Schreiben Sie eine Nachricht an Ihre Dozentin, Frau Professor Albrecht.",
    "p": [
-    "Bedanken Sie sich und gratulieren Sie.",
-    "Schreiben Sie, dass Sie kommen, und mit wem.",
-    "Fragen Sie, welches Geschenk er sich wünscht."
+    "Zeigen Sie Verständnis dafür, dass Termine im Seminar wichtig sind.",
+    "Beschreiben Sie Ihre Situation.",
+    "Machen Sie einen Vorschlag für eine Lösung.",
+    "Bitten Sie um eine Antwort."
    ],
-   "m": "Lieber Herr Stein,\nvielen Dank für die Einladung und herzlichen Glückwunsch! Ich komme sehr gern zu Ihrer Hochzeit. Darf ich meine Frau mitbringen? Wir möchten Ihnen gern etwas schenken. Was wünschen Sie sich?\nViele Grüße\n…"
+   "m": "Sehr geehrte Frau Professor Albrecht,\n\nam kommenden Dienstag soll ich in Ihrem Seminar mein Referat halten. Mir ist bewusst, dass der Plan für das Semester feststeht und Änderungen für alle unangenehm sind.\n\nLeider ist gestern mein Computer kaputtgegangen. Dabei habe ich ungefähr die Hälfte meiner Präsentation verloren, weil ich die letzten Seiten noch nicht gespeichert hatte. Bis Dienstag kann ich den Teil nicht in guter Qualität neu schreiben.\n\nIch habe deshalb mit Herrn Dorn gesprochen, der sein Referat eine Woche später halten soll. Er ist schon fertig und wäre bereit, mit mir zu tauschen. Falls das nicht möglich ist, könnte ich am Dienstag auch nur den ersten Teil vorstellen und den Rest schriftlich nachreichen.\n\nWelche Lösung wäre Ihnen lieber? Für eine kurze Antwort wäre ich Ihnen sehr dankbar.\n\nMit freundlichen Grüßen\n[Ihr Name]"
   },
   "P1": [
-   "Geschwister?",
-   "Geburtstag?",
-   "Geschenk?",
-   "Glücklich?"
+   [
+    "Eine Fremdsprache lernen",
+    [
+     "Beschreiben Sie mehrere Möglichkeiten (zum Beispiel Sprachkurs, Aufenthalt im Ausland, Lernen im Internet).",
+     "Beschreiben Sie eine Möglichkeit genauer.",
+     "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+    ]
+   ],
+   [
+    "Lernen im Erwachsenenalter",
+    [
+     "Beschreiben Sie mehrere Möglichkeiten (zum Beispiel Abendkurs, Studium, Lernen im Beruf).",
+     "Beschreiben Sie eine Möglichkeit genauer.",
+     "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+    ]
+   ]
   ],
   "P2": {
-   "q": "Erzählen Sie von einem Familienfest.",
+   "q": "Sollten Noten in der Schule abgeschafft werden?",
    "p": [
-    "Welches Fest?",
-    "Wo?",
-    "Mit wem?",
-    "Essen und Geschenke?"
-   ]
-  },
-  "P3": {
-   "i": "Sie möchten am Samstag zusammen ein Geschenk für eine Freundin kaufen. Finden Sie einen Termin.",
-   "A": [
-    [
-     "9–10 Uhr",
-     "Sport"
-    ],
-    [
-     "11–13 Uhr",
-     "Besuch bei den Großeltern"
-    ],
-    [
-     "15–18 Uhr",
-     "Hochzeit von Kollegen"
-    ]
-   ],
-   "B": [
-    [
-     "8–11 Uhr",
-     "arbeiten"
-    ],
-    [
-     "12–13 Uhr",
-     "Friseur"
-    ],
-    [
-     "16–17 Uhr",
-     "Auto abholen"
-    ]
-   ],
-   "r": "Zum Beispiel um 13 Uhr: Dann haben beide Zeit bis 15 Uhr."
-  },
-  "M": {
-   "q": [
-    [
-     "Wie viele Geschwister haben Sie?",
-     "Ich habe zwei Schwestern und einen Bruder."
-    ],
-    [
-     "Wann haben Sie Geburtstag?",
-     "Ich habe am 12. Mai Geburtstag."
-    ],
-    [
-     "Welches Geschenk hat Ihnen besonders gefallen?",
-     "Mein Vater hat mir eine Uhr geschenkt. Sie gefällt mir sehr."
-    ],
-    [
-     "Was macht Sie glücklich?",
-     "Ich bin glücklich, wenn meine Familie zusammen ist."
-    ]
-   ],
-   "t": "Ich möchte von der Hochzeit meiner Schwester erzählen. Sie hat im letzten Sommer geheiratet. Wir haben in einem großen Garten gefeiert, weil wir viele Gäste hatten. Meine ganze Familie war da, auch meine Tanten und Onkel aus anderen Städten. Es gab viel zu essen: Fleisch, Reis, Salate und natürlich eine große Torte. Ich habe meiner Schwester eine Kette geschenkt. Sie hat sich sehr darüber gefreut. Wir haben bis zwei Uhr nachts getanzt. Ich denke oft an diesen Abend, weil alle so glücklich waren.",
-   "d": [
-    "Wir brauchen noch ein Geschenk für Emma. Können wir es am Samstag kaufen?",
-    "Ja, gern. Hast du um 11 Uhr Zeit?",
-    "Nein, da besuche ich meine Großeltern. Ich bleibe bis 13 Uhr dort.",
-    "Um 12 Uhr bin ich beim Friseur, aber um 13 Uhr bin ich fertig.",
-    "Dann treffen wir uns um 13 Uhr. Was sollen wir ihr schenken?",
-    "Vielleicht ein Buch? Oder hat sie schon zu viele?",
-    "Ich glaube, dass sie gern ins Theater geht. Wir könnten ihr Karten kaufen.",
-    "Gute Idee! Dann bis Samstag um 13 Uhr vor dem Kaufhaus."
+    "Motivation der Schülerinnen und Schüler",
+    "Druck und Angst",
+    "Vergleich von Leistungen",
+    "Situation in Ihrem Heimatland"
    ]
   }
  },
  {
   "n": 7,
-  "t": "Sprachen und Reisen",
-  "s": "Sprachen lernen, Urlaub, Verkehr",
+  "t": "Unterwegs",
   "G": [
    [
-    "Du sprichst zu wenig. Du ___ jeden Tag mit Deutschen sprechen.",
+    "Haben Sie sich die Adresse dieses ___ notiert?",
     [
-     "solltest",
-     "sollst du",
-     "solltet",
-     "sollte"
+     "Touristen",
+     "Tourist",
+     "Tourists",
+     "Touristens"
     ],
-    "Empfehlung: du solltest"
+    "n-Deklination: der Tourist, des Touristen"
    ],
    [
-    "Wenn Sie Wörter lernen, ___ Sie Karten schreiben.",
+    "Ich habe den ___ gegenüber gefragt, ob der Platz noch frei ist.",
     [
-     "sollten",
-     "solltest",
-     "sollen zu",
-     "solltet"
+     "Herrn",
+     "Herr",
+     "Herren",
+     "Herrs"
     ],
-    "Empfehlung formell: Sie sollten"
+    "n-Deklination: der Herr, den Herrn; Plural: die Herren"
    ],
    [
-    "Wir haben ein ___ Hotel am Strand gefunden.",
+    "Der Reiseleiter half einem ___, den schweren Koffer zu tragen.",
     [
-     "kleines",
-     "kleine",
-     "kleiner",
-     "kleinen"
+     "Kunden",
+     "Kunde",
+     "Kundem",
+     "Kundes"
     ],
-    "ein (neutral, Akkusativ): -es"
+    "n-Deklination im Dativ: der Kunde, einem Kunden"
    ],
    [
-    "In Spanien habe ich einen ___ Sprachkurs besucht.",
+    "Die Schreibweise des ___ auf der Fahrkarte ist leider falsch.",
     [
-     "guten",
-     "guter",
-     "gutes",
-     "gute"
+     "Namens",
+     "Name",
+     "Names",
+     "Namen"
     ],
-    "einen (maskulin, Akkusativ): -en"
+    "der Name hat im Genitiv die Endung -ns: des Namens"
    ],
    [
-    "Sie fährt mit ihrem ___ Auto nach Italien.",
+    "Der gerade ___ Zug fährt heute weiter nach Wien.",
     [
-     "alten",
-     "altem",
-     "altes",
-     "alte"
+     "einfahrende",
+     "einfahrend",
+     "eingefahren",
+     "einfahrenden"
     ],
-    "Dativ nach ihrem: -en"
+    "Partizip I als Adjektiv, Nominativ maskulin nach der: -e"
    ],
    [
-    "Das ist eine ___ Insel mit vielen Bergen.",
+    "Die im letzten Jahr ___ Brücke ist schon wieder gesperrt.",
     [
-     "schöne",
-     "schönen",
-     "schöner",
-     "schönes"
+     "gebaute",
+     "bauende",
+     "gebauten",
+     "gebaut"
     ],
-    "eine (feminin, Nominativ): -e"
+    "Partizip II mit passiver Bedeutung: die Brücke, die gebaut wurde"
    ],
    [
-    "Im Winter fahren wir ___ Schweiz.",
+    "Wegen der ___ Straße mussten wir einen Umweg fahren.",
     [
-     "in die",
-     "nach",
-     "in der",
-     "nach der"
+     "gesperrten",
+     "sperrenden",
+     "gesperrte",
+     "gesperrter"
     ],
-    "die Schweiz hat einen Artikel. Wohin? in die Schweiz"
+    "Partizip II als Adjektiv, Genitiv feminin nach der: -en"
    ],
    [
-    "Mein Onkel wohnt seit zehn Jahren ___ USA.",
+    "Die soeben ___ Passagiere warten auf ihr Gepäck.",
     [
-     "in den",
-     "in die",
-     "nach",
-     "in"
+     "gelandeten",
+     "landeten",
+     "gelandete",
+     "gelandet"
     ],
-    "die USA (Plural). Wo? in den USA"
+    "Partizip II von landen als Adjektiv, Nominativ Plural nach die: -en"
    ],
    [
-    "Letztes Jahr waren wir ___ Türkei.",
+    "Hinter mir im Flugzeug saß ein laut ___ Kind.",
     [
-     "in der",
-     "in die",
-     "nach",
-     "in"
+     "weinendes",
+     "weinende",
+     "geweintes",
+     "weinenden"
     ],
-    "die Türkei. Wo? in der Türkei (Dativ)"
+    "Partizip I: ein Kind, das weint; Nominativ neutral nach ein: -es"
    ],
    [
-    "Im Juli fahre ich mit Freunden ___ Meer.",
+    "Unser Hotel liegt direkt ___ Strand, nur wenige Schritte vom Wasser entfernt.",
+    [
+     "am",
+     "an den",
+     "ans",
+     "zum"
+    ],
+    "Wo? an + Dativ: am Strand"
+   ],
+   [
+    "Im Sommer fahren wir jedes Jahr ___ Meer.",
     [
      "ans",
      "am",
      "im",
-     "nach"
+     "beim"
     ],
-    "Wohin? an das (ans) Meer"
+    "Wohin? an + Akkusativ: ans Meer"
    ],
    [
-    "Wir haben eine Woche ___ einer kleinen Insel gewohnt.",
+    "Gehen Sie immer den Fluss ___, dann sehen Sie bald die Burg.",
     [
-     "auf",
-     "in",
-     "an",
-     "zu"
+     "entlang",
+     "gegenüber",
+     "durch",
+     "herum"
     ],
-    "auf der Insel (Dativ)"
+    "entlang steht nach dem Nomen im Akkusativ."
    ],
    [
-    "Ich lerne Deutsch, ___ ich in Wien studieren kann.",
+    "___ des Stadtzentrums gibt es kaum Parkplätze.",
     [
-     "damit",
-     "dass",
-     "denn",
-     "deshalb"
+     "Innerhalb",
+     "In",
+     "Zwischen",
+     "Durch"
     ],
-    "damit nennt ein Ziel. Das Verb steht am Ende."
+    "innerhalb + Genitiv"
    ],
    [
-    "Er spricht langsam, damit alle ihn ___.",
+    "Das Reisebüro befindet sich gegenüber ___ Bahnhof.",
     [
-     "verstehen",
-     "versteht",
-     "verstanden",
-     "zu verstehen"
+     "dem",
+     "den",
+     "des",
+     "der"
     ],
-    "damit + Nebensatz: alle verstehen"
+    "gegenüber + Dativ; der Bahnhof: dem Bahnhof"
    ],
    [
-    "Ich schreibe dir die Adresse auf, damit ___.",
+    "Nächstes Jahr fliegen wir ___ Schweiz.",
     [
-     "du das Hotel findest",
-     "findest du das Hotel",
-     "du findest das Hotel",
-     "das Hotel du findest"
+     "in die",
+     "nach",
+     "in der",
+     "zur"
     ],
-    "Im damit-Satz steht das Verb am Ende."
-   ],
-   [
-    "Der ICE ist ein ___ Zug.",
-    [
-     "schneller",
-     "schnelle",
-     "schnellen",
-     "schnelles"
-    ],
-    "ein (maskulin, Nominativ): -er"
+    "Länder mit Artikel: Wohin? in + Akkusativ"
    ]
   ],
   "L1": {
-   "h": "Zwölf Sprachen und noch nicht genug",
-   "x": [
-    "Wenn Matteo Berg im Zug sitzt, spricht er oft mit fremden Leuten. Der 29-Jährige aus Bern kann nämlich zwölf Sprachen. Von seiner Mutter hat er Italienisch gelernt, in der Schule Deutsch, Französisch und Englisch. Alle anderen Sprachen lernte er allein.",
-    "„Viele denken, dass ich ein Genie bin“, sagt er. „Aber ich lerne einfach jeden Tag eine halbe Stunde.“ Er hört Lieder, liest Kinderbücher und klebt kleine Zettel in seiner Wohnung an die Möbel. Grammatikbücher findet er langweilig. Wichtig ist für ihn, dass man schon am ersten Tag spricht, auch mit Fehlern.",
-    "Im Beruf braucht er nur zwei Sprachen: Er arbeitet als Krankenpfleger in einem Krankenhaus. Manchmal hilft er dort, wenn ein Patient kein Deutsch versteht. Im Sommer fliegt Matteo nach Japan. Er möchte dort drei Monate bei einer Familie wohnen, damit er auch Japanisch lernt."
+   "i": "Sie lesen in einem Forum, wie Menschen reisen.",
+   "P": [
+    [
+     "Wiebke",
+     "Ich bin beruflich fast hundert Tage im Jahr unterwegs. Von den Städten sehe ich meistens nur den Bahnhof und einen Konferenzraum. Deshalb habe ich mir angewöhnt, morgens um sechs eine Stunde durch die Straßen zu laufen, bevor die Termine beginnen. So habe ich Lissabon im Regen und Oslo im Schnee kennengelernt. Im eigenen Urlaub fahre ich dagegen nirgendwohin. Da genieße ich einfach meinen Balkon."
+    ],
+    [
+     "Rafael",
+     "Nach dem Abitur bin ich ohne Plan losgefahren, nur mit dem Rucksack und achthundert Euro. In Griechenland war das Geld weg. Ich habe dann bei einem Bauern Oliven geerntet und durfte dafür bei seiner Familie wohnen. Aus zwei Wochen wurden fünf Monate. Meine Eltern haben sich furchtbare Sorgen gemacht. Heute spreche ich fließend Griechisch und besuche die Familie jedes Jahr."
+    ],
+    [
+     "Hilde",
+     "Seit dem Tod meines Mannes verreise ich nur noch in der Gruppe. Allein im Restaurant zu sitzen, ist nichts für mich. Es gibt Anbieter, die sich auf Reisende über sechzig spezialisiert haben. Alles ist organisiert, vom Koffer bis zur Theaterkarte. Meine Kinder finden das langweilig, aber ich habe dabei zwei gute Freundinnen gefunden. Mit ihnen telefoniere ich jeden Sonntag."
+    ],
+    [
+     "Joscha",
+     "Vor vier Jahren habe ich beschlossen, nicht mehr zu fliegen, und zwar wegen des Klimas. Am Anfang haben meine Freunde die Augen verdreht. Letzten Sommer bin ich mit dem Zug bis nach Istanbul gefahren, vier Tage lang. In den Abteilen habe ich mehr Menschen kennengelernt als in zehn Urlauben davor. Billiger als ein Flug war es leider nicht, im Gegenteil. Das sollte die Politik endlich ändern."
+    ]
    ],
    "Q": [
     [
-     "Wie hat Matteo die meisten Sprachen gelernt?",
-     [
-      "Ohne Lehrer",
-      "In der Schule",
-      "Von seiner Mutter"
-     ]
+     "Wer hat auf einer Reise eine Sprache gelernt?",
+     1
     ],
     [
-     "Was sagt Matteo über das Lernen?",
-     [
-      "Man muss regelmäßig lernen.",
-      "Man muss sehr intelligent sein.",
-      "Man muss viel Grammatik üben."
-     ]
+     "Wer verzichtet aus Überzeugung auf ein Verkehrsmittel?",
+     3
     ],
     [
-     "Was macht Matteo beim Lernen?",
-     [
-      "Er schreibt Wörter auf Zettel.",
-      "Er schreibt Kinderbücher.",
-      "Er singt in einem Chor."
-     ]
+     "Wer bleibt in den Ferien am liebsten zu Hause?",
+     0
     ],
     [
-     "Wo arbeitet Matteo?",
-     [
-      "In einem Krankenhaus",
-      "In einer Sprachschule",
-      "Bei der Bahn"
-     ]
+     "Wer mag es, wenn andere alles vorbereiten?",
+     2
     ],
     [
-     "Warum fliegt er nach Japan?",
-     [
-      "Er möchte die Sprache lernen.",
-      "Er möchte dort arbeiten.",
-      "Er besucht seine Familie."
-     ]
+     "Wer musste unterwegs arbeiten, um weiter reisen zu können?",
+     1
+    ],
+    [
+     "Wer findet umweltfreundliches Reisen zu teuer?",
+     3
+    ],
+    [
+     "Wer nutzt die frühen Stunden, um etwas zu sehen?",
+     0
+    ],
+    [
+     "Wer möchte unterwegs nicht einsam sein?",
+     2
+    ],
+    [
+     "Wer ist länger geblieben als geplant?",
+     1
     ]
    ]
   },
   "L2": {
-   "h": "Hauptbahnhof",
-   "b": [
-    [
-     "2. Stock",
-     "Parkplätze, Autovermietung"
-    ],
-    [
-     "1. Stock",
-     "Restaurants, Warteraum, Toiletten"
-    ],
-    [
-     "Erdgeschoss",
-     "Fahrkarten, Information, Gleise 1–12, Bäckerei"
-    ],
-    [
-     "1. Untergeschoss",
-     "Supermarkt, Apotheke, Schließfächer"
-    ],
-    [
-     "2. Untergeschoss",
-     "U-Bahn"
-    ]
+   "h": "Der Nachtzug kommt zurück",
+   "x": [
+    "Abends in Hamburg einsteigen und morgens in Zürich aufwachen: Vor zwanzig Jahren war das ganz normal. {1} Die Strecken lohnten sich nicht mehr, weil Flüge für neununddreißig Euro zu haben waren.",
+    "Seit Kurzem ändert sich das Bild. {2} Auf manchen Verbindungen muss man inzwischen Monate im Voraus buchen, um noch ein Bett zu bekommen.",
+    "Für viele Fahrgäste ist die Umwelt der wichtigste Grund. {3} Man spart eine Übernachtung im Hotel und kommt mitten in der Stadt an statt an einem weit entfernten Flughafen.",
+    "Bequem ist die Reise aber nicht immer. {4} Wer einen leichten Schlaf hat, sollte Ohrstöpsel einpacken oder das teurere Einzelabteil wählen.",
+    "Den Bahnen selbst fehlt es vor allem an Wagen. {5} Neue sind zwar bestellt, doch bis sie fahren, werden noch einige Jahre vergehen.",
+    "Die Studentin Alma Berg stört das wenig. {6} In dem alten Speisewagen habe sie einmal bis drei Uhr früh mit einem Musiker aus Bologna diskutiert, erzählt sie. So etwas erlebe man im Flugzeug nie."
    ],
-   "Q": [
-    [
-     "Sie haben Kopfschmerzen und brauchen Tabletten.",
-     "1. Untergeschoss",
-     "1. Stock",
-     0
-    ],
-    [
-     "Sie möchten ein Auto mieten.",
-     "Erdgeschoss",
-     "2. Stock",
-     1
-    ],
-    [
-     "Sie möchten Ihren Koffer für drei Stunden hierlassen.",
-     "1. Stock",
-     "2. Stock",
-     2
-    ],
-    [
-     "Sie wollen mit der U-Bahn fahren.",
-     "2. Untergeschoss",
-     "1. Untergeschoss",
-     0
-    ],
-    [
-     "Sie möchten wissen, wann der nächste Zug nach Bonn fährt.",
-     "1. Stock",
-     "2. Untergeschoss",
-     2
-    ]
+   "S": [
+    "Dann wurden fast alle Nachtzüge abgeschafft.",
+    "Die Nachfrage ist so groß wie seit Langem nicht mehr.",
+    "Andere schätzen eher die praktischen Vorteile.",
+    "In einem Abteil liegen bis zu sechs Personen, und irgendjemand schnarcht immer.",
+    "Viele von ihnen stammen noch aus den Siebzigerjahren.",
+    "Für sie gehört das Unperfekte einfach dazu.",
+    "Deswegen dürfen in den Zügen keine Musiker mehr mitfahren.",
+    "Danach wurde der Flughafen um eine Landebahn erweitert."
    ]
   },
   "L3": {
-   "b": "Grüße aus Irland",
+   "h": "Post vom Ende der Welt",
    "x": [
-    "Hallo Miriam,",
-    "ich sitze in einem kleinen Café in Galway, und draußen regnet es. Seit zwei Wochen besuche ich hier einen Englischkurs. In meiner Klasse sind acht Leute aus sechs Ländern. Am Vormittag haben wir Unterricht, am Nachmittag machen wir Ausflüge. Gestern haben wir mit dem Fahrrad eine Insel erkundet.",
-    "Meine Gastmutter ist sehr nett, aber sie spricht unglaublich schnell! Am ersten Abend habe ich nur gelächelt. Jetzt verstehe ich schon viel mehr. Leider habe ich am Montag meine Kamera im Bus vergessen. Deshalb kann ich dir keine Fotos schicken.",
-    "Am Samstag fliege ich zurück. Mein Flugzeug landet um 22 Uhr, und dann fährt kein Zug mehr. Kannst du mich vielleicht vom Flughafen abholen? Ich bringe dir auch etwas Leckeres mit!",
-    "Liebe Grüße",
-    "Pascal"
+    "Die Insel Trollholm hat im Winter elf Einwohner, vierhundert Schafe und einen Briefkasten. Seit vier Jahren gehört auch Lennart Voss dazu, früher Bankangestellter in Frankfurt. Zweimal pro Woche steigt er in ein kleines Boot und bringt Pakete, Zeitungen und Medikamente von der Hauptinsel herüber. Sein Büro ist jetzt das Meer.",
+    "Dass er hier gelandet ist, war nicht geplant. Voss wollte eigentlich nur drei Tage wandern. Dann wurde das Wetter so schlecht, dass kein Schiff mehr fuhr. Neun Tage saß er fest, wohnte bei der Lehrerin Solveig und half ihr, das Dach zu reparieren. „Als das Schiff endlich kam, hätte ich mich freuen müssen“, sagt er. „Stattdessen war ich traurig.“ Ein Jahr später kündigte er.",
+    "Die Einheimischen warteten erst einmal ab. Viele Fremde waren schon mit großen Plänen gekommen und nach dem ersten Winter wieder verschwunden. Man grüßte ihn freundlich, lud ihn aber nicht ein. Das änderte sich, als Voss bei Sturm hinausfuhr, um einem kranken Fischer ein Medikament zu holen. Am nächsten Abend standen drei Torten vor seiner Tür.",
+    "Das Leben ist einfacher geworden, aber keineswegs leichter. Zum Zahnarzt braucht er einen ganzen Tag. Frisches Gemüse gibt es im Januar kaum, und wenn das Internet ausfällt, dann manchmal für eine Woche. Am meisten hat er allerdings unterschätzt, wie dunkel es ist. Im Dezember geht die Sonne erst gegen zehn Uhr auf und verschwindet am frühen Nachmittag wieder.",
+    "Trotzdem bekommt er jede Woche Briefe von Menschen, die ebenfalls aussteigen möchten. Voss beantwortet sie alle mit der Hand. Er rät niemandem ab, stellt aber immer dieselbe Frage: „Wovor laufen Sie weg?“ Wer vor sich selbst fliehe, werde auf einer Insel nicht glücklich, denn dort sei man mit sich allein.",
+    "Im Sommer kommen inzwischen mehr Wanderer nach Trollholm, auch wegen eines Films über den Postboten. Darüber sind nicht alle froh. Voss selbst fährt in dieser Zeit am liebsten nach Frankfurt. Nach zwei Wochen Lärm, sagt er, wisse er wieder genau, warum er gegangen sei."
    ],
    "Q": [
     [
-     "Pascal ist in Irland, weil",
+     "Was macht Lennart Voss auf der Insel?",
      [
-      "er Englisch lernt.",
-      "er dort arbeitet.",
-      "er Freunde besucht."
+      "Er versorgt die Bewohner mit Lieferungen.",
+      "Er arbeitet für eine Bank im Internet.",
+      "Er kümmert sich um die vielen Schafe."
      ]
     ],
     [
-     "Am Nachmittag",
+     "Warum blieb er beim ersten Besuch länger?",
      [
-      "ist er mit der Gruppe unterwegs.",
-      "hat er Unterricht.",
-      "arbeitet er in einem Café."
+      "Er konnte wegen des Wetters nicht abfahren.",
+      "Er hatte der Lehrerin seine Hilfe versprochen.",
+      "Er wollte die ganze Insel zu Fuß erkunden."
      ]
     ],
     [
-     "Am Anfang hat Pascal seine Gastmutter",
+     "Wie gewann er das Vertrauen der Bewohner?",
      [
-      "nicht gut verstanden.",
-      "nicht nett gefunden.",
-      "nicht kennengelernt."
+      "Er half in einer gefährlichen Situation.",
+      "Er lud alle zum Kuchenessen ein.",
+      "Er blieb länger als einen Winter."
      ]
     ],
     [
-     "Pascal schickt keine Fotos, weil",
+     "Was hatte er sich nicht so schwierig vorgestellt?",
      [
-      "er keine Kamera mehr hat.",
-      "es immer regnet.",
-      "er kein Internet hat."
+      "Die kurzen Tage im Winter",
+      "Den weiten Weg zum Zahnarzt",
+      "Das Leben ohne Internet"
      ]
     ],
     [
-     "Miriam soll",
+     "Was rät er Menschen, die ihm schreiben?",
      [
-      "Pascal abholen.",
-      "ein Zugticket kaufen.",
-      "etwas zu essen kochen."
+      "Über ihre Gründe nachzudenken",
+      "Zuerst im Sommer zu kommen",
+      "Auf keinen Fall zu kündigen"
+     ]
+    ],
+    [
+     "Was sagt der Text über den Sommer?",
+     [
+      "Voss verlässt dann gern die Insel.",
+      "Voss führt dann viele Wanderer.",
+      "Voss dreht dann einen neuen Film."
      ]
     ]
    ]
   },
   "L4": {
-   "i": "Sechs Personen planen eine Reise und suchen im Internet.",
-   "A": [
-    [
-     "www.camping-am-see.de",
-     "Zelten direkt am Wasser. Auch Hunde sind willkommen."
-    ],
-    [
-     "www.sprachreisen-jung.de",
-     "Englisch in Malta, Spanisch in Málaga: Kurse für Leute ab 16 Jahren."
-    ],
-    [
-     "www.mitfahren.de",
-     "Auto teilen und Geld sparen! Finden Sie Leute, die in dieselbe Stadt fahren."
-    ],
-    [
-     "www.kreuzfahrt-luxus.de",
-     "Mit dem Schiff in 14 Tagen durch die Karibik. Schwimmbad, Kino und Restaurants an Bord."
-    ],
-    [
-     "www.koffer-reparatur.de",
-     "Ihr Koffer ist kaputt? Wir reparieren ihn in zwei Tagen."
-    ],
-    [
-     "www.uebersetzer-net.de",
-     "Wir übersetzen Ihre Zeugnisse und Dokumente in 30 Sprachen."
-    ]
+   "i": "Eine Zeitschrift fragt: Sollten beliebte Reiseziele die Zahl der Touristen begrenzen?",
+   "T": [
+    "Ich wohne in einer Altstadt, in der an manchen Tagen auf jeden Bewohner fünf Besucher kommen. Die Bäckerei ist weg, dafür gibt es sieben Läden mit Kühlschrankmagneten. So kann man hier bald nicht mehr leben.",
+    "Meine Familie vermietet seit drei Generationen Zimmer. Ohne Gäste hätten wir kein Einkommen, und den Köchen, Busfahrern und Verkäuferinnen geht es genauso. Eine Grenze würde viele von uns arbeitslos machen.",
+    "Eine begrenzte Zahl von Eintrittskarten würde bedeuten, dass am Ende nur noch Reiche reisen. Als Krankenpfleger spare ich zwei Jahre für eine große Reise. Schöne Orte müssen für alle da sein.",
+    "Statt etwas zu verbieten, sollte man die Leute besser verteilen. Im November ist es in Venedig wunderbar leer. Mit günstigeren Preisen könnte man viele überzeugen, außerhalb der Ferien zu kommen.",
+    "In dem Nationalpark, in dem ich arbeite, wachsen Pflanzen, die es sonst nirgends gibt. Wenn täglich Tausende darüberlaufen, sind sie in zehn Jahren verschwunden. Die Natur braucht Ruhe, das ist keine Frage des Geldes.",
+    "Ich habe letztes Jahr drei Stunden vor einem berühmten Turm gestanden. Oben war es so voll, dass ich nur Rücken gesehen habe. Mit weniger Besuchern hätte jeder Einzelne mehr davon.",
+    "Beim Kofferpacken lege ich immer alles auf das Bett und nehme dann die Hälfte wieder heraus. Vermisst habe ich noch nie etwas. Mein Rücken dankt es mir.",
+    "Früher haben wir Ansichtskarten geschrieben. Heute schickt mein Enkel Fotos vom Frühstück aus Thailand. Eine richtige Karte im Briefkasten ist mir aber lieber."
    ],
-   "Q": [
-    [
-     "Frau Roy braucht ihr Zeugnis auf Deutsch.",
-     5
-    ],
-    [
-     "Benno möchte billig nach Hamburg fahren, hat aber kein Auto.",
-     2
-    ],
-    [
-     "Familie Lutz macht Urlaub in der Natur und nimmt ihren Hund mit.",
-     0
-    ],
-    [
-     "Greta sucht ein Hotel in den Bergen.",
-     -1
-    ],
-    [
-     "Der Schüler Niklas möchte in den Ferien Spanisch lernen.",
-     1
-    ]
+   "H": [
+    "Die Einwohner leiden",
+    "Viele Menschen leben davon",
+    "Reisen darf kein Luxus werden",
+    "Lieber zu anderen Zeiten kommen",
+    "Zum Schutz der Umwelt",
+    "Auch die Besucher hätten Vorteile"
+   ]
+  },
+  "L5": {
+   "h": "Beförderungsbedingungen der Regionalbahn Nordwest",
+   "i": "Sie möchten mit der Regionalbahn fahren und lesen die Beförderungsbedingungen.",
+   "H": [
+    "Verspätung und Entschädigung",
+    "Mitnahme von Fahrrädern",
+    "Fahren ohne gültige Fahrkarte",
+    "Fundsachen",
+    "Gruppenreisen",
+    "Mitnahme von Tieren",
+    "Verkauf von Fahrkarten",
+    "Sitzplatzreservierung"
+   ],
+   "P": [
+    "Erreicht ein Zug den Zielbahnhof mehr als 60 Minuten nach der planmäßigen Zeit, werden 25 Prozent des Fahrpreises erstattet. Der Antrag ist innerhalb eines Jahres schriftlich zu stellen. Kein Anspruch besteht, wenn die Ursache außerhalb des Bahnbetriebs liegt.",
+    "Räder dürfen nur in den dafür gekennzeichneten Wagen abgestellt werden. Hierfür ist eine zusätzliche Karte zu lösen. Zwischen 6 und 9 Uhr ist der Transport montags bis freitags ausgeschlossen. Rollstühle und Kinderwagen haben stets Vorrang.",
+    "Wer bei einer Kontrolle kein Ticket vorzeigen kann, hat einen erhöhten Betrag von 60 Euro zu zahlen. Er ermäßigt sich auf 7 Euro, wenn innerhalb einer Woche nachgewiesen wird, dass man zum Zeitpunkt der Fahrt eine persönliche Monatskarte besaß."
    ]
   },
   "H1": [
    {
     "D": [
      [
-      "T",
-      "Achtung, Autofahrer! Auf der Autobahn A7 zwischen Kassel und Göttingen gibt es nach einem Unfall zwölf Kilometer Stau. Bitte fahren Sie langsam, und benutzen Sie die Landstraße."
-     ]
-    ],
-    "q": [
-     "Warum gibt es einen Stau?",
+      "E",
+      "Reisebüro Sonnenschein, Petersen am Apparat."
+     ],
      [
-      "Es gab einen Unfall.",
-      "Es gibt eine Baustelle.",
-      "Es ist schlechtes Wetter."
-     ]
-    ]
-   },
-   {
-    "D": [
+      "A",
+      "Guten Tag, hier ist Walther. Wir hatten bei Ihnen eine Woche Kreta gebucht. Jetzt hat sich meine Frau den Fuß gebrochen."
+     ],
      [
       "E",
-      "Meine Damen und Herren, der Flug nach Lissabon hat vierzig Minuten Verspätung. Wir beginnen um sechzehn Uhr zwanzig mit dem Einsteigen. Bitte bleiben Sie in der Nähe von Ausgang B neun."
+      "Oh, das tut mir leid! Haben Sie eine Reiseversicherung abgeschlossen?"
+     ],
+     [
+      "A",
+      "Ja, zum Glück. Eigentlich möchten wir aber gar nicht absagen, sondern im Herbst fahren."
+     ],
+     [
+      "E",
+      "Das lässt sich machen. Das Hotel hat im Oktober noch Zimmer, der Flug wird nur etwas teurer. Schicken Sie mir bitte das Attest vom Arzt, dann kümmere ich mich darum."
      ]
     ],
+    "rf": [
+     "Herr Walther möchte die Reise absagen.",
+     0
+    ],
     "q": [
-     "Was sollen die Passagiere tun?",
+     "Was braucht Frau Petersen?",
      [
-      "In der Nähe warten",
-      "Jetzt einsteigen",
-      "Zu einem anderen Ausgang gehen"
+      "Eine Bescheinigung vom Arzt",
+      "Die Nummer der Versicherung",
+      "Eine neue Zahlung für das Hotel"
      ]
     ]
    },
@@ -5181,15 +5391,55 @@ const DATA=[
     "D": [
      [
       "K",
-      "Guten Tag, Herr Voss, hier ist das Reisebüro Sommer. Ihre Fahrkarten für die Reise nach Prag sind da. Sie können sie ab morgen bei uns abholen. Bringen Sie bitte Ihren Ausweis mit."
+      "Na, wie war die Fahrradtour an der Donau?"
+     ],
+     [
+      "T",
+      "Herrlich, bis auf den dritten Tag. Da hatte ich zwei Reifenpannen, und mein Handy war leer. Ich musste acht Kilometer schieben."
+     ],
+     [
+      "K",
+      "Du Armer! Hat dir denn niemand geholfen?"
+     ],
+     [
+      "T",
+      "Doch, eine Bäuerin. Sie hat mich mit dem Traktor ins nächste Dorf mitgenommen und mir noch einen Apfelkuchen eingepackt. Ich habe ihr gestern eine Karte geschrieben."
+     ],
+     [
+      "K",
+      "Siehst du, die besten Geschichten passieren, wenn etwas schiefgeht."
      ]
     ],
+    "rf": [
+     "Dem Mann hat die Reise insgesamt gefallen.",
+     1
+    ],
     "q": [
-     "Was soll Herr Voss mitbringen?",
+     "Wie kam der Mann ins nächste Dorf?",
      [
-      "Seinen Ausweis",
-      "Die Fahrkarten",
-      "Das Geld"
+      "Mit einem Traktor",
+      "Zu Fuß",
+      "Mit dem reparierten Fahrrad"
+     ]
+    ]
+   },
+   {
+    "D": [
+     [
+      "E",
+      "Verehrte Fahrgäste, wir begrüßen Sie im Schnellzug nach München. Wegen einer Störung an einem Signal haben wir den Bahnhof mit fünfundzwanzig Minuten Verspätung verlassen. Reisende nach Salzburg erreichen ihren Anschluss in Augsburg trotzdem, der Zug wartet dort auf Sie. Der Anschluss nach Lindau wird leider nicht erreicht. Bitte wenden Sie sich an das Personal am Bahnsteig. Unser Restaurant finden Sie heute in Wagen elf. Wir bitten um Ihr Verständnis und wünschen eine angenehme Fahrt."
+     ]
+    ],
+    "rf": [
+     "Fahrgäste nach Salzburg müssen einen späteren Zug nehmen.",
+     0
+    ],
+    "q": [
+     "Warum ist der Zug verspätet?",
+     [
+      "Wegen eines technischen Problems",
+      "Wegen eines anderen Zuges",
+      "Wegen schlechten Wetters"
      ]
     ]
    },
@@ -5197,15 +5447,35 @@ const DATA=[
     "D": [
      [
       "A",
-      "Hallo Lena, hier ist Papa. Ich stehe am Bahnhof, aber du bist nicht hier. Ist dein Zug schon da? Ich warte im Café neben dem Eingang auf dich. Komm bitte dorthin!"
+      "Frau Hagen, ich habe gehört, Sie fahren nächste Woche zur Messe nach Mailand?"
+     ],
+     [
+      "K",
+      "Ja, am Montag, mit dem Zug. Ich muss allerdings noch ein Hotel finden, alles in der Nähe ist ausgebucht."
+     ],
+     [
+      "A",
+      "Fragen Sie doch meinen Cousin. Er vermietet ein kleines Apartment, zwanzig Minuten mit der U-Bahn vom Messegelände."
+     ],
+     [
+      "K",
+      "Das wäre ja ein Traum! Meinen Sie, es ist noch frei?"
+     ],
+     [
+      "A",
+      "Ich rufe ihn in der Mittagspause an und sage Ihnen dann Bescheid."
      ]
     ],
+    "rf": [
+     "Frau Hagen fliegt am Montag nach Mailand.",
+     0
+    ],
     "q": [
-     "Wo wartet der Vater?",
+     "Was will der Kollege tun?",
      [
-      "Im Café",
-      "Am Gleis",
-      "Im Auto"
+      "Wegen einer Unterkunft nachfragen",
+      "Frau Hagen seine Wohnung geben",
+      "Ein Hotel an der Messe reservieren"
      ]
     ]
    },
@@ -5213,767 +5483,752 @@ const DATA=[
     "D": [
      [
       "T",
-      "Sie hören den Wetterbericht für Urlauber: An der Nordsee ist es kühl, achtzehn Grad und viel Wind. In den Alpen regnet es. Die meiste Sonne gibt es heute an der Ostsee mit fünfundzwanzig Grad."
+      "Hier ist die Autovermietung Blitz, guten Abend, Herr Sommerfeld. Sie haben gestern Ihren Wagen bei uns am Flughafen zurückgegeben. Beim Putzen haben wir unter dem Beifahrersitz eine Sonnenbrille und ein Buch gefunden. Wir heben beides vier Wochen für Sie auf. Sie können die Sachen im Büro abholen, oder wir schicken sie Ihnen zu. In diesem Fall bräuchten wir Ihre Adresse und berechnen sechs Euro für das Porto. Rufen Sie uns einfach zurück. Danke!"
      ]
     ],
+    "rf": [
+     "Herr Sommerfeld hat etwas im Auto vergessen.",
+     1
+    ],
     "q": [
-     "Wo ist das Wetter am schönsten?",
+     "Was kostet sechs Euro?",
      [
-      "An der Ostsee",
-      "An der Nordsee",
-      "In den Alpen"
+      "Der Versand der Sachen",
+      "Die Reinigung des Wagens",
+      "Das Aufheben für vier Wochen"
      ]
     ]
    }
   ],
   "H2": {
-   "i": "Sie hören ein Gespräch im Deutschkurs. Wer lernt wie Deutsch?",
-   "l": [
-    "Yuki",
-    "Pedro",
-    "Amina",
-    "Ivan",
-    "Frau Schmidts Tochter"
-   ],
-   "o": [
-    "Karten schreiben",
-    "Filme sehen",
-    "mit Nachbarn sprechen",
-    "eine App benutzen",
-    "Lieder hören",
-    "Zeitung lesen",
-    "Tagebuch schreiben",
-    "Rezepte kochen"
-   ],
+   "i": "Sie hören im Radio ein Interview mit einer Lokführerin.",
    "D": [
     [
-     "E",
-     "Heute sprechen wir über das Lernen. Pedro, wie lernen Sie neue Wörter?"
-    ],
-    [
-     "T",
-     "Ich sehe jeden Abend einen deutschen Film, Frau Schmidt. Yuki schreibt kleine Karten, das habe ich im Bus gesehen."
-    ],
-    [
-     "E",
-     "Sehr gut! Und Amina?"
-    ],
-    [
-     "T",
-     "Sie ist heute nicht da. Aber sie spricht jeden Tag mit ihren Nachbarn, die sind alle Deutsche."
-    ],
-    [
-     "E",
-     "Das ist am besten! Und Sie, Pedro, haben Sie auch eine App?"
-    ],
-    [
-     "T",
-     "Nein, ich nicht. Aber Ivan lernt immer mit dem Handy."
-    ],
-    [
-     "E",
-     "Meine Tochter lernt gerade Spanisch. Sie hört den ganzen Tag Musik aus Mexiko und singt mit."
-    ],
-    [
-     "T",
-     "Das ist auch eine gute Idee!"
-    ]
-   ]
-  },
-  "H3": [
-   {
-    "D": [
-     [
-      "K",
-      "Eine Fahrkarte nach Leipzig, bitte."
-     ],
-     [
-      "T",
-      "Einfach oder hin und zurück?"
-     ],
-     [
-      "K",
-      "Einfach. Was kostet das?"
-     ],
-     [
-      "T",
-      "Mit dem ICE sechzig Euro, mit dem Regionalzug dreißig."
-     ],
-     [
-      "K",
-      "Ich habe Zeit. Den Regionalzug, bitte."
-     ]
-    ],
-    "q": [
-     "Womit fährt die Frau?",
-     [
-      "Mit dem Regionalzug",
-      "Mit dem ICE",
-      "Mit dem Bus"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "E",
-      "Wie war euer Urlaub in Griechenland?"
-     ],
-     [
-      "A",
-      "Schön, aber viel zu heiß. Das Hotel war gut und das Essen auch. Nur schlafen konnte ich nicht, vierzig Grad in der Nacht!"
-     ]
-    ],
-    "q": [
-     "Was hat dem Mann nicht gefallen?",
-     [
-      "Das Wetter",
-      "Das Hotel",
-      "Das Essen"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "K",
-      "Welche Sprachen sprichst du, Karim?"
-     ],
-     [
-      "T",
-      "Arabisch und Französisch. Und natürlich Deutsch. Englisch verstehe ich, aber ich kann es nicht sprechen."
-     ]
-    ],
-    "q": [
-     "Welche Sprache spricht Karim nicht?",
-     [
-      "Englisch",
-      "Französisch",
-      "Arabisch"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "A",
-      "Entschuldigung, fährt dieser Bus zum Flughafen?"
-     ],
-     [
-      "E",
-      "Nein, das ist die Linie zehn. Zum Flughafen fährt die Linie zwölf, die kommt in fünf Minuten."
-     ]
-    ],
-    "q": [
-     "Welchen Bus braucht der Mann?",
-     [
-      "Linie 12",
-      "Linie 10",
-      "Linie 5"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "K",
-      "Hast du alles eingepackt? Sonnenbrille, Badehose, Pass?"
-     ],
-     [
-      "T",
-      "Die Badehose ist im Koffer, die Brille habe ich auf. Aber wo ist mein Pass?"
-     ],
-     [
-      "K",
-      "Der liegt noch auf dem Küchentisch!"
-     ]
-    ],
-    "q": [
-     "Was fehlt noch im Gepäck?",
-     [
-      "Der Pass",
-      "Die Badehose",
-      "Die Sonnenbrille"
-     ]
-    ]
-   }
-  ],
-  "H4": {
-   "i": "Sie hören im Radio ein Interview mit der Weltreisenden Johanna Peters.",
-   "D": [
-    [
-     "T",
-     "Frau Peters, Sie sind in zwei Jahren mit dem Fahrrad um die Welt gefahren. Wie viele Länder haben Sie gesehen?"
+     "A",
+     "Willkommen bei „Menschen auf Schienen“. Neben mir sitzt Franziska Lohmann. Sie fährt Züge mit bis zu achthundert Menschen durchs Land. Frau Lohmann, war das Ihr Kindheitstraum?"
     ],
     [
      "K",
-     "Einunddreißig. Am längsten war ich in Indien, fast vier Monate."
+     "Gar nicht! Ich habe Friseurin gelernt und zehn Jahre in dem Beruf gearbeitet. Dann bekam ich eine Allergie gegen die Färbemittel und musste aufhören. In der Straßenbahn sah ich ein Plakat: Wir suchen Lokführer. Da dachte ich, warum eigentlich nicht Lokführerinnen?"
     ],
     [
-     "T",
-     "Waren Sie allein unterwegs?"
-    ],
-    [
-     "K",
-     "Meistens ja. In Vietnam ist meine Schwester vier Wochen mitgefahren. Das war schön, aber sie fährt sehr langsam!"
-    ],
-    [
-     "T",
-     "Hatten Sie auch Probleme?"
+     "A",
+     "Wie lange dauerte die Ausbildung?"
     ],
     [
      "K",
-     "In der Türkei war mein Fahrrad kaputt. Ein Mann hat mich zu seiner Familie eingeladen und es repariert. Geld wollte er nicht."
+     "Knapp ein Jahr. Die Technik war für mich kein Problem. Anstrengend waren die Vorschriften, Hunderte Seiten! Ich habe sie meiner Mutter beim Kochen vorgelesen. Sie könnte die Prüfung vermutlich auch bestehen."
     ],
     [
-     "T",
-     "Wo haben Sie geschlafen?"
-    ],
-    [
-     "K",
-     "Oft im Zelt, manchmal bei Leuten. In Hotels fast nie, das war zu teuer."
-    ],
-    [
-     "T",
-     "Und was machen Sie jetzt?"
+     "A",
+     "Wie reagieren die Fahrgäste, wenn eine Frau vorne sitzt?"
     ],
     [
      "K",
-     "Ich schreibe ein Buch über die Reise. Und nächstes Jahr möchte ich zu Fuß durch Island gehen."
+     "Heute meistens normal. Am Anfang ist einmal ein älterer Herr wieder ausgestiegen. Zwei Wochen später stand er mit Blumen am Bahnsteig und hat sich entschuldigt. Seitdem winkt er mir immer zu."
+    ],
+    [
+     "A",
+     "Was gefällt Ihnen an der Arbeit am besten?"
+    ],
+    [
+     "K",
+     "Der frühe Morgen. Wenn ich um fünf Uhr losfahre und die Sonne über den Feldern aufgeht, gehört mir die Welt allein. Viele Kollegen mögen den Schichtdienst nicht, ich schon. Nur Weihnachten tut manchmal weh."
+    ],
+    [
+     "A",
+     "Gibt es etwas, das Ihnen Angst macht?"
+    ],
+    [
+     "K",
+     "Menschen, die über die Gleise laufen, um eine Minute zu sparen. Ein Zug braucht bei hohem Tempo über einen Kilometer, bis er steht. Ich kann nicht ausweichen. Deshalb gehe ich in Schulen und erkläre das den Kindern."
+    ],
+    [
+     "A",
+     "Alle schimpfen über Verspätungen. Trifft Sie das persönlich?"
+    ],
+    [
+     "K",
+     "Früher ja. Inzwischen habe ich gelernt, dass Schweigen das Schlimmste ist. Wenn ich durchsage, warum wir stehen, werden die Leute sofort ruhiger. Einmal habe ich in einer langen Pause ein Rätsel über den Lautsprecher gestellt. Der ganze Zug hat mitgeraten."
+    ],
+    [
+     "A",
+     "Glauben Sie, dass Züge bald ohne Menschen fahren?"
+    ],
+    [
+     "K",
+     "Technisch vielleicht. Aber ein Computer stellt keine Rätsel! Ich mache mir jedenfalls keine Sorgen um meinen Arbeitsplatz. Im Gegenteil, uns fehlen überall Leute."
+    ],
+    [
+     "A",
+     "Frau Lohmann, immer freie Fahrt für Sie!"
     ]
    ],
    "Q": [
     [
-     "Frau Peters war am längsten in Vietnam.",
-     0
+     "Warum gab Frau Lohmann ihren ersten Beruf auf?",
+     [
+      "Aus gesundheitlichen Gründen",
+      "Aus Langeweile",
+      "Aus finanziellen Gründen"
+     ]
     ],
     [
-     "Ihre Schwester war die ganze Zeit dabei.",
-     0
+     "Was war in der Ausbildung mühsam?",
+     [
+      "Das Lernen der vielen Regeln",
+      "Das Verstehen der Technik",
+      "Die lange Dauer der Ausbildung"
+     ]
     ],
     [
-     "Ein Mann hat ihr kostenlos geholfen.",
+     "Was erzählt sie über einen älteren Herrn?",
+     [
+      "Er hat seine Meinung geändert.",
+      "Er steigt immer noch aus ihrem Zug aus.",
+      "Er hat ihr bei der Prüfung geholfen."
+     ]
+    ],
+    [
+     "Was mag sie an ihrem Beruf besonders?",
+     [
+      "Die Stimmung am frühen Morgen",
+      "Die freien Tage an Weihnachten",
+      "Die Gespräche mit den Kollegen"
+     ]
+    ],
+    [
+     "Warum geht sie in Schulen?",
+     [
+      "Um vor Gefahren zu warnen",
+      "Um neue Lokführer zu finden",
+      "Um über Verspätungen zu sprechen"
+     ]
+    ],
+    [
+     "Was hilft nach ihrer Erfahrung bei Verspätungen?",
+     [
+      "Die Fahrgäste zu informieren",
+      "Geduldig zu schweigen",
+      "Kostenlose Getränke zu verteilen"
+     ]
+    ]
+   ]
+  },
+  "H3": {
+   "i": "Sie hören im Radio ein Gespräch zum Thema „Brauchen wir in der Stadt noch ein eigenes Auto?“.",
+   "s": [
+    "Moderatorin",
+    "Herr Wendland, Handwerker",
+    "Frau Tran, Verkehrsforscherin"
+   ],
+   "D": [
+    [
+     "K",
+     "Im Durchschnitt steht ein Auto dreiundzwanzig Stunden am Tag still. Lohnt sich das noch? Meine Gäste sind heute Herr Wendland, der als Fliesenleger arbeitet, und die Verkehrsforscherin Frau Tran. Herr Wendland, könnten Sie auf Ihr Auto verzichten?"
+    ],
+    [
+     "A",
+     "Auf keinen Fall. Ich transportiere jeden Tag zweihundert Kilo Material. Zeigen Sie mir die Straßenbahn, in die ich damit einsteigen kann!"
+    ],
+    [
+     "E",
+     "Niemand will Ihnen den Lieferwagen wegnehmen. Es geht um die vielen anderen. Fast die Hälfte aller Autofahrten in der Stadt ist kürzer als fünf Kilometer. Diese Strecken schafft man bequem mit dem Rad."
+    ],
+    [
+     "K",
+     "Ich habe mein Auto vor zwei Jahren verkauft, nachdem ich ausgerechnet hatte, was es im Monat kostet. Seitdem miete ich bei Bedarf eines. Im Regen fluche ich manchmal trotzdem."
+    ],
+    [
+     "A",
+     "Für Junge mag das gehen. Meine Mutter ist achtundsiebzig, und die nächste Haltestelle ist einen Kilometer entfernt. Ohne mich käme sie nicht einmal zum Friedhof."
+    ],
+    [
+     "E",
+     "Da haben Sie völlig recht, und deshalb brauchen wir kleine Busse, die man wie ein Taxi rufen kann. In einem Versuch, den ich begleite, nutzen vor allem ältere Menschen dieses Angebot."
+    ],
+    [
+     "A",
+     "Das würde ich meiner Mutter sofort empfehlen. Mich ärgert aber, dass überall Parkplätze gestrichen werden, bevor es solche Busse gibt. Das ist die falsche Reihenfolge."
+    ],
+    [
+     "E",
+     "Verständlich. Allerdings zeigt die Erfahrung: Solange Parken billig ist, steigt niemand um. Ein Stellplatz an der Straße kostet hier im Jahr weniger als eine Monatskarte für den Bus."
+    ],
+    [
+     "K",
+     "Wirklich? Das wusste ich nicht."
+    ],
+    [
+     "A",
+     "Dann sollen meinetwegen die bezahlen, die zwei Wagen vor der Tür haben. Aber wer beruflich fahren muss, braucht eine Ausnahme."
+    ],
+    [
+     "E",
+     "Damit könnte ich gut leben."
+    ],
+    [
+     "K",
+     "Und ich habe etwas gelernt. Herzlichen Dank an Sie beide!"
+    ]
+   ],
+   "Q": [
+    [
+     "Ich brauche mein Fahrzeug, um schwere Dinge zu befördern.",
      1
     ],
     [
-     "Sie hat meistens in Hotels geschlafen.",
+     "Ein eigenes Auto war mir zu teuer.",
      0
     ],
     [
-     "Sie plant schon die nächste Reise.",
+     "Viele Wege in der Stadt sind eigentlich kurz.",
+     2
+    ],
+    [
+     "Man sollte zuerst neue Angebote schaffen und dann Parkplätze abbauen.",
      1
+    ],
+    [
+     "Parken müsste mehr kosten, damit sich etwas ändert.",
+     2
+    ],
+    [
+     "Für Berufstätige mit Fahrzeug muss es besondere Regeln geben.",
+     1
+    ]
+   ]
+  },
+  "H4": {
+   "i": "Sie hören einen Vortrag zum Thema „Zu Fuß durch Europa“.",
+   "D": [
+    [
+     "T",
+     "Guten Abend zusammen! Schön, dass Sie da sind. Mein Name ist Gregor Anders. Vor drei Jahren bin ich von meiner Haustür in Kiel bis nach Sizilien gelaufen, dreitausendzweihundert Kilometer. Ich war damals zweiundfünfzig und kein Sportler, sondern Steuerberater mit Rückenproblemen."
+    ],
+    [
+     "T",
+     "Warum macht man so etwas? Mein bester Freund war plötzlich gestorben. Wir hatten immer gesagt: Wenn wir in Rente sind, wandern wir nach Italien. Da habe ich verstanden, dass man manche Dinge nicht verschieben darf. Meine Chefin gab mir sieben Monate unbezahlten Urlaub."
+    ],
+    [
+     "T",
+     "Beim Packen habe ich alles falsch gemacht. Mein Rucksack wog zwanzig Kilo. Nach vier Tagen habe ich in der Lüneburger Heide geweint und danach neun Kilo nach Hause geschickt. Was braucht man wirklich? Zwei Hemden, eine Hose, gute Socken und ein Messer. Und bitte tragen Sie nie neue Schuhe!"
+    ],
+    [
+     "T",
+     "Geschlafen habe ich nur selten im Hotel. Ich hatte ein kleines Zelt dabei, aber meistens habe ich einfach an einer Tür geklingelt und gefragt, ob ich im Garten übernachten darf. In drei von vier Fällen hieß es: Kommen Sie herein, es gibt gleich Abendessen. Das hat mein Bild von den Menschen verändert."
+    ],
+    [
+     "T",
+     "Natürlich gab es schlechte Tage. In den Alpen kam ich im Juni in einen Schneesturm und musste zwei Nächte in einer leeren Hütte bleiben. Angst hatte ich aber nur einmal, und zwar vor drei Hunden in Umbrien. Seitdem trage ich immer ein paar Kekse in der Tasche."
+    ],
+    [
+     "T",
+     "Was mich am meisten überrascht hat, war die Langsamkeit. Nach etwa drei Wochen hörte der Kopf auf, ständig zu planen. Ich sah plötzlich, wie viele verschiedene Vögel es gibt. Heute gehe ich jeden Morgen eine Stunde zu Fuß ins Büro. Rückenschmerzen habe ich keine mehr."
+    ],
+    [
+     "T",
+     "Muss es immer eine so lange Strecke sein? Nein! Fahren Sie am Samstag mit dem Bus bis zur Endstation und laufen Sie nach Hause. Sie werden Ihre eigene Stadt nicht wiedererkennen. Ein Abenteuer beginnt dort, wo man den Weg nicht kennt."
+    ],
+    [
+     "T",
+     "Gleich zeige ich Ihnen noch Bilder. Mein Buch liegt hinten auf dem Tisch. Der Erlös geht an das Hospiz, in dem mein Freund seine letzten Wochen verbracht hat. Im Mai biete ich außerdem eine Wanderung an der Ostsee an. Wer mitkommen will, trägt sich bitte in die Liste ein. Vielen Dank!"
+    ]
+   ],
+   "Q": [
+    [
+     "Was war Herr Anders vor seiner Wanderung?",
+     [
+      "Ein Mann mit Beschwerden im Rücken",
+      "Ein erfahrener und bekannter Sportler",
+      "Ein Angestellter kurz vor der Rente"
+     ]
+    ],
+    [
+     "Warum ist er losgegangen?",
+     [
+      "Weil ein Freund gestorben war",
+      "Weil sein Arzt es empfohlen hatte",
+      "Weil seine Firma geschlossen hatte"
+     ]
+    ],
+    [
+     "Welchen Fehler hat er am Anfang gemacht?",
+     [
+      "Er hatte zu viel Gepäck dabei.",
+      "Er trug ganz neue Schuhe.",
+      "Er hatte zu wenig zu essen."
+     ]
+    ],
+    [
+     "Wo hat er oft übernachtet?",
+     [
+      "Bei Menschen, die er nicht kannte",
+      "In günstigen Hotels am Weg",
+      "Allein im Zelt in den Bergen"
+     ]
+    ],
+    [
+     "Wovor hatte er wirklich Angst?",
+     [
+      "Vor Tieren",
+      "Vor einem Sturm",
+      "Vor der Einsamkeit"
+     ]
+    ],
+    [
+     "Was hat ihn besonders überrascht?",
+     [
+      "Dass seine Gedanken ruhiger wurden",
+      "Dass Vögel ihn jeden Tag weckten",
+      "Dass die Wochen so schnell vergingen"
+     ]
+    ],
+    [
+     "Was empfiehlt er den Zuhörern?",
+     [
+      "Eine kleine Wanderung in der Nähe",
+      "Eine Reise von mehreren Monaten",
+      "Eine Busfahrt durch ganz Europa"
+     ]
+    ],
+    [
+     "Was geschieht mit dem Geld für das Buch?",
+     [
+      "Es wird gespendet.",
+      "Er bezahlt damit die nächste Reise.",
+      "Es finanziert die Wanderung im Mai."
+     ]
     ]
    ]
   },
   "S1": {
-   "i": "Sie sind im Urlaub. Schreiben Sie Ihrem Freund David eine SMS.",
+   "t": "Reisen und Umwelt",
+   "i": "Sie schreiben einen Forumsbeitrag zum Thema „Fliegen im Urlaub“.",
    "p": [
-    "Schreiben Sie, wo Sie sind.",
-    "Schreiben Sie, wie das Wetter ist.",
-    "Schreiben Sie, wann Sie zurückkommen."
+    "Äußern Sie Ihre Meinung dazu, dass viele Menschen für kurze Reisen das Flugzeug nehmen.",
+    "Nennen Sie Gründe, warum so viele Menschen fliegen.",
+    "Nennen Sie andere Möglichkeiten zu reisen.",
+    "Nennen Sie Vorteile dieser Möglichkeiten."
    ],
-   "m": "Hallo David, ich bin gerade in Italien am Meer. Das Wetter ist super, es ist warm und sonnig. Am Sonntag komme ich zurück. Treffen wir uns am Montag? Viele Grüße, …"
+   "m": "Für ein Wochenende nach Barcelona oder Rom zu fliegen, ist für viele Menschen inzwischen normal. Ich finde das problematisch, weil jeder Flug der Umwelt schadet.\n\nNatürlich gibt es verständliche Gründe. Fliegen geht schnell und ist oft billiger als eine Fahrt mit der Bahn. Wer nur wenige Urlaubstage hat, möchte sie außerdem nicht im Zug verbringen. Dazu kommt die Werbung, die uns ständig mit günstigen Angeboten lockt.\n\nEs gibt jedoch gute Alternativen. Man kann zum Beispiel mit dem Nachtzug fahren, eine Radtour machen oder den Urlaub in der eigenen Region verbringen. Auch ein gut organisierter Reisebus ist eine Möglichkeit.\n\nDiese Formen des Reisens haben viele Vorteile: Man erlebt die vorbeiziehende Landschaft, lernt unterwegs Leute kennen und kommt entspannter an. Darüber hinaus unterstützt man kleine Betriebe vor Ort.\n\nIch möchte das Fliegen nicht verbieten, denn manche Ziele erreicht man nicht anders. Meiner Meinung nach sollte man aber seltener fliegen und dafür länger bleiben. So hätten sowohl die Natur als auch wir selbst etwas davon."
   },
   "S2": {
-   "i": "Sie möchten im August in einem Hotel in Kiel Urlaub machen. Schreiben Sie eine E-Mail an das Hotel (Frau Petersen).",
+   "i": "Sie arbeiten in einer Firma und sollen nächste Woche für drei Tage auf Dienstreise nach Hamburg fahren. Ihr Kind ist aber krank geworden, und Sie müssen es betreuen. Schreiben Sie eine Nachricht an Ihren Vorgesetzten, Herrn Falkenberg.",
    "p": [
-    "Schreiben Sie, wann und mit wie vielen Personen Sie kommen möchten.",
-    "Fragen Sie nach dem Preis mit Frühstück.",
-    "Fragen Sie, wie Sie vom Bahnhof zum Hotel kommen."
+    "Zeigen Sie Verständnis dafür, dass die Dienstreise wichtig ist.",
+    "Beschreiben Sie Ihre Situation.",
+    "Machen Sie einen Vorschlag für eine andere Lösung.",
+    "Bitten Sie um eine Antwort."
    ],
-   "m": "Sehr geehrte Frau Petersen,\nich möchte vom 3. bis 10. August ein Zimmer für zwei Personen reservieren. Was kostet das Zimmer mit Frühstück? Wir kommen mit dem Zug. Wie kommen wir vom Bahnhof zu Ihrem Hotel?\nMit freundlichen Grüßen\n…"
+   "m": "Sehr geehrter Herr Falkenberg,\n\nam nächsten Montag soll ich für drei Tage nach Hamburg fahren und unseren neuen Kunden besuchen. Ich weiß, wie viel für unsere Abteilung von diesem Gespräch abhängt.\n\nLeider ist mein Sohn gestern krank geworden. Der Kinderarzt meint, dass er mindestens eine Woche zu Hause bleiben muss. Meine Frau arbeitet im Schichtdienst und kann ihn nicht allein betreuen, sodass ich nicht verreisen kann.\n\nIch möchte den Termin aber nicht gefährden. Daher schlage ich vor, dass Frau Heise für mich fährt. Sie kennt den Kunden bereits und hätte in dieser Woche Zeit. Ich würde die Präsentation vorbereiten und könnte während des Gesprächs per Video dabei sein, um Fragen zu beantworten.\n\nWären Sie mit diesem Vorschlag einverstanden? Bitte geben Sie mir möglichst bald Bescheid, damit wir die Fahrkarten ändern können.\n\nMit freundlichen Grüßen\n[Ihr Name]"
   },
   "P1": [
-   "Fremdsprachen?",
-   "Reisen?",
-   "Verkehrsmittel?",
-   "Lieblingsland?"
+   [
+    "Formen des Reisens",
+    [
+     "Beschreiben Sie mehrere Formen (zum Beispiel Gruppenreise, Rucksackreise, Urlaub zu Hause).",
+     "Beschreiben Sie eine Form genauer.",
+     "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+    ]
+   ],
+   [
+    "Der Weg zur Arbeit oder zur Schule",
+    [
+     "Beschreiben Sie mehrere Möglichkeiten (zum Beispiel zu Fuß, mit dem Rad, in einer Fahrgemeinschaft).",
+     "Beschreiben Sie eine Möglichkeit genauer.",
+     "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+    ]
+   ]
   ],
   "P2": {
-   "q": "Erzählen Sie von Ihrem letzten Urlaub.",
+   "q": "Sollten Busse und Bahnen für alle kostenlos sein?",
    "p": [
-    "Wo?",
-    "Wie lange?",
-    "Mit wem?",
-    "Was gemacht?"
-   ]
-  },
-  "P3": {
-   "i": "Sie möchten am Donnerstag zusammen Ihre Reise nach Berlin planen. Finden Sie einen Termin.",
-   "A": [
-    [
-     "9–12 Uhr",
-     "Deutschkurs"
-    ],
-    [
-     "14–15 Uhr",
-     "Reisebüro"
-    ],
-    [
-     "17–19 Uhr",
-     "Training"
-    ]
-   ],
-   "B": [
-    [
-     "8–10 Uhr",
-     "Bank und Post"
-    ],
-    [
-     "12–14 Uhr",
-     "Mittagessen mit Tante"
-    ],
-    [
-     "17–18 Uhr",
-     "Zahnarzt"
-    ]
-   ],
-   "r": "Zum Beispiel um 15 Uhr: Dann haben beide Zeit bis 17 Uhr."
-  },
-  "M": {
-   "q": [
-    [
-     "Welche Fremdsprachen sprechen Sie?",
-     "Ich spreche Englisch und ein bisschen Deutsch."
-    ],
-    [
-     "Reisen Sie gern?",
-     "Ja, sehr gern. Jeden Sommer fahre ich in ein anderes Land."
-    ],
-    [
-     "Mit welchem Verkehrsmittel fahren Sie am liebsten?",
-     "Am liebsten mit dem Zug, denn da kann ich lesen."
-    ],
-    [
-     "Welches Land möchten Sie gern besuchen?",
-     "Ich möchte einmal in die Schweiz fahren, weil ich die Berge liebe."
-    ]
-   ],
-   "t": "Im letzten Sommer war ich in der Türkei. Ich bin mit meiner Familie nach Istanbul geflogen, und wir sind zehn Tage dort geblieben. Wir haben in einem kleinen Hotel in der Altstadt gewohnt. Jeden Vormittag haben wir etwas besichtigt, zum Beispiel alte Moscheen und einen großen Markt. Am Nachmittag sind wir oft mit dem Schiff gefahren. Das Essen war sehr lecker, aber das Wetter war manchmal zu heiß. Am besten hat mir der Abend am Meer gefallen. Ich möchte Türkisch lernen, damit ich beim nächsten Mal mit den Leuten sprechen kann.",
-   "d": [
-    "Wir sollten bald unsere Reise nach Berlin planen. Passt dir Donnerstag um 10 Uhr?",
-    "Ja, um 10 Uhr bin ich mit der Bank und der Post fertig.",
-    "Ach nein, ich habe ja bis 12 Uhr Deutschkurs. Und um 13 Uhr?",
-    "Da esse ich mit meiner Tante zu Mittag. Vielleicht um 14 Uhr?",
-    "Um 14 Uhr gehe ich ins Reisebüro. Soll ich nach billigen Fahrkarten fragen?",
-    "Ja, bitte! Dann treffen wir uns danach, um 15 Uhr.",
-    "Sehr gut. Ich habe bis 17 Uhr Zeit.",
-    "Ich auch. Dann bis Donnerstag um 15 Uhr im Café!"
+    "Kosten für den Staat",
+    "Umwelt und Verkehr",
+    "Qualität und Zahl der Verbindungen",
+    "Situation in Ihrem Heimatland"
    ]
   }
  },
  {
   "n": 8,
-  "t": "Medien und Politik",
-  "s": "Fernsehen, Nachrichten, Internet",
+  "t": "Lebensmittel und Ernährung",
   "G": [
    [
-    "Die Nachrichten ___ jeden Abend um 20 Uhr gesendet.",
+    "Mein Bruder isst keinen Käse. Der Geruch gefällt ___ überhaupt nicht.",
     [
-     "werden",
-     "wird",
-     "sind",
-     "haben"
+     "ihm",
+     "ihn",
+     "er",
+     "seinem"
     ],
-    "Passiv Präsens Plural: werden + Partizip II"
+    "gefallen + Dativ: ihm"
    ],
    [
-    "In diesem Haus ___ eine Zeitung gedruckt.",
+    "Zu viel Zucker schadet ___.",
     [
-     "wird",
-     "werdet",
-     "werden",
-     "ist worden"
+     "der Gesundheit",
+     "die Gesundheit",
+     "des Gesundheit",
+     "den Gesundheit"
     ],
-    "Passiv Präsens Singular: wird + Partizip II"
+    "schaden + Dativ; die Gesundheit: der Gesundheit"
    ],
    [
-    "Der Bundestag wird alle vier Jahre neu ___.",
+    "Die Ärztin hat ___ geraten, weniger Salz zu essen.",
     [
-     "gewählt",
-     "wählen",
-     "wählt",
-     "gewählen"
+     "meinem Vater",
+     "meinen Vater",
+     "mein Vater",
+     "meines Vaters"
     ],
-    "Passiv: wird + Partizip II: gewählt"
+    "raten + Dativ der Person: meinem Vater"
    ],
    [
-    "Viele E-Mails werden gar nicht ___.",
+    "„Hast du das Rezept noch?“ – „Ja, ich schicke ___ morgen.“",
     [
-     "gelesen",
-     "gelest",
-     "lesen",
-     "geliest"
+     "es dir",
+     "dir es",
+     "es dich",
+     "dich es"
     ],
-    "lesen – gelesen"
+    "Zwei Pronomen: Der Akkusativ steht vor dem Dativ."
    ],
    [
-    "Wo ___ Deutsch gesprochen? – In Österreich zum Beispiel.",
+    "Der Kellner empfiehlt ___ heute den Fisch.",
     [
-     "wird",
-     "werden",
-     "werdet",
-     "hat"
+     "seinen Gästen",
+     "seine Gäste",
+     "seiner Gäste",
+     "seinen Gäste"
     ],
-    "Passiv Präsens: wird gesprochen"
+    "empfehlen + Dativ (Person) + Akkusativ (Sache); Dativ Plural: -n"
    ],
    [
-    "___ Zeitung liegt auf dem Tisch.",
+    "Lena trinkt Hafermilch, denn Kuhmilch bekommt ___ nicht.",
     [
-     "Die",
-     "Der",
-     "Das",
-     "Den"
+     "ihr",
+     "sie",
+     "ihre",
+     "ihnen"
     ],
-    "Nomen auf -ung sind feminin: die Zeitung"
+    "etwas bekommt jemandem (nicht) + Dativ: ihr"
    ],
    [
-    "___ Computer von meiner Schwester ist kaputt.",
+    "Niemand widersprach ___, als er sich über die Rechnung beschwerte.",
     [
-     "Der",
-     "Die",
-     "Das",
-     "Dem"
+     "dem Gast",
+     "den Gast",
+     "der Gast",
+     "des Gastes"
     ],
-    "Der Computer: Nomen auf -er für Geräte sind maskulin."
+    "widersprechen + Dativ"
    ],
    [
-    "Hast du ___ Mädchen im Fernsehen gesehen?",
+    "Wir sparen Geld, ___ wir Obst und Gemüse der Saison kaufen.",
     [
-     "das",
-     "die",
-     "der",
-     "den"
+     "indem",
+     "ohne dass",
+     "dadurch",
+     "mit"
     ],
-    "Nomen auf -chen sind neutral: das Mädchen"
+    "indem leitet einen Nebensatz ein und antwortet auf die Frage: Wie?"
    ],
    [
-    "___ Freiheit der Presse ist wichtig.",
+    "Er bereitet jedes Gericht zu, ___ ein einziges Mal ins Kochbuch zu schauen.",
     [
-     "Die",
-     "Der",
-     "Das",
-     "Dem"
+     "ohne",
+     "indem",
+     "dadurch",
+     "sodass"
     ],
-    "Nomen auf -heit sind feminin: die Freiheit"
+    "ohne … zu + Infinitiv: Etwas passiert nicht."
    ],
    [
-    "___ ich Zeitung lese, trinke ich immer Kaffee.",
+    "___ jeden Tag Fleisch zu essen, kochen wir jetzt öfter mit Linsen.",
     [
-     "Wenn",
-     "Dann",
-     "Denn",
-     "Ob"
+     "Statt",
+     "Indem",
+     "Dadurch",
+     "Sodass"
     ],
-    "wenn: Zwei Dinge passieren zur gleichen Zeit."
+    "statt … zu + Infinitiv: Man wählt etwas anderes."
    ],
    [
-    "Immer wenn ich fernsehe, ___ ein.",
+    "___ langes Kochen verliert das Gemüse viele Vitamine.",
     [
-     "schlafe ich",
-     "ich schlafe",
-     "schlafen ich",
-     "ich einschlafe"
+     "Durch",
+     "Indem",
+     "Dadurch",
+     "Ohne dass"
     ],
-    "Nach dem Nebensatz kommt zuerst das Verb."
+    "durch + Akkusativ nennt die Ursache oder die Art und Weise."
    ],
    [
-    "Mein Sohn hört Musik, wenn er Hausaufgaben ___.",
+    "Man kann Beeren ___ haltbar machen, dass man sie einfriert.",
     [
-     "macht",
-     "machen",
-     "mache",
-     "gemacht"
+     "dadurch",
+     "indem",
+     "durch",
+     "sodass"
     ],
-    "Im wenn-Satz steht das Verb am Ende: er macht"
+    "dadurch …, dass: dadurch steht im Hauptsatz."
    ],
    [
-    "Die ___ des neuen Theaters ist am Freitag.",
+    "Der Koch hat das Rezept geändert, ohne dass die Gäste etwas davon ___.",
     [
-     "Eröffnung",
-     "eröffnen",
-     "Eröffner",
-     "eröffnet"
+     "wussten",
+     "zu wissen",
+     "gewusst",
+     "wissen zu"
     ],
-    "Nominalisierung: eröffnen – die Eröffnung"
+    "ohne dass + Nebensatz mit eigenem Subjekt und Verb am Ende"
    ],
    [
-    "Der ___ der Minister beginnt um zehn Uhr.",
+    "Statt selbst ___, bestellt sie fast jeden Abend etwas.",
     [
-     "Besuch",
-     "besuchen",
-     "Besucht",
-     "besucht"
+     "zu kochen",
+     "kochen",
+     "gekocht",
+     "kocht"
     ],
-    "Nominalisierung: besuchen – der Besuch"
+    "statt … zu + Infinitiv"
    ],
    [
-    "Das Interview ___ im Radio gesendet.",
+    "Diese kleine Küche gehört ___.",
     [
-     "wird",
-     "werden",
-     "hat",
-     "werdet"
+     "einer alten Dame",
+     "eine alte Dame",
+     "einen alten Dame",
+     "eines alten Dame"
     ],
-    "Passiv Präsens Singular: wird gesendet"
+    "gehören + Dativ; feminin: einer alten Dame"
    ]
   ],
   "L1": {
-   "h": "Eine Woche ohne Smartphone",
-   "x": [
-    "Sieben Tage ohne Handy: Geht das? Die Klasse 9b aus Rostock hat es probiert. 24 Schülerinnen und Schüler legten an einem Montag ihre Telefone in eine Kiste. Die Kiste kam in das Büro der Direktorin.",
-    "„Am ersten Tag war ich richtig nervös“, erzählt Finja, 15 Jahre alt. Normalerweise schaut sie fünf Stunden am Tag auf ihr Handy. In der Pause wussten viele nicht, was sie machen sollten. Dann holte jemand ein Kartenspiel, und am Mittwoch spielte schon die ganze Klasse.",
-    "Schwierig war es auch zu Hause. Ein Junge kam zu spät zum Unterricht, weil sein Wecker im Handy war. Die Eltern fanden das Projekt gut. „Mein Sohn hat beim Essen wieder mit uns gesprochen“, sagt eine Mutter. Nur zwei Jugendliche haben aufgehört. Am Montag danach bekamen alle ihre Telefone zurück. Und Finja? Sie lässt das Handy jetzt nachts in der Küche."
+   "i": "Sie lesen in einem Forum, wie Menschen sich ernähren.",
+   "P": [
+    [
+     "Beate",
+     "Ich arbeite als Köchin in einem Kindergarten. Hundertzwanzig Kinder, und mindestens zwanzig vertragen etwas nicht: Nüsse, Eier, Milch. An jeder Schüssel hängt deshalb ein farbiges Schild. Was mich ärgert, sind Eltern, die ihren Kindern Chips mitgeben und sich dann beschweren, dass sie mittags nichts essen. Zu Hause koche ich übrigens fast nie. Nach Feierabend genügt mir ein Käsebrot, und das ist auch gut so."
+    ],
+    [
+     "Yusuf",
+     "Meine Großmutter hat mir beigebracht, wie man Brot backt. Während der langen Winterabende habe ich wieder damit angefangen, zuerst nur für mich. Dann fragten die Nachbarn, ob ich ihnen eines mitbacken könne. Jetzt heize ich jeden Samstag den Ofen für das ganze Haus. Geld nehme ich dafür nicht. Dafür steht montags immer etwas vor meiner Tür: Marmelade, Eier oder einmal sogar ein selbst gestrickter Schal."
+    ],
+    [
+     "Carsten",
+     "Mein Arzt hat mir mit fünfzig gesagt, dass ich Diabetes bekomme, wenn ich so weitermache. Damals habe ich fast nur von Fertiggerichten gelebt. Kochen konnte ich nicht, ich wusste nicht einmal, wie lange ein Ei braucht. Also habe ich einen Kurs für Männer besucht. Heute sind meine Werte in Ordnung, und meine Kinder kommen freiwillig zum Essen. Das ist das größte Lob."
+    ],
+    [
+     "Ragna",
+     "Fleisch habe ich schon mit zwölf abgelehnt, nachdem ich auf dem Hof meines Onkels ein Kalb großgezogen hatte. Meine Mutter war verzweifelt, denn bei uns gab es sonntags immer Braten. Heute leite ich ein Restaurant ohne tierische Produkte. Etwa die Hälfte meiner Gäste isst sonst ganz normal Fleisch. Sie kommen, weil es ihnen schmeckt, und nicht, weil ich ihnen ein schlechtes Gewissen mache."
+    ]
    ],
    "Q": [
     [
-     "Wo waren die Telefone in dieser Woche?",
-     [
-      "In der Schule",
-      "Bei den Eltern",
-      "In der Küche"
-     ]
+     "Wer hat aus gesundheitlichen Gründen die Ernährung umgestellt?",
+     2
     ],
     [
-     "Was machten die Schüler in den Pausen?",
-     [
-      "Sie spielten Karten.",
-      "Sie lernten zusammen.",
-      "Sie gingen ins Büro."
-     ]
+     "Wer bekommt für die eigene Arbeit Geschenke?",
+     1
     ],
     [
-     "Warum kam ein Junge zu spät?",
-     [
-      "Er hatte keinen Wecker.",
-      "Er hat sein Handy gesucht.",
-      "Er hat den Bus nicht gesehen."
-     ]
+     "Wer hat schon als Kind eine wichtige Entscheidung getroffen?",
+     3
     ],
     [
-     "Was sagt die Mutter?",
-     [
-      "Es gab mehr Gespräche in der Familie.",
-      "Ihr Sohn war oft böse.",
-      "Das Projekt war zu lang."
-     ]
+     "Wer isst privat sehr einfach?",
+     0
     ],
     [
-     "Was macht Finja jetzt anders?",
-     [
-      "Sie schläft ohne Handy im Zimmer.",
-      "Sie hat kein Handy mehr.",
-      "Sie kocht jeden Abend."
-     ]
+     "Wer musste das Kochen als Erwachsener erst lernen?",
+     2
+    ],
+    [
+     "Wer führt eine Tradition aus der Familie weiter?",
+     1
+    ],
+    [
+     "Wer muss bei der Arbeit auf Unverträglichkeiten achten?",
+     0
+    ],
+    [
+     "Wer freut sich über Gäste mit anderen Gewohnheiten?",
+     3
+    ],
+    [
+     "Wer kritisiert das Verhalten mancher Eltern?",
+     0
     ]
    ]
   },
   "L2": {
-   "h": "Medienhaus Nord",
-   "b": [
-    [
-     "4. Stock",
-     "Fernsehstudio, Besuchertribüne"
-    ],
-    [
-     "3. Stock",
-     "Radio, Musikarchiv"
-    ],
-    [
-     "2. Stock",
-     "Zeitung: Redaktion, Fotografen"
-    ],
-    [
-     "1. Stock",
-     "Zeitung: Abonnements und Anzeigen, Kundenservice"
-    ],
-    [
-     "Erdgeschoss",
-     "Empfang, Museum zur Geschichte der Medien, Kiosk"
-    ]
+   "h": "Der Kühlschrank für alle",
+   "x": [
+    "In der Bahnhofstraße von Göttingen steht ein grüner Kühlschrank auf dem Gehweg. {1} Wer etwas übrig hat, legt es hinein, und wer etwas braucht, nimmt es heraus.",
+    "Angefangen hat alles mit einem Urlaub. {2} Statt ihre Lebensmittel wegzuwerfen, stellte sie einen Karton mit Joghurt und Tomaten vor die Haustür. Nach einer Stunde war er leer.",
+    "Heute kümmern sich dreißig Freiwillige um das Projekt. {3} Außerdem prüfen sie, ob nichts verdorben ist, denn auf Hygiene wird streng geachtet.",
+    "Nicht alles darf in den Kühlschrank gelegt werden. {4} Bei Obst, Brot und verschlossenen Packungen gibt es dagegen keine Probleme.",
+    "Die Nutzer kommen aus allen Schichten. {5} Neben der Rentnerin mit kleiner Rente greift auch der Rechtsanwalt zu, der abends keine Lust mehr auf den Supermarkt hat.",
+    "Mittlerweile beteiligen sich sogar Bäckereien und ein Hotel. {6} Dass sich das Problem damit allein nicht lösen lässt, wissen die Helfer. Aber irgendwo, sagen sie, müsse man ja anfangen."
    ],
-   "Q": [
-    [
-     "Sie wollen Ihr Auto verkaufen und eine Anzeige in die Zeitung setzen.",
-     "1. Stock",
-     "2. Stock",
-     0
-    ],
-    [
-     "Sie haben Karten für eine Quizsendung im Fernsehen.",
-     "3. Stock",
-     "4. Stock",
-     1
-    ],
-    [
-     "Sie möchten sehen, wie alte Radios aussehen.",
-     "3. Stock",
-     "2. Stock",
-     2
-    ],
-    [
-     "Sie haben ein Interview im Radio.",
-     "3. Stock",
-     "1. Stock",
-     0
-    ],
-    [
-     "Sie möchten eine Zeitschrift kaufen.",
-     "2. Stock",
-     "1. Stock",
-     2
-    ]
+   "S": [
+    "Er gehört niemandem und ist Tag und Nacht geöffnet.",
+    "Die Lehrerin Tina Harms wollte verreisen und hatte noch viel zu Hause.",
+    "Sie putzen ihn jeden Tag und notieren die Temperatur.",
+    "Verboten sind zum Beispiel rohes Fleisch und Speisen mit frischen Eiern.",
+    "Bedürftigkeit muss hier niemand nachweisen.",
+    "Auf diese Weise werden jede Woche rund dreihundert Kilo Lebensmittel gerettet.",
+    "Deshalb wurde der Bahnhof im letzten Jahr renoviert.",
+    "Seitdem verreist sie nur noch mit dem Flugzeug."
    ]
   },
   "L3": {
-   "b": "Mein Praktikum beim Fernsehen",
+   "h": "Wo der Käse schlafen geht",
    "x": [
-    "Lieber Opa,",
-    "seit Montag mache ich ein Praktikum beim Fernsehen, und zwar bei den Lokalnachrichten. Du siehst die Sendung doch jeden Abend! Mein Tag beginnt um neun Uhr mit einer Besprechung. Dort wird entschieden, welche Themen wichtig sind. Ich suche dann Informationen im Internet und telefoniere mit Leuten.",
-    "Am Mittwoch durfte ich mit dem Kamerateam ins Rathaus fahren. Die Bürgermeisterin hat ein Interview gegeben. Sie war sehr freundlich, aber es musste alles schnell gehen. Leider hat man von meinen Fragen nur eine im Fernsehen gehört.",
-    "Geld bekomme ich fast keins, nur die Fahrkarte wird bezahlt. Aber ich lerne unglaublich viel. Nach dem Praktikum möchte ich Journalistik studieren. Mama findet, dass ich lieber Lehrerin werden soll. Was meinst du? Am Sonntag besuche ich dich, dann erzähle ich mehr.",
-    "Deine Merle"
+    "Man riecht ihn, bevor man ihn sieht. Tief im Berg, in einem ehemaligen Tunnel der Armee, liegen achttausend runde Käse auf Holzbrettern. Zwischen ihnen geht Marlies Tobler auf und ab, klopft hier, horcht da, dreht einen Laib um. „Wenn er dumpf klingt, ist er in Ordnung“, sagt sie. „Klingt er hohl, haben wir ein Problem.“",
+    "Tobler, 46, war Musiklehrerin, bevor sie die Käserei übernahm. Ihr Vater hatte einen Schlaganfall erlitten, und ihre beiden Brüder lebten längst im Ausland. Eigentlich wollte sie nur helfen, bis ein Käufer gefunden war. Das ist jetzt vierzehn Jahre her. Das geschulte Ohr, meint sie, sei ihr nützlicher als jede Maschine.",
+    "Den Tunnel entdeckte sie durch Zufall. Die alten Keller im Dorf waren zu klein geworden, und ein Neubau mit Klimaanlage hätte eine Million gekostet. Beim Wandern stand sie plötzlich vor einer verrosteten Tür im Fels. Drinnen war es das ganze Jahr über elf Grad kühl und feucht. Besser hätte es kein Ingenieur planen können. Bis die Behörden zustimmten, vergingen allerdings zwei Jahre.",
+    "Reich wird man mit dieser Arbeit nicht. Ein Laib muss vierzehn Monate reifen, und so lange verdient man nichts. Industriekäse sei nach sechs Wochen im Regal, erzählt Tobler. Mehrere große Händler wollten ihr die ganze Produktion abkaufen, verlangten aber, dass sie die Reifezeit halbiert. Sie lehnte ab und verkauft lieber an kleine Läden und Restaurants.",
+    "Sorgen bereitet ihr etwas anderes: die Milch. Immer mehr Bauern in der Umgebung geben auf, weil sie von den Preisen nicht leben können. Tobler bezahlt ihren zwölf Lieferanten deshalb freiwillig ein Drittel mehr. Dafür müssen die Kühe im Sommer auf der Alp stehen und frisches Gras fressen. Das schmecke man, behauptet sie.",
+    "Manchmal bringt sie ihre Geige mit in den Berg. Ob der Käse davon besser wird? Tobler lacht. Ein Forscher habe das einmal untersucht, ohne eindeutiges Ergebnis. Aber der Klang im Tunnel sei wunderbar, und der Käse habe sich noch nie beschwert."
    ],
    "Q": [
     [
-     "Merles Opa",
+     "Wie prüft Marlies Tobler den Käse?",
      [
-      "kennt die Sendung.",
-      "arbeitet beim Fernsehen.",
-      "hat kein Fernsehgerät."
+      "Mit dem Gehör",
+      "Mit einem Messer",
+      "Mit einer Maschine"
      ]
     ],
     [
-     "Am Morgen",
+     "Warum arbeitet sie in der Käserei?",
      [
-      "spricht das Team über Themen.",
-      "fährt Merle ins Rathaus.",
-      "sieht Merle Nachrichten."
+      "Weil ihr Vater krank wurde",
+      "Weil sie keine Lehrerin mehr sein wollte",
+      "Weil ihre Brüder sie darum gebeten haben"
      ]
     ],
     [
-     "Beim Interview",
+     "Welchen Vorteil hat der Tunnel?",
      [
-      "hatte man wenig Zeit.",
-      "war die Bürgermeisterin böse.",
-      "hat Merle keine Fragen gestellt."
+      "Die Temperatur ist dort immer passend.",
+      "Er war sofort und ohne Erlaubnis nutzbar.",
+      "Er liegt mitten im Dorf neben den Kellern."
      ]
     ],
     [
-     "Für das Praktikum bekommt Merle",
+     "Warum hat sie den großen Händlern abgesagt?",
      [
-      "ihre Fahrkarte.",
-      "viel Geld.",
-      "ein Zimmer."
+      "Der Käse hätte kürzer reifen sollen.",
+      "Die Händler wollten zu wenig bezahlen.",
+      "Sie konnte nicht genug Käse liefern."
      ]
     ],
     [
-     "Merles Mutter möchte, dass Merle",
+     "Was tut sie für die Bauern der Region?",
      [
-      "Lehrerin wird.",
-      "Journalistin wird.",
-      "beim Fernsehen bleibt."
+      "Sie zahlt ihnen einen höheren Preis.",
+      "Sie schenkt ihnen Gras für die Kühe.",
+      "Sie kauft ihnen ihre Höfe ab."
+     ]
+    ],
+    [
+     "Was sagt der Text über die Musik im Tunnel?",
+     [
+      "Eine Wirkung auf den Käse ist nicht bewiesen.",
+      "Der Käse schmeckt dadurch nachweislich besser.",
+      "Die Gäste bezahlen für die Konzerte."
      ]
     ]
    ]
   },
   "L4": {
-   "i": "Sechs Personen suchen im Internet nach Angeboten zu Medien.",
-   "A": [
-    [
-     "www.hoerbuch-shop.de",
-     "Über 10 000 Bücher zum Hören, für das Auto oder zu Hause."
-    ],
-    [
-     "www.pc-hilfe-sofort.de",
-     "Ihr Computer macht Probleme? Wir kommen noch am selben Tag zu Ihnen."
-    ],
-    [
-     "www.kino-sommer.de",
-     "Filme unter freiem Himmel, von Juni bis August, jeden Freitag im Stadtpark."
-    ],
-    [
-     "www.senioren-online.de",
-     "Internetkurse für Menschen ab 60. Kleine Gruppen, viel Geduld!"
-    ],
-    [
-     "www.zeitung-probe.de",
-     "Lesen Sie unsere Tageszeitung zwei Wochen kostenlos."
-    ],
-    [
-     "www.fernseher-billig.de",
-     "Gebrauchte Fernseher mit einem Jahr Garantie, ab 80 Euro."
-    ]
+   "i": "Eine Zeitschrift fragt: Sollte ungesundes Essen teurer werden?",
+   "T": [
+    "In Großbritannien gibt es eine Abgabe auf gezuckerte Getränke. Danach haben viele Hersteller ihre Rezepte geändert. Es funktioniert also, man muss es nur wollen.",
+    "Mir reicht es langsam! Der Staat sagt mir schon, wie schnell ich fahren und wo ich rauchen darf. Was auf meinem Teller liegt, entscheide immer noch ich selbst.",
+    "Wer wenig verdient, kauft oft das, was satt macht und billig ist. Eine solche Steuer würde genau diese Familien treffen. Die anderen merken es gar nicht.",
+    "Man könnte es doch umgekehrt machen und Obst und Gemüse billiger verkaufen. Wenn ein Apfel nur noch zehn Cent kostet, lässt mancher die Schokolade liegen.",
+    "Was ist denn überhaupt ungesund? Vor dreißig Jahren hat man uns vor Eiern gewarnt, heute gelten sie als wertvoll. Solange sich die Fachleute nicht einig sind, sollte man keine Gesetze machen.",
+    "Auf den Packungen steht alles so klein, dass ich eine Lupe brauche. Mit einer einfachen Ampel in Rot, Gelb und Grün wüsste jeder sofort Bescheid. Dann bräuchte man keine höheren Preise.",
+    "In unserer Kantine gibt es jeden Donnerstag Schnitzel. An diesem Tag ist die Schlange doppelt so lang wie sonst. Der Koch verrät sein Rezept aber niemandem.",
+    "Ich habe neulich zwei Stunden auf einen Tisch im Restaurant gewartet, obwohl ich reserviert hatte. Das Essen war gut, aber hingehen werde ich dort nicht mehr."
    ],
-   "Q": [
-    [
-     "Herr Mai fährt jeden Tag zwei Stunden mit dem Auto und mag Romane.",
-     0
-    ],
-    [
-     "Oma Hilde möchte lernen, wie man E-Mails schreibt.",
-     3
-    ],
-    [
-     "Bei Frau Sand funktioniert der Computer nicht, und sie muss heute arbeiten.",
-     1
-    ],
-    [
-     "Ron sucht einen Job beim Radio.",
-     -1
-    ],
-    [
-     "Die Studentin Lea braucht einen Fernseher und hat wenig Geld.",
-     5
-    ]
+   "H": [
+    "Andere Länder zeigen, dass es wirkt",
+    "Meine Ernährung geht niemanden etwas an",
+    "Arme Menschen zahlen am meisten",
+    "Gesundes günstiger machen",
+    "Die Wissenschaft ändert ihre Meinung",
+    "Klare Informationen genügen"
+   ]
+  },
+  "L5": {
+   "h": "Vorschriften für den Wochenmarkt Lindenplatz",
+   "i": "Sie möchten auf dem Wochenmarkt Lebensmittel verkaufen und lesen die Marktordnung.",
+   "H": [
+    "Preisangaben",
+    "Abfall und Reinigung",
+    "Vergabe der Stände",
+    "Öffnungszeiten",
+    "Parken und Anlieferung",
+    "Gebühren",
+    "Musik und Werbung",
+    "Verkauf von Alkohol"
+   ],
+   "P": [
+    "Alle Waren sind deutlich lesbar auszuzeichnen. Bei loser Ware ist der Betrag pro Kilogramm oder pro Stück zu nennen. Zusätzlich ist anzugeben, aus welchem Land Obst und Gemüse stammen. Sonderangebote sind als solche zu kennzeichnen.",
+    "Kisten, Papier und nicht verkaufte Ware sind von den Händlern wieder mitzunehmen. Der Platz ist spätestens eine Stunde nach Marktende sauber zu hinterlassen. Andernfalls lässt die Stadt die Fläche auf Kosten der Verantwortlichen säubern.",
+    "Wer Waren anbieten möchte, hat bis zum 1. März einen schriftlichen Antrag einzureichen. Betriebe aus der Region werden bevorzugt. Ein Anspruch auf eine bestimmte Stelle besteht nicht. Eine Weitergabe an Dritte ist untersagt."
    ]
   },
   "H1": [
    {
     "D": [
      [
-      "T",
-      "Guten Abend, meine Damen und Herren. Unsere Sendung Gesund leben beginnt heute zehn Minuten später, weil das Fußballspiel noch nicht zu Ende ist. Wir bitten um Entschuldigung."
-     ]
-    ],
-    "q": [
-     "Warum beginnt die Sendung später?",
+      "K",
+      "Restaurant Alte Mühle, guten Abend."
+     ],
      [
-      "Ein Spiel dauert länger.",
-      "Es gibt wichtige Nachrichten.",
-      "Es gibt ein technisches Problem."
-     ]
-    ]
-   },
-   {
-    "D": [
+      "T",
+      "Guten Abend, Krüger hier. Ich habe für Samstag einen Tisch für sechs Personen reserviert. Jetzt kommen noch zwei Gäste dazu."
+     ],
      [
       "K",
-      "Hier ist der Kundenservice der Morgenzeitung. Herr Albers, Sie haben am Montag keine Zeitung bekommen. Das tut uns leid. Sie bekommen dafür die nächste Woche kostenlos. Sie müssen nichts tun."
+      "Acht Personen, Moment. Im Saal wird es eng, aber auf der Terrasse hätte ich noch einen großen Tisch."
+     ],
+     [
+      "T",
+      "Und wenn es regnet?"
+     ],
+     [
+      "K",
+      "Die Terrasse ist überdacht. Haben Sie sonst noch Wünsche?"
+     ],
+     [
+      "T",
+      "Ja, einer der Gäste verträgt keine Nüsse."
+     ],
+     [
+      "K",
+      "Gut, dass Sie es sagen. Ich gebe es gleich dem Koch weiter."
      ]
     ],
-    "q": [
-     "Was bekommt Herr Albers?",
-     [
-      "Eine Woche Zeitung gratis",
-      "Sein Geld zurück",
-      "Ein Buch"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "E",
-      "Und hier die Nachrichten in Kürze: Die Kanzlerin besucht heute Polen. Morgen fährt sie weiter nach Schweden. Dort spricht sie mit anderen Politikern über den Klimaschutz."
-     ]
+    "rf": [
+     "Die Gruppe von Herrn Krüger ist größer geworden.",
+     1
     ],
     "q": [
-     "Wohin fährt die Kanzlerin morgen?",
+     "Wo wird die Gruppe sitzen?",
      [
-      "Nach Schweden",
-      "Nach Polen",
-      "Nach Deutschland"
+      "Auf der Terrasse",
+      "Im großen Saal",
+      "In der Nähe der Küche"
      ]
     ]
    },
@@ -5981,1544 +6236,1701 @@ const DATA=[
     "D": [
      [
       "A",
-      "Hallo Vera, hier ist Uwe. Mein Internet geht nicht, und ich muss eine Datei verschicken. Kann ich heute Nachmittag mit meinem Laptop zu dir kommen? Es dauert nur zehn Minuten."
+      "Das riecht ja gut! Was kochst du?"
+     ],
+     [
+      "E",
+      "Linsensuppe, nach dem Rezept meiner Tante. Probier mal, fehlt noch etwas?"
+     ],
+     [
+      "A",
+      "Vielleicht etwas Zitrone? Salz ist genug drin."
+     ],
+     [
+      "E",
+      "Zitronen habe ich keine mehr, aber mit Essig müsste es auch gehen. Sag mal, hast du an das Brot gedacht?"
+     ],
+     [
+      "A",
+      "Oh nein, das liegt noch auf meinem Schreibtisch im Büro!"
+     ],
+     [
+      "E",
+      "Dann backe ich eben schnell ein paar Fladen. Mehl ist da."
      ]
     ],
+    "rf": [
+     "Der Mann findet, dass die Suppe mehr Salz braucht.",
+     0
+    ],
     "q": [
-     "Was möchte Uwe?",
+     "Was hat der Mann vergessen?",
      [
-      "Das Internet bei Vera benutzen",
-      "Einen Laptop leihen",
-      "Veras Computer reparieren"
+      "Das Brot aus dem Büro mitzubringen",
+      "Zitronen im Supermarkt zu kaufen",
+      "Mehl für die Fladen zu besorgen"
      ]
     ]
    },
    {
     "D": [
      [
-      "K",
-      "Liebe Hörer, bei unserem Quiz können Sie heute zwei Konzertkarten gewinnen. Rufen Sie uns bis achtzehn Uhr an, und beantworten Sie die Frage: Wie heißt die Hauptstadt von Österreich?"
+      "E",
+      "Und hier noch unser Tipp für das Wochenende. Auf dem Gutshof Birkenau findet am Sonntag das große Apfelfest statt. Sie können über fünfzig alte Sorten probieren und frisch gepressten Saft trinken. Wer eigene Äpfel im Garten hat, darf fünf Früchte mitbringen, und eine Fachfrau bestimmt die Sorte. Für Kinder gibt es einen Backkurs, für den Sie sich an der Kasse anmelden müssen. Parkplätze sind knapp, vom Bahnhof fährt aber alle zwanzig Minuten ein kostenloser Bus."
      ]
     ],
+    "rf": [
+     "Man kann auf dem Fest den Namen seiner Apfelsorte erfahren.",
+     1
+    ],
     "q": [
-     "Was kann man gewinnen?",
+     "Wie kommt man am besten zum Fest?",
      [
-      "Karten für ein Konzert",
-      "Eine Reise nach Österreich",
-      "Ein Radio"
+      "Mit dem Bus vom Bahnhof",
+      "Mit dem eigenen Auto",
+      "Mit dem Zug bis zum Gutshof"
+     ]
+    ]
+   },
+   {
+    "D": [
+     [
+      "T",
+      "Frau Becker, Ihr Kuchen gestern in der Pause war fantastisch. Verraten Sie mir das Rezept?"
+     ],
+     [
+      "E",
+      "Gern, aber es ist gar nicht von mir. Mein Sohn hat ihn gebacken, er ist vierzehn und steht neuerdings ständig in der Küche."
+     ],
+     [
+      "T",
+      "Respekt! Meiner isst nur, was andere kochen."
+     ],
+     [
+      "E",
+      "Er möchte Konditor werden. Im Sommer macht er ein Praktikum, falls wir einen Betrieb finden."
+     ],
+     [
+      "T",
+      "Meine Schwester hat eine Konditorei in der Weststadt. Soll ich sie einmal fragen?"
+     ],
+     [
+      "E",
+      "Das wäre wirklich sehr nett von Ihnen."
+     ]
+    ],
+    "rf": [
+     "Frau Becker hat den Kuchen selbst gebacken.",
+     0
+    ],
+    "q": [
+     "Womit will der Mann helfen?",
+     [
+      "Bei der Suche nach einem Praktikum",
+      "Mit einem Rezept seiner Schwester",
+      "Beim Backen in der Konditorei"
+     ]
+    ]
+   },
+   {
+    "D": [
+     [
+      "A",
+      "Hallo Frau Neubert, hier ist der Biohof Drexler. Sie bekommen ja jeden Donnerstag Ihre Gemüsekiste von uns. Diese Woche liefern wir wegen des Feiertags schon am Mittwoch, und zwar zwischen siebzehn und neunzehn Uhr. Außerdem hat das schlechte Wetter unsere Erdbeeren beschädigt. Statt der bestellten Schale legen wir Ihnen deshalb Kirschen dazu, natürlich zum gleichen Preis. Wenn Sie das nicht möchten, rufen Sie uns bitte bis morgen Mittag an. Vielen Dank und bis Mittwoch!"
+     ]
+    ],
+    "rf": [
+     "Die Lieferung kommt einen Tag früher als sonst.",
+     1
+    ],
+    "q": [
+     "Warum bekommt Frau Neubert Kirschen?",
+     [
+      "Weil es keine guten Erdbeeren gibt",
+      "Weil Kirschen in dieser Woche billiger sind",
+      "Weil sie es so bestellt hat"
      ]
     ]
    }
   ],
   "H2": {
-   "i": "Sie hören ein Gespräch über einen Fernsehabend. Wer sieht was gern?",
-   "l": [
-    "Oma",
-    "Opa",
-    "Lukas",
-    "Mia",
-    "Mutter"
-   ],
-   "o": [
-    "Krimis",
-    "Nachrichten",
-    "Sport",
-    "Tierfilme",
-    "Quizsendungen",
-    "Kochsendungen",
-    "Musiksendungen",
-    "Liebesfilme"
-   ],
+   "i": "Sie hören im Radio ein Interview mit einem Mann, der Lebensmittel testet.",
    "D": [
     [
-     "A",
-     "Bei uns gibt es jeden Abend Streit um den Fernseher."
-    ],
-    [
-     "K",
-     "Warum denn? Wer sieht was?"
-    ],
-    [
-     "A",
-     "Oma liebt Krimis, je spannender, desto besser. Opa will immer nur Nachrichten sehen, auf drei Programmen!"
-    ],
-    [
-     "K",
-     "Und du, Lukas? Sicher Sport."
-    ],
-    [
-     "A",
-     "Klar, vor allem Fußball. Aber meine kleine Schwester Mia möchte immer etwas mit Tieren sehen."
-    ],
-    [
-     "K",
-     "Das mag ich auch. Und deine Mutter? Kochsendungen?"
-    ],
-    [
-     "A",
-     "Nein, kochen muss sie schon genug, sagt sie. Sie mag Quizsendungen und weiß immer alle Antworten!"
-    ],
-    [
-     "K",
-     "Ihr braucht wohl fünf Fernseher!"
-    ]
-   ]
-  },
-  "H3": [
-   {
-    "D": [
-     [
-      "K",
-      "Woher hast du die Information, Jan? Aus der Zeitung?"
-     ],
-     [
-      "T",
-      "Zeitungen lese ich nicht mehr. Ich habe es heute Morgen im Radio gehört."
-     ],
-     [
-      "K",
-      "Im Internet steht nämlich etwas anderes."
-     ]
-    ],
-    "q": [
-     "Woher hat Jan die Information?",
-     [
-      "Aus dem Radio",
-      "Aus der Zeitung",
-      "Aus dem Internet"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "E",
-      "Wann kommt der Film, um acht?"
-     ],
-     [
-      "A",
-      "Um acht kommen die Nachrichten. Der Film beginnt um Viertel nach acht und dauert bis zehn."
-     ]
-    ],
-    "q": [
-     "Wann beginnt der Film?",
-     [
-      "Um 20.15 Uhr",
-      "Um 20.00 Uhr",
-      "Um 22.00 Uhr"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "T",
-      "Was machst du, wenn du fernsiehst? Isst du auch dabei?"
-     ],
-     [
-      "K",
-      "Nein, dann werde ich dick! Meistens bügle ich."
-     ],
-     [
-      "T",
-      "Ich spiele immer mit dem Handy."
-     ]
-    ],
-    "q": [
-     "Was macht die Frau beim Fernsehen?",
-     [
-      "Sie bügelt.",
-      "Sie isst.",
-      "Sie spielt mit dem Handy."
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "A",
-      "Hat dir der Film gestern gefallen?"
-     ],
-     [
-      "E",
-      "Die Schauspieler waren gut, und die Musik auch. Aber die Geschichte war so langweilig, dass ich eingeschlafen bin."
-     ]
-    ],
-    "q": [
-     "Was war nicht gut?",
-     [
-      "Die Geschichte",
-      "Die Musik",
-      "Die Schauspieler"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "K",
-      "Wie viel Zeit bist du am Tag im Internet?"
-     ],
-     [
-      "T",
-      "Bei der Arbeit vielleicht sechs Stunden. Privat nur eine Stunde."
-     ],
-     [
-      "K",
-      "Bei mir sind es privat drei Stunden!"
-     ]
-    ],
-    "q": [
-     "Wie lange ist der Mann privat im Internet?",
-     [
-      "Eine Stunde",
-      "Drei Stunden",
-      "Sechs Stunden"
-     ]
-    ]
-   }
-  ],
-  "H4": {
-   "i": "Sie hören im Radio ein Interview mit der jungen Bürgermeisterin Lisa Hoffmann.",
-   "D": [
-    [
-     "T",
-     "Frau Hoffmann, Sie sind erst sechsundzwanzig und schon Bürgermeisterin von einem Dorf. Wie ist es dazu gekommen?"
-    ],
-    [
-     "K",
-     "Unser alter Bürgermeister wollte aufhören, und niemand wollte die Arbeit machen. Da habe ich gesagt: Dann probiere ich es."
+     "E",
+     "Hallo und herzlich willkommen bei „Guten Appetit“. Mein Gast isst beruflich, und zwar bis zu achtzig verschiedene Joghurts am Tag. Bernd Lauterbach arbeitet als Prüfer für Lebensmittel. Herr Lauterbach, das klingt nach einem Traumberuf!"
     ],
     [
      "T",
-     "Bekommen Sie Geld dafür?"
+     "Das denken alle, bis sie den zwanzigsten Joghurt probiert haben. Hallo! Man schluckt übrigens nicht alles herunter. Und zwischendurch isst man ein Stück trockenes Weißbrot, damit die Zunge wieder neutral wird."
     ],
     [
-     "K",
-     "Nur ein bisschen. Ich arbeite deshalb noch halbtags in einer Apotheke."
-    ],
-    [
-     "T",
-     "Was sagen die älteren Leute im Dorf?"
-    ],
-    [
-     "K",
-     "Am Anfang haben manche gelacht. Jetzt rufen sie mich an, wenn eine Lampe auf der Straße kaputt ist."
+     "E",
+     "Wie wird man so etwas?"
     ],
     [
      "T",
-     "Was haben Sie schon geschafft?"
+     "Ich bin gelernter Molkereifachmann. In meinem Betrieb gab es einen Test, bei dem man Zucker in sehr dünnen Lösungen erkennen musste. Ich war der Einzige, der alles richtig hatte. Danach hat mich die Firma zu einer Schulung geschickt."
     ],
     [
-     "K",
-     "Der Bus fährt jetzt auch am Sonntag. Und wir haben schnelles Internet, darauf bin ich stolz."
+     "E",
+     "Müssen Sie im Alltag auf etwas verzichten?"
     ],
     [
      "T",
-     "Möchten Sie später nach Berlin in den Bundestag?"
+     "Ja, vor einer Prüfung darf ich nicht scharf essen und keinen Kaffee trinken. Der Kaffee fehlt mir am meisten. Parfüm ist auch verboten, denn der Geruch würde die Kollegen stören."
     ],
     [
-     "K",
-     "Nein, ich möchte lieber hier im Dorf bleiben."
+     "E",
+     "Was prüfen Sie außer dem Geschmack?"
+    ],
+    [
+     "T",
+     "Aussehen, Geruch und auch das Geräusch. Bei Chips oder Knäckebrot erwarten wir, dass es kracht. Ist es zu leise, halten wir das Produkt für alt, selbst wenn es ganz frisch ist. Die Hersteller geben viel Geld aus, um das richtige Geräusch zu finden."
+    ],
+    [
+     "E",
+     "Schmeckt teures Essen wirklich besser?"
+    ],
+    [
+     "T",
+     "Nicht unbedingt. Wir testen ja, ohne die Marke zu kennen, und da gewinnt oft das günstige Produkt. Sobald man den Leuten aber die Verpackung zeigt, schmeckt ihnen plötzlich das teure. Wir essen eben auch mit den Augen und mit dem Geldbeutel."
+    ],
+    [
+     "E",
+     "Kritisieren Sie zu Hause auch das Essen Ihrer Frau?"
+    ],
+    [
+     "T",
+     "Das habe ich genau einmal getan. Seitdem koche ich selbst! Meine Frau findet, das sei die beste Folge meines Berufs."
+    ],
+    [
+     "E",
+     "Haben Sie einen Rat für unsere Hörer?"
+    ],
+    [
+     "T",
+     "Essen Sie den ersten Bissen mit geschlossenen Augen. Die meisten wissen gar nicht, wie eine Tomate wirklich schmeckt, weil sie nebenbei auf einen Bildschirm schauen. Und werfen Sie nichts weg, nur weil das Datum abgelaufen ist. Riechen und probieren Sie zuerst, zum Beispiel beim Joghurt!"
+    ],
+    [
+     "E",
+     "Das machen wir. Vielen Dank, Herr Lauterbach!"
     ]
    ],
    "Q": [
     [
-     "Viele Leute im Dorf wollten Bürgermeister werden.",
-     0
+     "Wozu isst Herr Lauterbach zwischendurch Brot?",
+     [
+      "Um den Geschmack zu neutralisieren",
+      "Um satt zu werden",
+      "Um es mit Joghurt zu vergleichen"
+     ]
     ],
     [
-     "Frau Hoffmann hat noch eine andere Arbeit.",
+     "Wie wurde er zum Prüfer?",
+     [
+      "Durch ein gutes Ergebnis bei einem Test",
+      "Durch eine Bewerbung bei einer Schule",
+      "Durch einen Kollegen aus der Molkerei"
+     ]
+    ],
+    [
+     "Worauf verzichtet er besonders ungern?",
+     [
+      "Auf Kaffee",
+      "Auf scharfes Essen",
+      "Auf Parfüm"
+     ]
+    ],
+    [
+     "Was sagt er über Chips?",
+     [
+      "Das Geräusch beeinflusst unser Urteil.",
+      "Laute Chips sind immer frischer.",
+      "Die Herstellung ist sehr billig."
+     ]
+    ],
+    [
+     "Was erfährt man über teure Produkte?",
+     [
+      "Die Verpackung macht sie attraktiver.",
+      "Sie gewinnen fast jeden Test.",
+      "Sie sind meistens gesünder."
+     ]
+    ],
+    [
+     "Was empfiehlt er den Hörern?",
+     [
+      "Sich ganz auf das Essen zu konzentrieren",
+      "Abgelaufene Produkte immer wegzuwerfen",
+      "Tomaten nur im Sommer zu kaufen"
+     ]
+    ]
+   ]
+  },
+  "H3": {
+   "i": "Sie hören im Radio ein Gespräch zum Thema „Kochunterricht als Schulfach?“.",
+   "s": [
+    "Moderator",
+    "Frau Lindgren, Kinderärztin",
+    "Herr Sauer, Lehrer"
+   ],
+   "D": [
+    [
+     "T",
+     "Viele Jugendliche können ein Handy programmieren, aber kein Ei kochen. Sollte Kochen ein Schulfach werden? Ich begrüße Frau Lindgren, Kinderärztin, und Herrn Sauer, der Biologie und Sport unterrichtet. Frau Lindgren, was erleben Sie in Ihrer Praxis?"
+    ],
+    [
+     "K",
+     "Ich sehe Zehnjährige mit Krankheiten, die früher nur Erwachsene hatten. Neulich fragte ich ein Kind nach seinem Lieblingsgemüse. Die Antwort war: Pommes. Es hat das ernst gemeint."
+    ],
+    [
+     "A",
+     "Das wundert mich leider nicht. Trotzdem frage ich mich, was die Schule noch alles leisten soll. Verkehr, Medien, Geld, jetzt auch noch Kochen. Der Tag hat nur eine bestimmte Zahl von Stunden."
+    ],
+    [
+     "T",
+     "Bei uns zu Hause hat immer mein Vater gekocht, und ich durfte die Zwiebeln schneiden. Ich habe es also in der Familie gelernt. Ist das nicht der richtige Ort dafür?"
+    ],
+    [
+     "K",
+     "Im Idealfall schon. Aber wenn beide Eltern bis abends arbeiten, fehlt schlicht die Zeit. Wir dürfen die Kinder nicht dafür bestrafen."
+    ],
+    [
+     "A",
+     "Da stimme ich Ihnen zu. An meiner Schule haben wir einen Garten angelegt. Kinder, die eine Karotte selbst aus der Erde gezogen haben, essen sie auch. Das ging ganz ohne neues Fach."
+    ],
+    [
+     "K",
+     "Das ist ein schönes Projekt, nur erreichen Sie damit bloß die Freiwilligen. Diejenigen, die es am nötigsten hätten, kommen nicht."
+    ],
+    [
+     "T",
+     "Und wer würde das Ganze bezahlen? Eine Schulküche kostet leicht hunderttausend Euro."
+    ],
+    [
+     "A",
+     "Genau. Bei uns ist nicht einmal das Dach der Turnhalle dicht. Zuerst müsste man die Gebäude in Ordnung bringen."
+    ],
+    [
+     "K",
+     "Die Behandlung von Übergewicht kostet uns ein Vielfaches davon. Vorbeugen ist immer billiger als heilen."
+    ],
+    [
+     "A",
+     "Vielleicht könnte man mit einer Projektwoche pro Jahr beginnen und dafür Küchen in Restaurants nutzen. Die stehen vormittags doch leer."
+    ],
+    [
+     "T",
+     "Eine originelle Idee zum Schluss! Vielen Dank, Frau Lindgren und Herr Sauer."
+    ]
+   ],
+   "Q": [
+    [
+     "Manche Kinder kennen sich mit Gemüse nicht aus.",
      1
     ],
     [
-     "Heute fragen die Leute sie um Hilfe.",
+     "Ich habe das Kochen von einem Elternteil gelernt.",
+     0
+    ],
+    [
+     "Die Schule hat schon genug Aufgaben.",
+     2
+    ],
+    [
+     "Freiwillige Angebote erreichen nicht alle.",
      1
     ],
     [
-     "Am Sonntag fährt kein Bus.",
-     0
+     "Auf lange Sicht würde man Geld sparen.",
+     1
     ],
     [
-     "Sie möchte Politikerin in Berlin werden.",
-     0
+     "Man könnte Räume außerhalb der Schule benutzen.",
+     2
+    ]
+   ]
+  },
+  "H4": {
+   "i": "Sie hören einen Vortrag zum Thema „Die Reise unserer Lebensmittel“.",
+   "D": [
+    [
+     "K",
+     "Sehr geehrte Damen und Herren, willkommen im Museum für Landwirtschaft. Mein Name ist Rosa Hellwig. Ich bin auf einem Bauernhof aufgewachsen, habe Geografie studiert und bereite hier die neue Ausstellung vor. Ich möchte Ihnen zeigen, wie weit Ihr Frühstück heute Morgen gereist ist."
+    ],
+    [
+     "K",
+     "Nehmen wir einen einfachen Becher Erdbeerjoghurt. Milch, Erdbeeren, Zucker, Glas, Etikett, Deckel: Wenn man alle Wege zusammenzählt, kommt man auf mehrere tausend Kilometer. Und das bei einem Produkt, auf dem eine Kuh vor einem Bauernhaus abgebildet ist."
+    ],
+    [
+     "K",
+     "Heißt das, dass wir nur noch Produkte aus der Region kaufen sollten? So einfach ist es nicht. Ein Apfel aus unserer Gegend liegt im Mai schon seit sieben Monaten in einem gekühlten Lager. Dafür braucht man viel Energie. Ein frischer Apfel, der mit dem Schiff aus Neuseeland kommt, kann dann eine ähnliche Bilanz haben. Entscheidend ist die Jahreszeit."
+    ],
+    [
+     "K",
+     "Am schlechtesten schneidet alles ab, was mit dem Flugzeug transportiert wird, zum Beispiel frische Erdbeeren im Winter oder Spargel an Weihnachten. Leider steht das auf keiner Verpackung. Ich fordere seit Jahren einen Hinweis darauf, bisher ohne Erfolg."
+    ],
+    [
+     "K",
+     "Überrascht hat mich bei meiner Arbeit, welche Rolle wir selbst spielen. Wer mit dem Auto fünf Kilometer zum Bauernhof fährt, um zehn Eier zu kaufen, verbraucht mehr als das Schiff für dieselbe Menge Lebensmittel. Verbinden Sie den Einkauf also mit anderen Wegen."
+    ],
+    [
+     "K",
+     "Wichtiger als der Transport ist übrigens, was auf dem Teller liegt. Für ein Kilo Rindfleisch werden viel mehr Wasser und Boden benötigt als für ein Kilo Bohnen. Ich esse selbst noch Fleisch, aber nur sonntags, so wie meine Großeltern. Seitdem schmeckt es mir viel besser."
+    ],
+    [
+     "K",
+     "Und noch etwas: Früher kannte man zwanzig Kartoffelsorten im Dorf, heute findet man im Laden vielleicht vier. Hinter dem Museum haben wir einen Acker, auf dem Freiwillige alte Sorten anbauen. Eine davon ist blau, die lieben die Schulklassen besonders."
+    ],
+    [
+     "K",
+     "Die Ausstellung wird am zwölften April eröffnet. Bis dahin suchen wir noch alte Fotos und Rezepte. Schauen Sie doch einmal in den Schubladen Ihrer Großeltern nach! Wir kopieren alles, und Sie bekommen die Originale zurück. Zum Dank erhalten Sie zwei Eintrittskarten. Ich danke Ihnen für Ihr Interesse."
+    ]
+   ],
+   "Q": [
+    [
+     "Woran arbeitet Frau Hellwig zurzeit?",
+     [
+      "An einer Ausstellung",
+      "An einem Buch über Geografie",
+      "An einem Film über Bauern"
+     ]
+    ],
+    [
+     "Was will sie mit dem Joghurt zeigen?",
+     [
+      "Dass viele Transportwege dahinterstehen",
+      "Dass er zu viel Zucker enthält",
+      "Dass er vom Bauernhof kommt"
+     ]
+    ],
+    [
+     "Was sagt sie über Äpfel aus der Region?",
+     [
+      "Sie sind nicht zu jeder Zeit die beste Wahl.",
+      "Sie schmecken besser als alle anderen Äpfel.",
+      "Sie werden im Herbst zu teuer verkauft."
+     ]
+    ],
+    [
+     "Was fordert sie?",
+     [
+      "Einen Hinweis auf Transporte mit dem Flugzeug",
+      "Ein Verbot von Erdbeeren im Winter",
+      "Billigere Preise für Spargel an Weihnachten"
+     ]
+    ],
+    [
+     "Was kritisiert sie am Einkauf auf dem Bauernhof?",
+     [
+      "Die Fahrt mit dem eigenen Auto",
+      "Die hohen Preise für Eier",
+      "Die langen Wartezeiten"
+     ]
+    ],
+    [
+     "Wie isst sie selbst?",
+     [
+      "Einmal in der Woche Fleisch",
+      "Schon lange kein Fleisch mehr",
+      "Jeden Tag Bohnen und Kartoffeln"
+     ]
+    ],
+    [
+     "Was befindet sich hinter dem Museum?",
+     [
+      "Ein Feld mit alten Sorten",
+      "Ein Laden mit Gemüse",
+      "Ein Spielplatz für Schulklassen"
+     ]
+    ],
+    [
+     "Worum bittet sie die Zuhörer?",
+     [
+      "Um alte Bilder und Kochanleitungen",
+      "Um eine Spende für das Museum",
+      "Um Hilfe bei der Eröffnung"
+     ]
     ]
    ]
   },
   "S1": {
-   "i": "Heute Abend kommt ein interessanter Film im Fernsehen. Schreiben Sie Ihrem Freund Emil eine SMS.",
+   "t": "Fertiggerichte oder selbst kochen",
+   "i": "Sie schreiben einen Forumsbeitrag zum Thema „Keine Zeit zum Kochen“.",
    "p": [
-    "Schreiben Sie, welcher Film kommt.",
-    "Laden Sie Emil zu sich ein.",
-    "Nennen Sie die Uhrzeit."
+    "Äußern Sie Ihre Meinung dazu, dass viele Menschen Fertiggerichte essen.",
+    "Nennen Sie Gründe für dieses Verhalten.",
+    "Nennen Sie andere Möglichkeiten, sich im Alltag zu ernähren.",
+    "Nennen Sie Vorteile dieser Möglichkeiten."
    ],
-   "m": "Hallo Emil, heute Abend kommt ein toller Krimi aus Schweden im Fernsehen. Möchtest du zu mir kommen? Der Film beginnt um 20.15 Uhr. Ich mache Pizza. Bis später! …"
+   "m": "In vielen Haushalten kommt abends nur noch eine Tiefkühlpizza auf den Tisch. Ich kann das verstehen, finde es auf Dauer aber nicht gut, denn Fertiggerichte enthalten oft zu viel Salz und Zucker.\n\nDer wichtigste Grund ist sicherlich der Zeitmangel. Wer bis sieben Uhr arbeitet, möchte nicht noch eine Stunde in der Küche stehen. Hinzu kommt, dass viele junge Leute nie gelernt haben, wie man kocht. Fertigprodukte sind außerdem bequem und nicht teuer.\n\nEs gibt aber andere Möglichkeiten. Man kann am Wochenende größere Mengen vorkochen und einen Teil einfrieren. Freunde oder Nachbarn könnten sich abwechseln, indem jeder an einem Tag für alle kocht. Auch eine gute Kantine ist eine Lösung.\n\nAuf diese Weise ernährt man sich gesünder, ohne viel Zeit zu verlieren. Man spart Geld und weiß genau, was man isst. Gemeinsames Essen tut zudem der Seele gut.\n\nIch bin deshalb der Meinung, dass man öfter selbst kochen sollte, statt nur Packungen zu öffnen. Es muss ja nicht jeden Tag sein."
   },
   "S2": {
-   "i": "Sie haben die „Morgenzeitung“ bestellt, aber sie kommt nicht. Schreiben Sie eine E-Mail an Frau Lorenz vom Kundenservice.",
+   "i": "Sie arbeiten in einem Café. Am Sonntag sollen Sie bei einer großen Geburtstagsfeier bedienen, aber an diesem Tag haben Sie schon lange eine Reise geplant. Schreiben Sie eine Nachricht an Ihre Chefin, Frau Holtmann.",
    "p": [
-    "Schreiben Sie, was das Problem ist.",
-    "Schreiben Sie, seit wann das so ist.",
-    "Bitten Sie um eine Lösung."
+    "Zeigen Sie Verständnis dafür, dass am Sonntag viele Mitarbeiter gebraucht werden.",
+    "Beschreiben Sie Ihre Situation.",
+    "Machen Sie einen Vorschlag für eine andere Lösung.",
+    "Bitten Sie um eine Antwort."
    ],
-   "m": "Sehr geehrte Frau Lorenz,\nich habe im März Ihre Zeitung bestellt. Seit Montag bekomme ich aber keine Zeitung mehr. Mein Nachbar bekommt sie jeden Tag. Können Sie das bitte prüfen und mir die Zeitungen schicken?\nMit freundlichen Grüßen\n…"
+   "m": "Sehr geehrte Frau Holtmann,\n\nim neuen Dienstplan habe ich gesehen, dass ich am Sonntag bei der Geburtstagsfeier bedienen soll. Achtzig Gäste sind sehr viel, und ich verstehe, dass Sie an diesem Tag jede Hand brauchen.\n\nIch habe jedoch schon vor drei Monaten eine Reise nach Prag gebucht und mir den Tag damals auch von Herrn Baum bestätigen lassen. Die Fahrkarten kann ich leider nicht zurückgeben.\n\nIch möchte Sie aber nicht allein lassen. Meine Kollegin Nadine hat mir gesagt, dass sie am Sonntag gern arbeiten würde. Dafür übernehme ich ihre Schicht am nächsten Mittwoch. Außerdem könnte ich am Freitagabend nach meinem Dienst länger bleiben, um die Tische zu decken und die Getränke vorzubereiten.\n\nWären Sie mit diesem Tausch einverstanden? Über eine kurze Antwort bis Donnerstag würde ich mich sehr freuen.\n\nMit freundlichen Grüßen\n[Ihr Name]"
   },
   "P1": [
-   "Fernsehen?",
-   "Internet?",
-   "Zeitung?",
-   "Lieblingsfilm?"
+   [
+    "Formen der Ernährung",
+    [
+     "Beschreiben Sie mehrere Formen (zum Beispiel vegetarisch, regional, mit Fertiggerichten).",
+     "Beschreiben Sie eine Form genauer.",
+     "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+    ]
+   ],
+   [
+    "Essen außer Haus",
+    [
+     "Beschreiben Sie mehrere Möglichkeiten (zum Beispiel Kantine, Restaurant, Lieferdienst).",
+     "Beschreiben Sie eine Möglichkeit genauer.",
+     "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+    ]
+   ]
   ],
   "P2": {
-   "q": "Welche Medien benutzen Sie?",
+   "q": "Sollte es in Schulen und Kantinen einen fleischfreien Tag pro Woche geben?",
    "p": [
-    "Handy?",
-    "Wie oft?",
-    "Nachrichten?",
-    "Musik?"
-   ]
-  },
-  "P3": {
-   "i": "Sie möchten am Sonntag zusammen ins Kino gehen. Finden Sie einen Termin.",
-   "A": [
-    [
-     "10–12 Uhr",
-     "Brunch mit Freunden"
-    ],
-    [
-     "14–16 Uhr",
-     "Oma besuchen"
-    ],
-    [
-     "20–21 Uhr",
-     "Videoanruf"
-    ]
-   ],
-   "B": [
-    [
-     "11–13 Uhr",
-     "Wohnung aufräumen"
-    ],
-    [
-     "16–17 Uhr",
-     "Hund ausführen"
-    ],
-    [
-     "19.30–21 Uhr",
-     "Krimi im Fernsehen"
-    ]
-   ],
-   "r": "Zum Beispiel um 17 Uhr: Dann haben beide Zeit bis 19.30 Uhr."
-  },
-  "M": {
-   "q": [
-    [
-     "Was sehen Sie gern im Fernsehen?",
-     "Ich sehe gern Krimis und Fußball."
-    ],
-    [
-     "Wie oft sind Sie im Internet?",
-     "Jeden Tag, ungefähr zwei Stunden."
-    ],
-    [
-     "Lesen Sie eine Zeitung?",
-     "Ja, aber nicht auf Papier. Ich lese sie auf dem Handy."
-    ],
-    [
-     "Welcher Film gefällt Ihnen am besten?",
-     "Ich mag alte Filme, vor allem Komödien."
-    ]
-   ],
-   "t": "Ich benutze jeden Tag verschiedene Medien. Am wichtigsten ist für mich das Handy. Wenn ich morgens aufstehe, lese ich zuerst meine Nachrichten. Im Bus höre ich Musik oder deutsche Podcasts. Bei der Arbeit brauche ich den Computer, denn viele Informationen werden per E-Mail geschickt. Am Abend sehe ich mit meinen Eltern die Nachrichten im Fernsehen. Zeitungen kaufe ich fast nie, weil ich alles im Internet finde. Manchmal bin ich zu lange online. Deshalb mache ich das Handy beim Essen immer aus.",
-   "d": [
-    "Am Sonntag läuft ein neuer Film. Gehen wir zusammen ins Kino? Er kommt um 12 Uhr.",
-    "Um 12 Uhr räume ich die Wohnung auf. Gibt es auch später einen Film?",
-    "Ja, um 14 Uhr. Ach, da besuche ich aber meine Oma.",
-    "Und nach 16 Uhr?",
-    "Ab 16 Uhr habe ich Zeit. Und du?",
-    "Ich muss noch mit dem Hund gehen, aber um 17 Uhr kann ich.",
-    "Gut. Der Film beginnt um 17 Uhr und dauert zwei Stunden.",
-    "Perfekt, denn um halb acht möchte ich zu Hause den Krimi sehen. Bis Sonntag!"
+    "Gesundheit",
+    "Umwelt und Tierschutz",
+    "Freiheit der Entscheidung",
+    "Situation in Ihrem Heimatland"
    ]
   }
  },
  {
   "n": 9,
-  "t": "Ideen und Produkte",
-  "s": "Erfindungen, Technik, Reklamation",
+  "t": "Aus der Welt der Wirtschaft",
   "G": [
    [
-    "Das Telefon ___ im 19. Jahrhundert erfunden.",
+    "___ der schlechten Auftragslage musste die Firma zwanzig Mitarbeiter entlassen.",
     [
-     "wurde",
-     "wird",
-     "wurden",
+     "Aufgrund",
+     "Dank",
+     "Weil",
+     "Mithilfe"
+    ],
+    "aufgrund + Genitiv nennt einen Grund; dank benutzt man nur bei etwas Positivem."
+   ],
+   [
+    "___ einer guten Geschäftsidee wurde sie schnell erfolgreich.",
+    [
+     "Dank",
+     "Trotz",
+     "Obwohl",
+     "Da"
+    ],
+    "dank + Genitiv (oder Dativ) nennt einen positiven Grund."
+   ],
+   [
+    "___ einer neuen Software werden die Rechnungen jetzt schneller geschrieben.",
+    [
+     "Mithilfe",
+     "Weil",
+     "Indem",
+     "Infolgedessen"
+    ],
+    "mithilfe + Genitiv nennt das Mittel."
+   ],
+   [
+    "___ dem Bericht ist der Umsatz im letzten Jahr leicht gestiegen.",
+    [
+     "Laut",
+     "Aufgrund",
+     "Mithilfe",
+     "Indem"
+    ],
+    "laut + Dativ (oder Genitiv) nennt die Quelle einer Information."
+   ],
+   [
+    "Die Preise sind so stark gestiegen, ___ viele Kunden weniger kaufen.",
+    [
+     "dass",
+     "sodass",
+     "weil",
+     "damit"
+    ],
+    "so + Adverb im Hauptsatz, dann dass im Nebensatz"
+   ],
+   [
+    "Das Unternehmen hat hohe Schulden, ___ bekommt es keinen Kredit mehr.",
+    [
+     "folglich",
+     "sodass",
+     "weil",
+     "infolge"
+    ],
+    "folglich steht im Hauptsatz auf Position 1, danach folgt das Verb."
+   ],
+   [
+    "___ der steigenden Energiekosten erhöhen viele Betriebe ihre Preise.",
+    [
+     "Infolge",
+     "Folglich",
+     "Sodass",
+     "Deswegen"
+    ],
+    "infolge + Genitiv"
+   ],
+   [
+    "Der Vertrag ist zu kompliziert, ___ ihn ohne Hilfe zu verstehen.",
+    [
+     "um",
+     "dass",
+     "ohne",
+     "damit"
+    ],
+    "zu + Adjektiv, um … zu: Etwas ist deshalb nicht möglich."
+   ],
+   [
+    "Der Preis wird ___ Angebot und Nachfrage bestimmt.",
+    [
+     "durch",
+     "mit",
+     "aus",
+     "bei"
+    ],
+    "durch + Akkusativ nennt im Passiv die Ursache."
+   ],
+   [
+    "Was machst du ___ hier? Ich dachte, du bist auf Dienstreise!",
+    [
+     "denn",
+     "ja",
+     "halt",
+     "eben"
+    ],
+    "denn in Fragen zeigt Interesse oder Überraschung."
+   ],
+   [
+    "Komm ___ mit zur Messe, das wird bestimmt interessant!",
+    [
+     "doch",
+     "denn",
+     "eigentlich",
+     "etwa"
+    ],
+    "doch macht eine Aufforderung freundlicher."
+   ],
+   [
+    "Das ist ___ teuer! Damit habe ich nicht gerechnet.",
+    [
+     "aber",
+     "denn",
+     "etwa",
+     "halt"
+    ],
+    "aber in Ausrufen zeigt Überraschung."
+   ],
+   [
+    "Du hast die falsche Rechnung doch nicht ___ schon bezahlt?",
+    [
+     "etwa",
+     "denn",
+     "eben",
+     "halt"
+    ],
+    "etwa in Fragen: Der Sprecher hofft, dass die Antwort Nein ist."
+   ],
+   [
+    "Ohne Kredit geht es nicht. Da kann man ___ nichts machen.",
+    [
+     "eben",
+     "denn",
+     "etwa",
+     "mal"
+    ],
+    "eben (oder halt): Man kann die Situation nicht ändern."
+   ],
+   [
+    "Die Nachfrage war gering. ___ wurde die Produktion eingestellt.",
+    [
+     "Infolgedessen",
+     "Sodass",
+     "Infolge",
+     "Aufgrund"
+    ],
+    "infolgedessen verbindet zwei Hauptsätze und steht hier auf Position 1."
+   ]
+  ],
+  "L1": {
+   "i": "Sie lesen in einem Forum, wie Menschen mit Geld und Arbeit umgehen.",
+   "P": [
+    [
+     "Mareike",
+     "Ich habe mit fünfundzwanzig einen Laden für gebrauchte Kinderkleidung eröffnet. Die Bank wollte mir keinen Kredit geben, also habe ich Freunde und Bekannte gefragt. Jeder hat ein wenig geliehen, und nach drei Jahren hatte ich alles zurückgezahlt. Reich bin ich nicht. Aber wenn ich morgens die Tür aufschließe, weiß ich, dass das hier mir gehört. Dieses Gefühl kann man mit keinem Gehalt vergleichen."
+    ],
+    [
+     "Osman",
+     "In unserer Familie wurde über Geld nie gesprochen, das galt als unhöflich. Deshalb hatte ich keine Ahnung, als ich mein erstes Gehalt bekam. Ich habe drei Verträge für Handys und zwei Versicherungen unterschrieben, die ich nicht brauchte. Heute schreibe ich jede Ausgabe in ein kleines Heft. Meinen Kindern gebe ich seit der ersten Klasse Taschengeld, damit sie es früher lernen als ich."
+    ],
+    [
+     "Regine",
+     "Als unsere Fabrik verkauft wurde, haben alle mit Entlassungen gerechnet. Ich war damals im Betriebsrat und habe wochenlang mit den neuen Eigentümern verhandelt. Am Ende haben wir auf einen Teil des Weihnachtsgeldes verzichtet, dafür konnten alle bleiben. Einige Kollegen waren wütend auf mich. Heute, sechs Jahre später, schreibt die Firma wieder Gewinne, und das Weihnachtsgeld gibt es auch wieder in voller Höhe."
+    ],
+    [
+     "Thilo",
+     "Mit vierzig hatte ich ein großes Haus, zwei Autos und keine Zeit. Dann habe ich ausgerechnet, wie wenig ich eigentlich brauche. Ich habe das Haus verkauft und arbeite jetzt nur noch drei Tage pro Woche. Viele halten mich für verrückt. Mein ehemaliger Chef ruft immer noch manchmal an und bietet mir eine Stelle an. Ich bedanke mich dann höflich und gehe angeln."
+    ]
+   ],
+   "Q": [
+    [
+     "Wer hat ohne die Bank ein Geschäft gegründet?",
+     0
+    ],
+    [
+     "Wer möchte, dass die Kinder früh mit Geld umgehen lernen?",
+     1
+    ],
+    [
+     "Wer hat Arbeitsplätze gerettet?",
+     2
+    ],
+    [
+     "Wer hat freiwillig auf Wohlstand verzichtet?",
+     3
+    ],
+    [
+     "Wer kontrolliert genau, wofür Geld ausgegeben wird?",
+     1
+    ],
+    [
+     "Wer wurde von Kollegen kritisiert?",
+     2
+    ],
+    [
+     "Wer ist stolz auf etwas Eigenes?",
+     0
+    ],
+    [
+     "Wer hat aus Unwissen schlechte Verträge abgeschlossen?",
+     1
+    ],
+    [
+     "Wer lehnt immer wieder Angebote ab?",
+     3
+    ]
+   ]
+  },
+  "L2": {
+   "h": "Eine Firma ohne Chef",
+   "x": [
+    "In der Druckerei Farbklang in Kassel sucht man das Büro des Geschäftsführers vergeblich. {1} Die neunzehn Beschäftigten besitzen den Betrieb gemeinsam, und jede Stimme zählt gleich viel.",
+    "Vor zehn Jahren sah die Zukunft düster aus. {2} Seine beiden Töchter wollten die Druckerei nicht übernehmen, und ein Käufer war nicht in Sicht.",
+    "Bei einem Grillabend entstand dann die rettende Idee. {3} Jeder brachte fünftausend Euro mit, den Rest lieh eine kleine Bank.",
+    "Der Anfang war mühsam. {4} Manchmal diskutierte man bis Mitternacht darüber, welcher Drucker angeschafft werden sollte.",
+    "Inzwischen haben sie daraus gelernt. {5} Nur über große Ausgaben und neue Kollegen stimmen noch alle gemeinsam ab.",
+    "Der wirtschaftliche Erfolg gibt ihnen recht. {6} Ein Teil davon wird jedes Jahr verteilt, und zwar an alle in gleicher Höhe, vom Auszubildenden bis zur Buchhalterin."
+   ],
+   "S": [
+    "Es gibt nämlich keinen.",
+    "Der damalige Besitzer war zweiundsiebzig und schwer krank.",
+    "Warum kaufen wir die Firma nicht einfach selbst, fragte eine Setzerin.",
+    "Weil alle bei allem mitreden wollten, dauerte jede Entscheidung ewig.",
+    "Für die täglichen Fragen sind jetzt kleine Gruppen zuständig.",
+    "Seit vier Jahren macht die Druckerei einen ordentlichen Gewinn.",
+    "Aus diesem Grund werden dort nur noch Bücher verkauft.",
+    "Seine Töchter leiten das Unternehmen seither sehr streng."
+   ]
+  },
+  "L3": {
+   "h": "Das Dorf mit dem eigenen Geld",
+   "x": [
+    "Wer in Oberau beim Friseur bezahlt, holt oft einen grünen Schein aus der Tasche. Er sieht aus wie echtes Geld, zeigt aber statt einer Brücke die Dorfkirche und heißt Taler. Tausend Einwohner, zwei Dutzend Geschäfte und sogar der Zahnarzt nehmen ihn an. In der Nachbarstadt dagegen ist er wertlos, und genau das ist der Sinn der Sache.",
+    "Erfunden hat den Taler Hanna Lechner, die frühere Leiterin der Dorfbank. Als vor neun Jahren die Metzgerei schloss, begann sie nachzurechnen. Von zehn Euro, die im Ort verdient wurden, flossen acht sofort wieder hinaus, in Einkaufszentren und ins Internet. „Unser Geld machte Urlaub und kam nicht zurück“, sagt sie. Also brauchte man ein Geld, das zu Hause bleibt.",
+    "Die Regeln sind schnell erklärt. Einen Taler bekommt man für einen Euro. Tauscht ein Händler die Scheine wieder zurück, behält der Verein fünf Prozent. Deshalb geben die meisten Geschäftsleute ihre Taler lieber weiter: Der Bäcker bezahlt damit den Maler, der Maler isst im Gasthof, der Wirt kauft Eier beim Bauern. Mit den Gebühren unterstützt der Verein die Feuerwehr und den Kindergarten.",
+    "Am Anfang wurde das Projekt belächelt. Eine Zeitung schrieb von Spielgeld, und die Behörden schickten einen Prüfer. Er blieb zwei Tage und fand nichts zu beanstanden. Später, so erzählt man sich, habe er selbst einen Taler mitgenommen, als Andenken für seinen Schreibtisch.",
+    "Die Wirtschaftsprofessorin Dagmar Rühl hat das Dorf untersucht. Ob der Taler wirklich neue Arbeitsplätze geschaffen habe, lasse sich kaum beweisen, meint sie. Messbar sei jedoch, dass die Menschen häufiger im Ort einkaufen. Noch wichtiger findet sie, dass wieder über Wirtschaft geredet werde, am Stammtisch ebenso wie in der Schule.",
+    "Eine neue Metzgerei gibt es inzwischen auch. Der junge Besitzer stammt aus Hamburg und hatte in einem Film vom Taler gehört. Nur eines bedauert Lechner: Eine Karte zum Bezahlen, wie sie die Jugendlichen gern hätten, können sie sich nicht leisten. Das System wäre teurer als alles, was der Verein in zehn Jahren einnimmt."
+   ],
+   "Q": [
+    [
+     "Was ist das Besondere am Taler?",
+     [
+      "Man kann ihn nur im Ort benutzen.",
+      "Man kann ihn überall in Euro umtauschen.",
+      "Man bekommt ihn nur beim Friseur."
+     ]
+    ],
+    [
+     "Welches Problem wollte Hanna Lechner lösen?",
+     [
+      "Das Geld wurde vor allem anderswo ausgegeben.",
+      "Die Dorfbank hatte zu wenige Kunden.",
+      "Die Bewohner verdienten zu wenig Geld."
+     ]
+    ],
+    [
+     "Warum tauschen Händler die Taler selten zurück?",
+     [
+      "Weil sie dabei etwas verlieren",
+      "Weil der Verein es verboten hat",
+      "Weil der Umtausch zu lange dauert"
+     ]
+    ],
+    [
+     "Was ergab die Kontrolle durch die Behörden?",
+     [
+      "Es war alles in Ordnung.",
+      "Das Projekt musste geändert werden.",
+      "Der Prüfer hielt den Taler für Spielgeld."
+     ]
+    ],
+    [
+     "Was hält Dagmar Rühl für besonders positiv?",
+     [
+      "Dass sich die Leute mit Wirtschaft beschäftigen",
+      "Dass viele neue Arbeitsplätze entstanden sind",
+      "Dass die Schule mehr Geld bekommt"
+     ]
+    ],
+    [
+     "Was ist für den Verein zu teuer?",
+     [
+      "Eine elektronische Form des Bezahlens",
+      "Ein Film über das Dorf",
+      "Eine eigene Metzgerei"
+     ]
+    ]
+   ]
+  },
+  "L4": {
+   "i": "Eine Zeitschrift fragt: Sollte jeder ein Grundeinkommen vom Staat bekommen?",
+   "T": [
+    "Wer morgens weiß, dass die Miete gesichert ist, kann mutiger leben. Viele würden sich endlich trauen, eine Firma zu gründen oder noch einmal eine Ausbildung zu machen. Angst ist ein schlechter Ratgeber.",
+    "Achtzig Millionen Menschen, jeden Monat tausend Euro, rechnen Sie das einmal aus! Dafür müsste man die Steuern gewaltig erhöhen. Schöne Träume sind das eine, die Kasse ist das andere.",
+    "Warum sollte eine Zahnärztin mit drei Häusern Geld vom Staat bekommen? Man sollte denen helfen, die es brauchen, und denen dafür ordentlich. Gleiches Geld für alle ist gerade nicht gerecht.",
+    "Ich pflege seit sechs Jahren meinen Vater. Das ist harte Arbeit, aber niemand bezahlt mich dafür. Mit einem Grundeinkommen würde die Gesellschaft auch solche Leistungen endlich anerkennen.",
+    "Wenn man fürs Nichtstun bezahlt wird, bleibt mancher im Bett. Wer räumt dann den Müll weg, und wer putzt nachts die Büros? Ohne Druck funktioniert unsere Wirtschaft leider nicht.",
+    "In Finnland hat man es zwei Jahre lang mit Arbeitslosen ausprobiert. So sollten wir es auch machen: erst mit einer kleinen Gruppe beginnen, dann auswerten und danach entscheiden.",
+    "Mein Sparbuch bringt fast keine Zinsen mehr. Früher hat man mit hundert Mark angefangen und sich über jedes Jahr gefreut. Jetzt liegt das Geld einfach nur da.",
+    "Unsere Tochter verkauft auf dem Flohmarkt selbst gemachten Schmuck. Am letzten Sonntag hat sie vierzig Euro verdient. Davon will sie sich ein Skateboard kaufen."
+   ],
+   "H": [
+    "Sicherheit macht frei",
+    "Das kann niemand bezahlen",
+    "Hilfe nur für Bedürftige",
+    "Anerkennung für unbezahlte Arbeit",
+    "Dann will keiner mehr arbeiten",
+    "Zuerst im Kleinen testen"
+   ]
+  },
+  "L5": {
+   "h": "Bedingungen der Sparbank Nordstern",
+   "i": "Sie eröffnen ein Konto und lesen die Bedingungen der Bank.",
+   "H": [
+    "Verlust der Karte",
+    "Kontoauszüge",
+    "Kündigung des Kontos",
+    "Überziehung des Kontos",
+    "Zinsen",
+    "Überweisungen ins Ausland",
+    "Änderung persönlicher Daten",
+    "Schließfächer"
+   ],
+   "P": [
+    "Stellt der Inhaber fest, dass sie gestohlen wurde oder nicht mehr auffindbar ist, hat er dies der Bank sofort telefonisch zu melden. Bis zur Sperrung haftet er für Schäden bis zu 50 Euro. Wurde die Geheimzahl zusammen mit ihr aufbewahrt, trägt er den gesamten Schaden.",
+    "Eine Übersicht über alle Buchungen wird monatlich elektronisch zur Verfügung gestellt. Auf Wunsch wird sie gegen eine Gebühr per Post zugesandt. Fehlerhafte Buchungen sind innerhalb von sechs Wochen schriftlich zu beanstanden, andernfalls gelten sie als genehmigt.",
+    "Der Vertrag kann von der Kundin oder dem Kunden jederzeit ohne Einhaltung einer Frist beendet werden. Die Bank hat eine Frist von zwei Monaten zu beachten. Ein vorhandenes Guthaben wird auf eine andere, von Ihnen zu nennende Verbindung überwiesen."
+   ]
+  },
+  "H1": [
+   {
+    "D": [
+     [
+      "E",
+      "Kundendienst der Stadtsparkasse, Lange, guten Tag."
+     ],
+     [
+      "T",
+      "Guten Tag, Hoffmann. Ich habe auf meinem Konto eine Abbuchung über neunzig Euro gefunden, die ich nicht verstehe."
+     ],
+     [
+      "E",
+      "Wann war das denn?"
+     ],
+     [
+      "T",
+      "Am dritten März. Da steht nur eine Nummer, kein Name."
+     ],
+     [
+      "E",
+      "Ich sehe es. Das ist der Jahresbeitrag für Ihre Kreditkarte."
+     ],
+     [
+      "T",
+      "Ach so! Dabei benutze ich die Karte überhaupt nicht."
+     ],
+     [
+      "E",
+      "Dann können Sie sie kündigen. Ich schicke Ihnen das Formular zu, Sie müssen es nur unterschreiben."
+     ]
+    ],
+    "rf": [
+     "Die Bank hat einen Fehler gemacht.",
+     0
+    ],
+    "q": [
+     "Was bekommt Herr Hoffmann von der Bank?",
+     [
+      "Ein Formular für die Kündigung",
+      "Eine neue Kreditkarte",
+      "Neunzig Euro zurück"
+     ]
+    ]
+   },
+   {
+    "D": [
+     [
+      "K",
+      "Du, Stefan, stimmt es, dass du deine Stelle gekündigt hast?"
+     ],
+     [
+      "A",
+      "Ja, zum ersten Juli. Meine Schwester und ich machen eine Fahrradwerkstatt auf."
+     ],
+     [
+      "K",
+      "Mutig! Habt ihr denn schon einen Raum?"
+     ],
+     [
+      "A",
+      "Eine alte Garage am Kanal. Sie ist zwar klein, aber dafür billig. Das Schwierigste war, die Genehmigung zu bekommen. Jetzt fehlt uns nur noch ein guter Name."
+     ],
+     [
+      "K",
+      "Wie wäre es mit Kettenreaktion?"
+     ],
+     [
+      "A",
+      "Das ist genial! Darf ich das meiner Schwester vorschlagen?"
+     ]
+    ],
+    "rf": [
+     "Stefan will allein ein Geschäft eröffnen.",
+     0
+    ],
+    "q": [
+     "Was brauchen sie noch für die Werkstatt?",
+     [
+      "Eine Bezeichnung",
+      "Eine Erlaubnis",
+      "Einen Raum"
+     ]
+    ]
+   },
+   {
+    "D": [
+     [
+      "E",
+      "Und nun die Wirtschaftsnachrichten. Der Autohersteller Wendt baut sein Werk in Zwickau aus. Bis zum Ende des nächsten Jahres sollen dort sechshundert neue Stellen entstehen. Gesucht werden vor allem Elektroniker. Die Gewerkschaft begrüßte die Entscheidung, fordert aber höhere Löhne. Schlechter sieht es bei der Kaufhauskette Mertens aus: Vier Häuser müssen im Herbst schließen. Die Beschäftigten sollen in anderen Filialen Arbeit bekommen. Und jetzt zum Wetter."
+     ]
+    ],
+    "rf": [
+     "Der Autohersteller braucht neue Mitarbeiter.",
+     1
+    ],
+    "q": [
+     "Was passiert mit den Angestellten der Kaufhäuser?",
+     [
+      "Sie sollen in anderen Häusern arbeiten.",
+      "Sie bekommen ab Herbst einen höheren Lohn.",
+      "Sie werden zu Elektronikern ausgebildet."
+     ]
+    ]
+   },
+   {
+    "D": [
+     [
+      "T",
+      "Frau Simon, der Kunde aus Bremen hat die Rechnung immer noch nicht bezahlt."
+     ],
+     [
+      "E",
+      "Schon wieder? Wie lange warten wir denn schon?"
+     ],
+     [
+      "T",
+      "Seit sieben Wochen. Zwei Mahnungen habe ich bereits geschickt. Soll ich den Anwalt einschalten?"
+     ],
+     [
+      "E",
+      "Nein, noch nicht. Herr Paulsen ist seit zwanzig Jahren unser Kunde. Ich rufe ihn lieber persönlich an, vielleicht hat er Schwierigkeiten."
+     ],
+     [
+      "T",
+      "Gut. Ich lege Ihnen die Unterlagen auf den Tisch."
+     ]
+    ],
+    "rf": [
+     "Der Kunde bestellt zum ersten Mal bei der Firma.",
+     0
+    ],
+    "q": [
+     "Was will Frau Simon tun?",
+     [
+      "Mit dem Kunden sprechen",
+      "Eine dritte Mahnung schreiben",
+      "Einen Anwalt beauftragen"
+     ]
+    ]
+   },
+   {
+    "D": [
+     [
+      "A",
+      "Guten Tag, Frau Kowalski, hier ist die Agentur für Arbeit, mein Name ist Lehmann. Sie interessieren sich für unseren Kurs zur Unternehmensgründung. Eine Teilnehmerin hat abgesagt, deshalb ist kurzfristig ein Platz frei geworden. Der Kurs beginnt schon am kommenden Montag um neun Uhr und dauert zwei Wochen. Die Kosten übernehmen wir. Sie bräuchten nur eine kurze Beschreibung Ihrer Geschäftsidee, eine Seite genügt. Bitte sagen Sie mir bis Donnerstag, ob Sie den Platz möchten."
+     ]
+    ],
+    "rf": [
+     "Der Kurs ist für Frau Kowalski kostenlos.",
+     1
+    ],
+    "q": [
+     "Was muss Frau Kowalski vorbereiten?",
+     [
+      "Einen kurzen Text über ihre Idee",
+      "Eine Liste mit allen Kosten",
+      "Einen Vortrag für den ersten Tag"
+     ]
+    ]
+   }
+  ],
+  "H2": {
+   "i": "Sie hören im Radio ein Interview mit einer Unternehmerin.",
+   "D": [
+    [
+     "T",
+     "Guten Tag und willkommen bei „Mut zur Idee“. Heute ist Isolde Krämer bei mir. Sie hat mit achtundsechzig Jahren eine Firma gegründet, in der Großmütter Kuchen backen. Frau Krämer, andere genießen in diesem Alter ihren Ruhestand!"
+    ],
+    [
+     "E",
+     "Guten Tag! Das habe ich ja versucht, genau vier Monate lang. Ich war vorher Schulsekretärin, um mich herum waren immer sechshundert Kinder. Und plötzlich war es still. Ich habe dreimal am Tag Staub gewischt, wo gar keiner war."
+    ],
+    [
+     "T",
+     "Wie kam es zu der Firma?"
+    ],
+    [
+     "E",
+     "Mein Enkel studiert und wohnt in einem Wohnheim. Ich habe ihm immer Kuchen geschickt, und irgendwann schrieb er: Oma, alle hier wollen auch einen. Er hat dann eine Internetseite gebaut. In der ersten Woche hatten wir vierzig Bestellungen und nur einen Ofen."
+    ],
+    [
+     "T",
+     "Und wer backt heute alles mit?"
+    ],
+    [
+     "E",
+     "Wir sind vierzehn Frauen und zwei Männer. Die Jüngste ist einundsechzig, der Älteste sechsundachtzig. Er war Kapitän und kann nur einen einzigen Kuchen, aber der ist göttlich. Alle bekommen einen Lohn, darauf lege ich Wert. Von schönen Worten kann man sich nichts kaufen."
+    ],
+    [
+     "T",
+     "Was war am Anfang das größte Hindernis?"
+    ],
+    [
+     "E",
+     "Die Vorschriften. Man darf nicht einfach in der eigenen Küche für andere backen. Wir mussten einen Raum mieten, mit speziellen Waschbecken und Lüftung. Die Banken haben mich angelächelt und nach Hause geschickt. Am Ende hat mir mein Bruder das Geld geliehen."
+    ],
+    [
+     "T",
+     "Gab es auch Fehler?"
+    ],
+    [
+     "E",
+     "Und ob! Im zweiten Jahr wollten wir unbedingt wachsen und haben ein Kaufhaus beliefert. Dreihundert Kuchen am Tag! Niemand hat mehr gelacht. Nach einem halben Jahr habe ich den Vertrag beendet. Seitdem gilt: Um vierzehn Uhr ist Schluss."
+    ],
+    [
+     "T",
+     "Was unterscheidet Sie von einer normalen Bäckerei?"
+    ],
+    [
+     "E",
+     "In jedem Paket liegt ein handgeschriebener Brief mit einer Geschichte. Manche Kunden schreiben zurück. Eine junge Frau hat ihre Ersatzoma bei uns gefunden, die beiden fahren jetzt zusammen in den Urlaub."
+    ],
+    [
+     "T",
+     "Denken Sie manchmal ans Aufhören?"
+    ],
+    [
+     "E",
+     "Nächstes Jahr übernimmt meine Nichte die Buchhaltung, Zahlen mochte ich noch nie. Aber backen werde ich, solange ich den Teig rühren kann. Kommen Sie vorbei, heute gibt es Kirschstreusel!"
+    ],
+    [
+     "T",
+     "Das lasse ich mir nicht zweimal sagen. Vielen Dank, Frau Krämer!"
+    ]
+   ],
+   "Q": [
+    [
+     "Wie fühlte sich Frau Krämer am Anfang des Ruhestands?",
+     [
+      "Sie hatte zu wenig zu tun.",
+      "Sie genoss die ungewohnte Ruhe.",
+      "Sie wollte wieder in der Schule arbeiten."
+     ]
+    ],
+    [
+     "Wer gab den Anstoß zur Firma?",
+     [
+      "Ihr Enkel",
+      "Ihr Bruder",
+      "Ihre Nichte"
+     ]
+    ],
+    [
+     "Was ist ihr bei den Mitarbeitern wichtig?",
+     [
+      "Dass sie bezahlt werden",
+      "Dass sie viele Kuchen backen können",
+      "Dass sie unter siebzig sind"
+     ]
+    ],
+    [
+     "Wie hat sie den Start finanziert?",
+     [
+      "Mit Geld aus der Familie",
+      "Mit dem Kredit einer Bank",
+      "Mit den ersten Bestellungen"
+     ]
+    ],
+    [
+     "Was sagt sie über die Zusammenarbeit mit dem Kaufhaus?",
+     [
+      "Der Druck war zu groß.",
+      "Der Verdienst war zu gering.",
+      "Das Kaufhaus hat gekündigt."
+     ]
+    ],
+    [
+     "Was ist an den Paketen besonders?",
+     [
+      "Es liegt ein persönlicher Brief darin.",
+      "Es liegt ein Rezept für zu Hause darin.",
+      "Sie werden von Großmüttern gebracht."
+     ]
+    ]
+   ]
+  },
+  "H3": {
+   "i": "Sie hören im Radio ein Gespräch zum Thema „Bald nur noch Karte: Verschwindet das Bargeld?“.",
+   "s": [
+    "Moderatorin",
+    "Herr Aydin, Kioskbesitzer",
+    "Frau Kerner, Expertin für Finanzen"
+   ],
+   "D": [
+    [
+     "K",
+     "Immer mehr Menschen zahlen mit Karte oder Handy. Brauchen wir Münzen und Scheine überhaupt noch? Bei mir sind Herr Aydin, der einen Kiosk am Bahnhof betreibt, und Frau Kerner, die Verbraucher in Geldfragen berät. Herr Aydin, wie bezahlen Ihre Kunden?"
+    ],
+    [
+     "T",
+     "Etwa die Hälfte bar, die andere Hälfte mit Karte. Bei einem Kaugummi für einen Euro zahle ich allerdings eine Gebühr für jede Buchung. Da bleibt mir vom Gewinn kaum etwas."
+    ],
+    [
+     "E",
+     "Das ist ein echtes Problem für kleine Geschäfte. Man darf aber auch die Kosten des Bargelds nicht vergessen. Es muss gezählt, transportiert und versichert werden, nur spricht darüber niemand."
+    ],
+    [
+     "K",
+     "Ich ertappe mich dabei, dass ich mit der Karte viel mehr ausgebe. Am Monatsende wundere ich mich dann jedes Mal."
+    ],
+    [
+     "E",
+     "Das geht den meisten so. Studien zeigen, dass der Abschied von einem Schein ein bisschen wehtut, das Hinhalten einer Karte dagegen nicht. Wer sparen will, sollte deshalb Bargeld benutzen."
+    ],
+    [
+     "T",
+     "Zu mir kommen auch Kinder, die ihr Taschengeld ausgeben. Sie zählen die Münzen auf den Tisch und rechnen. So lernt man, was Geld wert ist. Mit einer App lernt man das nie."
+    ],
+    [
+     "K",
+     "Und wie steht es mit der Sicherheit?"
+    ],
+    [
+     "T",
+     "Ich bin zweimal überfallen worden. Seitdem wünsche ich mir manchmal, die Kasse wäre leer. Das ist das Einzige, was für die Karte spricht."
+    ],
+    [
+     "E",
+     "Dafür gibt es heute andere Diebe, sie sitzen nur am Computer. Mir macht außerdem Sorgen, dass jede Zahlung gespeichert wird. Irgendwo weiß jemand, wann ich welches Medikament gekauft habe."
+    ],
+    [
+     "K",
+     "Was ist denn, wenn einmal der Strom ausfällt?"
+    ],
+    [
+     "T",
+     "Das hatten wir letzten Winter. Alle großen Läden mussten schließen, nur bei mir gab es noch Batterien und Kerzen, gegen Scheine natürlich."
+    ],
+    [
+     "E",
+     "Ein gutes Beispiel. Deshalb rate ich jedem, immer etwas Bargeld zu Hause zu haben. Es geht nicht um das eine oder das andere. Wichtig ist, dass wir die Wahl behalten."
+    ],
+    [
+     "K",
+     "Ein schönes Schlusswort. Ich danke Ihnen herzlich!"
+    ]
+   ],
+   "Q": [
+    [
+     "Kleine Beträge mit Karte lohnen sich für mich nicht.",
+     1
+    ],
+    [
+     "Auch Bargeld verursacht Kosten.",
+     2
+    ],
+    [
+     "Ich verliere leicht den Überblick über meine Ausgaben.",
+     0
+    ],
+    [
+     "Mit Münzen verstehen Kinder den Wert des Geldes.",
+     1
+    ],
+    [
+     "Beim Zahlen mit Karte werden zu viele Daten gesammelt.",
+     2
+    ],
+    [
+     "Ich habe schlechte Erfahrungen mit Kriminalität gemacht.",
+     1
+    ]
+   ]
+  },
+  "H4": {
+   "i": "Sie hören einen Vortrag zum Thema „Warum gute Ideen scheitern“.",
+   "D": [
+    [
+     "A",
+     "Meine Damen und Herren, herzlich willkommen im Gründerzentrum. Mein Name ist Albert Neuhaus. Ich habe in meinem Leben fünf Firmen gegründet. Drei davon sind gescheitert, und genau deshalb hat man mich heute eingeladen. Über Erfolge reden ja schon alle anderen."
+    ],
+    [
+     "A",
+     "Meine erste Firma verkaufte Regenschirme mit eingebauter Lampe. Ich war überzeugt, dass jeder Mensch so etwas braucht. Leider hatte ich nur meine Mutter gefragt, und die fand die Idee natürlich wunderbar. Der häufigste Grund für das Scheitern ist also ganz einfach: Niemand will das Produkt haben. Fragen Sie deshalb fremde Menschen, bevor Sie Geld ausgeben."
+    ],
+    [
+     "A",
+     "Der zweite Grund ist der falsche Zeitpunkt. Ein Bekannter von mir bot schon vor fünfundzwanzig Jahren Filme über das Internet an. Heute wäre er reich. Damals brauchte man für einen Film elf Stunden. Zu früh zu sein, ist genauso schlimm wie zu spät."
+    ],
+    [
+     "A",
+     "Drittens: die Partner. Meine zweite Firma habe ich mit meinem besten Freund gegründet. Wir waren beide kreativ, und keiner wollte sich um die Rechnungen kümmern. Suchen Sie sich jemanden, der kann, was Sie nicht können. Und schreiben Sie alles auf, auch unter Freunden. Wir haben danach vier Jahre nicht miteinander gesprochen."
+    ],
+    [
+     "A",
+     "Viele denken, dass vor allem das Geld fehlt. Das stimmt seltener, als man glaubt. Zu viel Geld kann sogar gefährlich sein. Bei meiner vierten Firma hatten wir so viel davon, dass wir zuerst teure Möbel gekauft haben. Als die Kunden ausblieben, waren die Sessel noch wie neu."
+    ],
+    [
+     "A",
+     "Was mache ich heute anders? Ich setze mir vorher eine Grenze. Zum Beispiel: Wenn wir nach zwölf Monaten keine hundert Kunden haben, hören wir auf. Das klingt hart, aber es schützt vor dem größten Fehler, nämlich weiterzumachen, nur weil man schon so viel investiert hat."
+    ],
+    [
+     "A",
+     "Schade finde ich, wie wir in unserem Land mit dem Scheitern umgehen. Nach meiner ersten Pleite haben mich Nachbarn nicht mehr gegrüßt. Dabei habe ich in dieser Zeit mehr gelernt als im ganzen Studium. Wer hinfällt, weiß wenigstens, wo das Loch ist."
+    ],
+    [
+     "A",
+     "Im Anschluss haben Sie die Möglichkeit, mir Ihre eigene Idee in drei Minuten vorzustellen. Ich verspreche Ihnen eine ehrliche Antwort, auch wenn sie wehtut. Dafür tragen Sie sich bitte am Eingang in die Liste ein. Es gibt zwölf Plätze. Und wer lieber zuhört, bekommt an der Bar ein Glas Saft. Vielen Dank!"
+    ]
+   ],
+   "Q": [
+    [
+     "Warum wurde Herr Neuhaus eingeladen?",
+     [
+      "Weil er mehrmals gescheitert ist",
+      "Weil er das Gründerzentrum leitet",
+      "Weil er sehr erfolgreich ist"
+     ]
+    ],
+    [
+     "Was war das Problem mit den Regenschirmen?",
+     [
+      "Es gab keine Käufer dafür.",
+      "Die Lampe war zu teuer.",
+      "Seine Mutter fand sie schlecht."
+     ]
+    ],
+    [
+     "Warum hatte sein Bekannter keinen Erfolg?",
+     [
+      "Die Technik war noch nicht so weit.",
+      "Die Leute mochten seine Filme nicht.",
+      "Er hatte zu viele Konkurrenten."
+     ]
+    ],
+    [
+     "Was rät er bei der Wahl der Partner?",
+     [
+      "Jemanden mit anderen Fähigkeiten zu suchen",
+      "Nur mit guten Freunden zu arbeiten",
+      "Auf jeden Fall allein zu bleiben"
+     ]
+    ],
+    [
+     "Was sagt er über Geld?",
+     [
+      "Zu viel davon kann schaden.",
+      "Es ist der wichtigste Grund für Erfolg.",
+      "Man sollte es in Möbel investieren."
+     ]
+    ],
+    [
+     "Was macht er heute vor jeder Gründung?",
+     [
+      "Er legt fest, wann er aufhört.",
+      "Er sucht hundert Kunden.",
+      "Er spart zwölf Monate lang."
+     ]
+    ],
+    [
+     "Was kritisiert er?",
+     [
+      "Wie man Menschen nach einem Misserfolg behandelt",
+      "Dass man im Studium zu wenig arbeiten muss",
+      "Dass Nachbarn keine Firmen unterstützen"
+     ]
+    ],
+    [
+     "Was können die Zuhörer nach dem Vortrag tun?",
+     [
+      "Ihm kurz eine Idee vorstellen",
+      "Einen Kredit beantragen",
+      "An der Bar seine Produkte kaufen"
+     ]
+    ]
+   ]
+  },
+  "S1": {
+   "t": "Kleine Geschäfte in Gefahr",
+   "i": "Sie schreiben einen Forumsbeitrag zum Thema „Immer mehr kleine Läden schließen“.",
+   "p": [
+    "Äußern Sie Ihre Meinung dazu, dass viele kleine Geschäfte schließen müssen.",
+    "Nennen Sie Gründe für diese Entwicklung.",
+    "Nennen Sie Möglichkeiten, kleine Geschäfte zu unterstützen.",
+    "Nennen Sie Vorteile dieser Möglichkeiten."
+   ],
+   "m": "In vielen Städten verschwinden Buchhandlungen, Bäckereien und kleine Schuhgeschäfte. Ich finde das sehr schade, weil mit jedem Laden auch ein Stück Leben aus der Straße verschwindet.\n\nFür diese Entwicklung gibt es mehrere Gründe. Aufgrund der hohen Mieten können sich viele Besitzer ihr Geschäft nicht mehr leisten. Außerdem kaufen immer mehr Menschen im Internet ein, weil es dort bequemer und oft auch billiger ist. Infolgedessen fehlen den Händlern die Kunden.\n\nEs gibt aber Möglichkeiten, etwas dagegen zu tun. Die Stadt könnte Räume günstiger vermieten. Mehrere Händler könnten sich zusammenschließen und mithilfe einer gemeinsamen Internetseite ihre Waren anbieten. Und wir Kunden sollten bewusst öfter vor Ort einkaufen.\n\nDavon hätten alle etwas: Die Innenstadt bleibt lebendig, Arbeitsplätze werden gesichert, und man wird persönlich beraten. Dank kurzer Wege wird außerdem die Umwelt geschont.\n\nZusammenfassend bin ich der Ansicht, dass jeder Verantwortung trägt. Wer nur auf den Preis schaut, darf sich später nicht über leere Straßen wundern."
+  },
+  "S2": {
+   "i": "Sie arbeiten in einer kleinen Firma. Ihre Vorgesetzte möchte, dass Sie ab nächstem Monat jeden Samstag arbeiten, weil es viele Aufträge gibt. Samstags besuchen Sie aber eine Weiterbildung. Schreiben Sie eine Nachricht an Ihre Vorgesetzte, Frau Wegener.",
+   "p": [
+    "Zeigen Sie Verständnis für die Situation der Firma.",
+    "Beschreiben Sie Ihr Problem.",
+    "Machen Sie einen Vorschlag für eine andere Lösung.",
+    "Bitten Sie um eine Antwort."
+   ],
+   "m": "Sehr geehrte Frau Wegener,\n\nin der Besprechung am Montag haben Sie uns gebeten, ab dem nächsten Monat auch samstags zu arbeiten. Ich freue mich, dass die Firma so viele Aufträge hat, und verstehe, dass wir sie rechtzeitig erledigen müssen.\n\nLeider besuche ich noch bis Ende Juni jeden Samstag eine Weiterbildung in Buchhaltung. Die Gebühren habe ich bereits bezahlt, und wer mehr als zweimal fehlt, wird nicht zur Prüfung zugelassen.\n\nIch möchte das Team aber gern unterstützen. Deshalb schlage ich vor, dass ich von Montag bis Donnerstag jeweils eine Stunde länger bleibe. Außerdem könnte ich dringende Angebote am Sonntag von zu Hause aus schreiben. Ab Juli stehe ich dann auch samstags zur Verfügung.\n\nWäre das für Sie eine gute Lösung? Bitte geben Sie mir bis Freitag eine kurze Antwort, damit ich besser planen kann.\n\nMit freundlichen Grüßen\n[Ihr Name]"
+  },
+  "P1": [
+   [
+    "Mit Geld umgehen",
+    [
+     "Beschreiben Sie mehrere Möglichkeiten (zum Beispiel sparen, einen Haushaltsplan führen, einen Kredit aufnehmen).",
+     "Beschreiben Sie eine Möglichkeit genauer.",
+     "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+    ]
+   ],
+   [
+    "Formen der Arbeit",
+    [
+     "Beschreiben Sie mehrere Formen (zum Beispiel Vollzeit, Teilzeit, Selbstständigkeit).",
+     "Beschreiben Sie eine Form genauer.",
+     "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+    ]
+   ]
+  ],
+  "P2": {
+   "q": "Sollten Kinder schon in der Grundschule lernen, mit Geld umzugehen?",
+   "p": [
+    "Aufgabe der Eltern oder der Schule",
+    "Schulden bei Jugendlichen",
+    "Einfluss der Werbung",
+    "Situation in Ihrem Heimatland"
+   ]
+  }
+ },
+ {
+  "n": 10,
+  "t": "Wünsche, Träume, Wirklichkeit",
+  "G": [
+   [
+    "Wenn ich doch nur mehr Zeit ___!",
+    [
+     "hätte",
+     "habe",
+     "wäre",
+     "würde"
+    ],
+    "Irrealer Wunsch in der Gegenwart: Konjunktiv II von haben"
+   ],
+   [
+    "Er tut so, ___ er alles wüsste.",
+    [
+     "als ob",
+     "als",
+     "ob",
+     "dass"
+    ],
+    "Irrealer Vergleich: als ob + Nebensatz mit Konjunktiv II"
+   ],
+   [
+    "Sie sieht aus, als ___ sie die ganze Nacht nicht geschlafen.",
+    [
+     "hätte",
+     "wäre",
+     "ob",
+     "würde"
+    ],
+    "Irrealer Vergleich mit als: Das Verb steht direkt nach als."
+   ],
+   [
+    "Wenn ich früher aufgestanden ___, hätte ich den Bus noch bekommen.",
+    [
+     "wäre",
+     "hätte",
+     "würde",
      "war"
     ],
-    "Passiv Präteritum Singular: wurde + Partizip II"
+    "Konjunktiv II der Vergangenheit: aufstehen bildet das Perfekt mit sein."
    ],
    [
-    "Die ersten Autos ___ in Deutschland gebaut.",
+    "___ ich das gewusst, wäre ich nicht gekommen.",
     [
-     "wurden",
-     "wurde",
-     "werdet",
-     "haben"
-    ],
-    "Passiv Präteritum Plural: wurden + Partizip II"
-   ],
-   [
-    "Die Firma wurde 1950 von zwei Brüdern ___.",
-    [
-     "gegründet",
-     "gründet",
-     "gründen",
-     "gegrunden"
-    ],
-    "gründen – gegründet"
-   ],
-   [
-    "Das neue Gerät wurde gestern im Fernsehen ___.",
-    [
-     "vorgestellt",
-     "vorstellt",
-     "gevorstellt",
-     "vorstellen"
-    ],
-    "vorstellen ist trennbar: vor-ge-stellt"
-   ],
-   [
-    "Letzte Woche ___ mein Fahrrad repariert.",
-    [
-     "wurde",
-     "wird",
-     "wurden",
-     "werde"
-    ],
-    "Letzte Woche = Vergangenheit: wurde repariert"
-   ],
-   [
-    "___ Sie mir bitte helfen? Der Drucker funktioniert nicht.",
-    [
-     "Könnten",
-     "Konnten",
-     "Könntet",
-     "Kannst"
-    ],
-    "Höfliche Bitte: Könnten Sie …?"
-   ],
-   [
-    "Entschuldigung, ___ du jetzt bitte einen Moment Zeit für mich?",
-    [
-     "Hättest",
-     "Hattest",
      "Hätte",
-     "Würdest"
+     "Wäre",
+     "Wenn",
+     "Würde"
     ],
-    "Höfliche Frage: Hättest du …?"
+    "Bedingungssatz ohne wenn: Das Verb steht auf Position 1."
    ],
    [
-    "Ich ___ gern einen neuen Laptop kaufen.",
+    "Das Mädchen ist stolz ___ seinen ersten Preis.",
     [
-     "würde",
-     "wurde",
-     "hätte",
-     "wäre"
+     "auf",
+     "über",
+     "an",
+     "für"
     ],
-    "Wunsch: würde + gern + Infinitiv"
+    "stolz auf + Akkusativ"
    ],
    [
-    "Ich ___ gern Informationen über dieses Gerät.",
+    "Glück ist nicht nur abhängig ___ Geld.",
     [
-     "hätte",
-     "würde",
-     "wäre",
-     "hatten"
+     "von",
+     "an",
+     "auf",
+     "mit"
     ],
-    "Höflicher Wunsch mit Nomen: Ich hätte gern …"
+    "abhängig von + Dativ"
    ],
    [
-    "___ ich zehn Jahre alt war, bekam ich mein erstes Handy.",
+    "Ich bin meinen Eltern für ihre Unterstützung sehr ___.",
+    [
+     "dankbar",
+     "stolz",
+     "neugierig",
+     "zufrieden"
+    ],
+    "dankbar + Dativ der Person + für + Akkusativ"
+   ],
+   [
+    "Mein Bruder ist sehr ___ Raumfahrt interessiert.",
+    [
+     "an",
+     "für",
+     "auf",
+     "mit"
+    ],
+    "interessiert an + Dativ, aber: sich interessieren für + Akkusativ"
+   ],
+   [
+    "___ ich zehn Jahre alt war, wollte ich Pilotin werden.",
     [
      "Als",
      "Wenn",
      "Wann",
      "Ob"
     ],
-    "als: einmal in der Vergangenheit"
+    "als: ein einmaliger Zeitraum in der Vergangenheit"
    ],
    [
-    "Immer ___ mein Computer kaputt war, rief ich meinen Bruder an.",
+    "Immer ___ ich an meinen Traum dachte, bekam ich gute Laune.",
     [
      "wenn",
      "als",
      "wann",
-     "dass"
+     "während"
     ],
-    "wenn: mehrmals in der Vergangenheit"
+    "(immer) wenn: Etwas passierte mehrmals."
    ],
    [
-    "___ du die Taste drückst, geht das Licht an.",
+    "___ wir in die neue Wohnung gezogen sind, schlafen die Kinder besser.",
     [
-     "Wenn",
+     "Seitdem",
+     "Bevor",
+     "Bis",
+     "Wann"
+    ],
+    "seitdem: Etwas begann in der Vergangenheit und dauert noch an."
+   ],
+   [
+    "Nachdem er sein Studium beendet ___, gründete er ein eigenes Theater.",
+    [
+     "hatte",
+     "hat",
+     "war",
+     "wurde"
+    ],
+    "nachdem + Plusquamperfekt, im Hauptsatz Präteritum"
+   ],
+   [
+    "Warte bitte hier, ___ ich zurückkomme.",
+    [
+     "bis",
+     "seit",
+     "als",
+     "nachdem"
+    ],
+    "bis nennt das Ende eines Zeitraums."
+   ],
+   [
+    "___ du eine Entscheidung triffst, solltest du noch einmal darüber schlafen.",
+    [
+     "Bevor",
+     "Nachdem",
      "Als",
-     "Wann",
-     "Denn"
+     "Seitdem"
     ],
-    "wenn: Gegenwart oder Zukunft"
-   ],
-   [
-    "Als wir das Geschäft betraten, ___ zu uns.",
-    [
-     "kam der Verkäufer",
-     "der Verkäufer kam",
-     "kommt der Verkäufer",
-     "der Verkäufer kommen"
-    ],
-    "Nach dem Nebensatz kommt zuerst das Verb, hier im Präteritum."
-   ],
-   [
-    "Könnten Sie mir sagen, wie man das Gerät ___?",
-    [
-     "einschaltet",
-     "schaltet ein",
-     "einschalten",
-     "eingeschaltet"
-    ],
-    "In der indirekten Frage steht das trennbare Verb zusammen am Ende."
-   ],
-   [
-    "Diese Schuhe wurden ___ der Hand gemacht.",
-    [
-     "mit",
-     "von",
-     "aus",
-     "bei"
-    ],
-    "mit der Hand: Instrument"
+    "bevor: Die Handlung im Hauptsatz passiert zuerst."
    ]
   ],
   "L1": {
-   "h": "Eine Idee aus der Küche",
-   "x": [
-    "Es war ein Dienstagabend im Jahr 2015, als Carsten Voigt sich beim Kochen am heißen Topf verbrannte. „Ich habe laut geschrien“, erzählt der Ingenieur aus Erfurt. Noch am selben Abend begann er zu zeichnen. Er wollte einen Topf bauen, der sagt, wann er zu heiß ist.",
-    "Zwei Jahre lang arbeitete er jedes Wochenende in seiner Garage. Der erste Topf explodierte, der zweite war zu schwer. Erst der neunte funktionierte: Wenn der Griff heiß ist, wird er rot. Ist er kalt, bleibt er blau.",
-    "2018 wurde die Firma Topfwerk gegründet. Zuerst wollte kein Geschäft den Topf verkaufen. Dann zeigte Carsten seine Erfindung in einer Fernsehsendung, und in einer Nacht wurden 3 000 Töpfe bestellt. Heute arbeiten zwölf Leute in der Firma. Kochen kann Carsten übrigens immer noch nicht gut. „Das macht jetzt meine Frau“, sagt er und lacht."
-   ],
-   "Q": [
+   "i": "Sie lesen in einem Forum, was Menschen über ihre Träume erzählen.",
+   "P": [
     [
-     "Warum hatte Carsten die Idee?",
-     [
-      "Er hatte einen kleinen Unfall.",
-      "Er wollte viel Geld verdienen.",
-      "Seine Frau kochte schlecht."
-     ]
+     "Pauline",
+     "Seit meiner Kindheit wollte ich auf einer Bühne stehen. Meine Lehrer meinten, ich solle lieber etwas Vernünftiges lernen, also wurde ich Steuerfachfrau. Mit vierundvierzig habe ich in einem Laientheater angefangen. Vor der ersten Vorstellung war mir so schlecht, dass ich weglaufen wollte. Heute stehe ich zweimal im Jahr auf der Bühne, und meinen Beruf mache ich trotzdem gern. Es muss nicht immer alles oder nichts sein."
     ],
     [
-     "Wie lange arbeitete er an dem Topf?",
-     [
-      "Zwei Jahre",
-      "Neun Jahre",
-      "Ein Wochenende"
-     ]
+     "Magnus",
+     "Ich hatte mein Ziel erreicht: Mit dreißig war ich Profifußballer. Nach zwei Jahren kam die Verletzung am Knie, und alles war vorbei. Ein Jahr lang habe ich fast nur geschlafen. Dann bat mich ein Nachbar, die Mannschaft seiner Tochter zu trainieren. Zwölf Mädchen, die ständig kicherten! Sie haben mir gezeigt, warum ich diesen Sport einmal geliebt habe. Dafür bin ich ihnen bis heute dankbar."
     ],
     [
-     "Was ist an dem Topf besonders?",
-     [
-      "Man sieht, ob er heiß ist.",
-      "Er ist sehr leicht.",
-      "Er kocht allein."
-     ]
+     "Sevda",
+     "Mein Mann und ich träumten jahrelang von einem Bauernhof. Wir haben alles verkauft und sind aufs Land gezogen. Niemand hatte uns gesagt, dass Ziegen um halb fünf aufwachen. Nach achtzehn Monaten waren wir erschöpft und pleite. Wir sind in die Stadt zurückgekehrt und wohnen jetzt in drei Zimmern. Ich bereue es nicht. Hätten wir es nicht versucht, würde ich mich ein Leben lang fragen, wie es gewesen wäre."
     ],
     [
-     "Wie wurde der Topf bekannt?",
-     [
-      "Durch das Fernsehen",
-      "Durch eine Zeitung",
-      "Durch ein Kaufhaus"
-     ]
-    ],
-    [
-     "Was steht im Text über Carsten?",
-     [
-      "Er ist kein guter Koch.",
-      "Er arbeitet allein.",
-      "Er lebt in einer Garage."
-     ]
-    ]
-   ]
-  },
-  "L2": {
-   "h": "Technikkaufhaus Volt",
-   "b": [
-    [
-     "4. Stock",
-     "Waschmaschinen, Kühlschränke, Herde"
-    ],
-    [
-     "3. Stock",
-     "Fernseher, Radios, Kopfhörer"
-    ],
-    [
-     "2. Stock",
-     "Computer, Drucker, Spiele"
-    ],
-    [
-     "1. Stock",
-     "Handys, Kameras, Uhren"
-    ],
-    [
-     "Erdgeschoss",
-     "Kasse, Reparatur und Umtausch, Batterien, Café"
+     "Jannis",
+     "Große Träume sind mir fremd. Wenn mich jemand fragt, wo ich mich in zehn Jahren sehe, zucke ich mit den Schultern. Ich mag meinen Garten, meine Arbeit bei der Post und den Kaffee am Samstagmorgen. Meine Freundin behauptet, ich hätte keinen Ehrgeiz. Vielleicht stimmt das. Aber wenn ich mich umschaue, kenne ich kaum jemanden, der so zufrieden ist wie ich."
     ]
    ],
    "Q": [
     [
-     "Ihr neues Handy funktioniert nicht, und Sie möchten es zurückgeben.",
-     "1. Stock",
-     "3. Stock",
-     2
-    ],
-    [
-     "Sie brauchen Papier und einen neuen Drucker.",
-     "2. Stock",
-     "1. Stock",
+     "Wer hat einen Kompromiss zwischen Traum und Beruf gefunden?",
      0
     ],
     [
-     "Sie möchten beim Joggen Musik hören und suchen Kopfhörer.",
-     "2. Stock",
-     "3. Stock",
+     "Wer ist nach einem gescheiterten Versuch ins alte Leben zurückgekehrt?",
+     2
+    ],
+    [
+     "Wer hat durch andere wieder Freude an einer Sache bekommen?",
      1
     ],
     [
-     "In Ihrer neuen Küche fehlt noch ein Kühlschrank.",
-     "4. Stock",
-     "Erdgeschoss",
-     0
-    ],
-    [
-     "Sie möchten im Urlaub gute Fotos machen und brauchen ein Gerät.",
-     "2. Stock",
-     "4. Stock",
-     2
-    ]
-   ]
-  },
-  "L3": {
-   "b": "Probleme mit der Kaffeemaschine",
-   "x": [
-    "Sehr geehrter Herr Wendt,",
-    "am 4. Mai habe ich in Ihrem Onlineshop eine Kaffeemaschine gekauft. Das Paket wurde schon nach zwei Tagen geliefert, das war sehr schnell. In der ersten Woche war ich mit der Maschine auch zufrieden. Der Kaffee schmeckte gut, und sie war leicht zu bedienen.",
-    "Seit gestern gibt es aber ein Problem: Wenn ich die Maschine einschalte, macht sie laute Geräusche, und das Wasser bleibt kalt. Ich habe die Anleitung noch einmal gelesen und die Maschine sauber gemacht. Leider hat das nicht geholfen.",
-    "Ich möchte keine neue Maschine, sondern mein Geld zurück, denn ich habe jetzt eine von meiner Schwester bekommen. Könnten Sie mir bitte schreiben, an welche Adresse ich das Paket schicken soll? Die Rechnung finden Sie in dieser E-Mail.",
-    "Mit freundlichen Grüßen",
-    "Karin Böhm"
-   ],
-   "Q": [
-    [
-     "Das Paket kam",
-     [
-      "schnell.",
-      "kaputt.",
-      "zu spät."
-     ]
-    ],
-    [
-     "In der ersten Woche",
-     [
-      "war alles in Ordnung.",
-      "war der Kaffee kalt.",
-      "benutzte Frau Böhm die Maschine nicht."
-     ]
-    ],
-    [
-     "Das Problem ist, dass die Maschine",
-     [
-      "das Wasser nicht heiß macht.",
-      "nicht mehr angeht.",
-      "zu schwer zu bedienen ist."
-     ]
-    ],
-    [
-     "Frau Böhm möchte",
-     [
-      "ihr Geld zurückbekommen.",
-      "eine neue Maschine.",
-      "eine Reparatur."
-     ]
-    ],
-    [
-     "Herr Wendt soll",
-     [
-      "eine Adresse schicken.",
-      "die Rechnung schicken.",
-      "Frau Böhm besuchen."
-     ]
-    ]
-   ]
-  },
-  "L4": {
-   "i": "Sechs Personen suchen im Internet nach technischen Produkten und Hilfe.",
-   "A": [
-    [
-     "www.handy-doktor.de",
-     "Display kaputt? Wir reparieren Ihr Smartphone in einer Stunde."
-    ],
-    [
-     "www.erfinder-treff.de",
-     "Sie haben eine Idee für ein Produkt? Hier lernen Sie andere Erfinder kennen."
-    ],
-    [
-     "www.geraete-leihen.de",
-     "Bohrmaschine, Rasenmäher und mehr: leihen statt kaufen, ab 5 Euro am Tag."
-    ],
-    [
-     "www.anleitung-finden.de",
-     "Bedienungsanleitungen für 50 000 Geräte, kostenlos als PDF."
-    ],
-    [
-     "www.roboter-kurs.de",
-     "Kinder ab 8 Jahren bauen und programmieren ihren eigenen Roboter."
-    ],
-    [
-     "www.waschmaschinen-profi.de",
-     "Neue Waschmaschinen: Wir liefern sie und schließen sie an."
-    ]
-   ],
-   "Q": [
-    [
-     "Frau Zech hat eine alte Kamera, weiß aber nicht, wie sie funktioniert.",
+     "Wer braucht keine großen Ziele, um glücklich zu sein?",
      3
     ],
     [
-     "Paul braucht nur einmal eine Bohrmaschine.",
+     "Wer war vor einem Auftritt sehr aufgeregt?",
+     0
+    ],
+    [
+     "Wer hat die Arbeit unterschätzt?",
      2
     ],
     [
-     "Ayla ist neun Jahre alt und interessiert sich für Technik.",
-     4
-    ],
-    [
-     "Herr Kuhn möchte seinen alten Fernseher verkaufen.",
-     -1
-    ],
-    [
-     "Lisas Handy ist auf den Boden gefallen.",
-     0
-    ]
-   ]
-  },
-  "H1": [
-   {
-    "D": [
-     [
-      "T",
-      "Guten Tag, Frau Seiler, hier ist der Reparaturservice. Ihr Staubsauger ist leider so kaputt, dass eine Reparatur neunzig Euro kostet. Ein neuer kostet nur hundert Euro. Was sollen wir tun? Bitte rufen Sie uns zurück."
-     ]
-    ],
-    "q": [
-     "Was soll Frau Seiler tun?",
-     [
-      "Eine Entscheidung treffen",
-      "Neunzig Euro bezahlen",
-      "Den Staubsauger abholen"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "K",
-      "Willkommen bei der Telefongesellschaft Fox. Haben Sie Fragen zu Ihrer Rechnung? Dann drücken Sie bitte die Eins. Haben Sie technische Probleme? Dann drücken Sie die Zwei. Möchten Sie mit einem Mitarbeiter sprechen? Dann bleiben Sie bitte am Telefon."
-     ]
-    ],
-    "q": [
-     "Ihr Internet funktioniert nicht. Was drücken Sie?",
-     [
-      "Die Zwei",
-      "Die Eins",
-      "Keine Taste"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "A",
-      "Hallo Schatz, ich stehe im Elektromarkt. Der Fernseher aus der Werbung ist schon ausverkauft. Es gibt einen anderen, der ist größer, kostet aber hundert Euro mehr. Soll ich ihn kaufen? Ruf mich schnell an!"
-     ]
-    ],
-    "q": [
-     "Warum kauft der Mann den ersten Fernseher nicht?",
-     [
-      "Es gibt ihn nicht mehr.",
-      "Er ist zu teuer.",
-      "Er ist zu groß."
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "E",
-      "Und jetzt unser Tipp: Besuchen Sie das Museum für Technik! Im neuen Raum sehen Sie die ersten Computer. Sie waren so groß wie ein Zimmer. Am Mittwoch bezahlen Schüler und Studenten keinen Eintritt."
-     ]
-    ],
-    "q": [
-     "Was sagt der Text über Mittwoch?",
-     [
-      "Studenten kommen kostenlos ins Museum.",
-      "Das Museum ist geschlossen.",
-      "Es gibt eine Führung."
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "K",
-      "Liebe Kundinnen und Kunden, die Kasse zwei ist im Moment geschlossen. Bitte gehen Sie zu Kasse vier. Wenn Sie mit Karte bezahlen, können Sie auch die neuen Automaten am Ausgang benutzen."
-     ]
-    ],
-    "q": [
-     "Wer kann am Automaten bezahlen?",
-     [
-      "Kunden mit einer Karte",
-      "Alle Kunden",
-      "Kunden mit Bargeld"
-     ]
-    ]
-   }
-  ],
-  "H2": {
-   "i": "Sie hören ein Gespräch in einem Reparaturcafé. Wer bringt welches Gerät?",
-   "l": [
-    "Frau Heinze",
-    "Herr Pohl",
-    "Jule",
-    "Herr Schwarz",
-    "Familie Kaiser"
-   ],
-   "o": [
-    "Toaster",
-    "Staubsauger",
-    "Lampe",
-    "Drucker",
-    "Fahrrad",
-    "Radio",
-    "Wecker",
-    "Kaffeemaschine"
-   ],
-   "D": [
-    [
-     "K",
-     "Guten Morgen, Bernd! Heute haben wir viel zu tun. Frau Heinze kommt um zehn. Ihr Toaster macht das Brot schwarz."
-    ],
-    [
-     "T",
-     "Kein Problem. Und was hat Herr Pohl? Letztes Mal war es das Radio."
-    ],
-    [
-     "K",
-     "Das Radio läuft wieder. Diesmal bringt er seinen Staubsauger, der ist zu laut."
-    ],
-    [
-     "T",
-     "Gut. Und die junge Frau, die angerufen hat?"
-    ],
-    [
-     "K",
-     "Jule, ja. Sie hat eine alte Lampe von ihrer Oma. Die geht nicht mehr an."
-    ],
-    [
-     "T",
-     "Schön. Hoffentlich kommt niemand mit einem Drucker, die mag ich nicht!"
-    ],
-    [
-     "K",
-     "Doch, Herr Schwarz! Sein Drucker druckt nur noch blau. Und Familie Kaiser bringt ein Kinderfahrrad."
-    ],
-    [
-     "T",
-     "Dann mache ich zuerst Kaffee!"
-    ]
-   ]
-  },
-  "H3": [
-   {
-    "D": [
-     [
-      "K",
-      "Ich möchte diese Jacke umtauschen. Sie ist zu klein."
-     ],
-     [
-      "T",
-      "Haben Sie die Rechnung?"
-     ],
-     [
-      "K",
-      "Ja, hier. Haben Sie die Jacke in Größe vierzig?"
-     ],
-     [
-      "T",
-      "Nur noch in zweiundvierzig."
-     ],
-     [
-      "K",
-      "Dann hätte ich gern mein Geld zurück."
-     ]
-    ],
-    "q": [
-     "Was bekommt die Kundin?",
-     [
-      "Ihr Geld",
-      "Eine größere Jacke",
-      "Eine Rechnung"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "E",
-      "Was ist mit deinem Handy?"
-     ],
-     [
-      "A",
-      "Es ist mir ins Wasser gefallen. Das Display ist noch gut, aber man hört nichts mehr."
-     ]
-    ],
-    "q": [
-     "Was ist das Problem mit dem Handy?",
-     [
-      "Es hat keinen Ton.",
-      "Das Display ist kaputt.",
-      "Es ist verloren."
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "T",
-      "Welche Waschmaschine nehmen wir? Die billige für dreihundert Euro?"
-     ],
-     [
-      "K",
-      "Die braucht zu viel Strom. Die für fünfhundert ist besser, und die für siebenhundert ist zu teuer."
-     ],
-     [
-      "T",
-      "Gut, einverstanden."
-     ]
-    ],
-    "q": [
-     "Wie viel kostet die Waschmaschine, die sie kaufen?",
-     [
-      "500 Euro",
-      "300 Euro",
-      "700 Euro"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "K",
-      "Wer hat eigentlich den Klettverschluss erfunden? Ein Deutscher?"
-     ],
-     [
-      "A",
-      "Nein, ein Schweizer. Er war mit seinem Hund im Wald und hatte dort die Idee."
-     ],
-     [
-      "K",
-      "Ich dachte immer, das war ein Amerikaner."
-     ]
-    ],
-    "q": [
-     "Woher kam der Erfinder?",
-     [
-      "Aus der Schweiz",
-      "Aus Deutschland",
-      "Aus den USA"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "E",
-      "Entschuldigung, wie schalte ich das Gerät ein? Mit der roten Taste?"
-     ],
-     [
-      "T",
-      "Nein, die rote ist zum Ausschalten. Drücken Sie die grüne. Mit der blauen machen Sie es lauter."
-     ]
-    ],
-    "q": [
-     "Welche Taste schaltet das Gerät ein?",
-     [
-      "Die grüne",
-      "Die rote",
-      "Die blaue"
-     ]
-    ]
-   }
-  ],
-  "H4": {
-   "i": "Sie hören im Radio ein Interview mit der Erfinderin Nadja Simon.",
-   "D": [
-    [
-     "T",
-     "Frau Simon, Sie haben eine App für Einkaufszettel erfunden. Wie kam es dazu?"
-    ],
-    [
-     "K",
-     "Mein Mann hat immer die falschen Sachen gekauft! Ich wollte Milch, und er kam mit Joghurt nach Hause."
-    ],
-    [
-     "T",
-     "Was macht die App?"
-    ],
-    [
-     "K",
-     "Sie zeigt Fotos von den Produkten und den kürzesten Weg durch den Supermarkt."
-    ],
-    [
-     "T",
-     "Haben Sie Informatik studiert?"
-    ],
-    [
-     "K",
-     "Nein, ich bin Krankenschwester. Programmieren habe ich abends mit Videos gelernt."
-    ],
-    [
-     "T",
-     "Wie viele Leute benutzen die App?"
-    ],
-    [
-     "K",
-     "Fast hunderttausend. Und sie ist immer noch kostenlos."
-    ],
-    [
-     "T",
-     "Kauft Ihr Mann jetzt richtig ein?"
-    ],
-    [
-     "K",
-     "Meistens! Aber oft vergisst er sein Handy zu Hause."
-    ],
-    [
-     "T",
-     "Arbeiten Sie noch im Krankenhaus?"
-    ],
-    [
-     "K",
-     "Ja, zwei Tage in der Woche. Den Kontakt zu den Patienten brauche ich."
-    ]
-   ],
-   "Q": [
-    [
-     "Ihr Mann hat früher oft falsch eingekauft.",
+     "Wer musste wegen eines körperlichen Problems aufhören?",
      1
     ],
     [
-     "Frau Simon hat Informatik studiert.",
-     0
+     "Wer hält den Versuch für wichtiger als das Ergebnis?",
+     2
     ],
     [
-     "Für die App muss man bezahlen.",
-     0
-    ],
-    [
-     "Ihr Mann macht jetzt alles richtig.",
-     0
-    ],
-    [
-     "Sie arbeitet noch als Krankenschwester.",
-     1
-    ]
-   ]
-  },
-  "S1": {
-   "i": "Ihr Drucker ist kaputt. Schreiben Sie Ihrem Nachbarn Oskar eine SMS.",
-   "p": [
-    "Schreiben Sie, was das Problem ist.",
-    "Bitten Sie Oskar um Hilfe.",
-    "Fragen Sie, wann er Zeit hat."
-   ],
-   "m": "Hallo Oskar, mein Drucker funktioniert nicht, und ich muss ein Dokument ausdrucken. Könntest du mir bitte helfen? Hättest du heute Abend Zeit? Ich koche uns auch Tee. Danke! …"
-  },
-  "S2": {
-   "i": "Sie haben in einem Onlineshop ein Handy gekauft, aber es funktioniert nicht. Schreiben Sie eine E-Mail an Frau Kirsch vom Kundenservice.",
-   "p": [
-    "Schreiben Sie, was Sie wann gekauft haben.",
-    "Beschreiben Sie das Problem.",
-    "Schreiben Sie, was Sie möchten."
-   ],
-   "m": "Sehr geehrte Frau Kirsch,\nich habe am 2. Juni in Ihrem Shop ein Handy gekauft. Leider ist es kaputt: Ich kann es nicht einschalten. Könnten Sie mir bitte ein neues Handy schicken? Die Rechnung habe ich noch.\nMit freundlichen Grüßen\n…"
-  },
-  "P1": [
-   "Handy?",
-   "Computer?",
-   "Online einkaufen?",
-   "Wichtige Erfindung?"
-  ],
-  "P2": {
-   "q": "Welche technischen Geräte benutzen Sie jeden Tag?",
-   "p": [
-    "Zu Hause?",
-    "Bei der Arbeit?",
-    "Wie oft?",
-    "Probleme?"
-   ]
-  },
-  "P3": {
-   "i": "Sie möchten am Freitag zusammen einen Fernseher kaufen. Finden Sie einen Termin.",
-   "A": [
-    [
-     "9–11 Uhr",
-     "Besprechung"
-    ],
-    [
-     "12–14 Uhr",
-     "Kunden besuchen"
-    ],
-    [
-     "18–20 Uhr",
-     "Elternabend"
-    ]
-   ],
-   "B": [
-    [
-     "10–12 Uhr",
-     "Physiotherapie"
-    ],
-    [
-     "14–16 Uhr",
-     "Englischkurs"
-    ],
-    [
-     "19–21 Uhr",
-     "Theater"
-    ]
-   ],
-   "r": "Zum Beispiel um 16 Uhr: Dann haben beide Zeit bis 18 Uhr."
-  },
-  "M": {
-   "q": [
-    [
-     "Wie oft benutzen Sie Ihr Handy?",
-     "Den ganzen Tag. Ohne Handy kann ich nicht arbeiten."
-    ],
-    [
-     "Wofür brauchen Sie einen Computer?",
-     "Ich schreibe E-Mails und lerne Deutsch damit."
-    ],
-    [
-     "Kaufen Sie oft online ein?",
-     "Manchmal, zum Beispiel Bücher und Kleidung."
-    ],
-    [
-     "Welche Erfindung ist für Sie am wichtigsten?",
-     "Die Waschmaschine, denn sie spart viel Zeit."
-    ]
-   ],
-   "t": "Ich benutze jeden Tag viele technische Geräte. Zu Hause brauche ich zuerst die Kaffeemaschine, denn ohne Kaffee werde ich nicht wach. In der Küche haben wir auch einen Kühlschrank und einen Herd. Die Waschmaschine benutze ich zweimal in der Woche. Bei der Arbeit sitze ich am Computer, und ich drucke oft Dokumente aus. Leider gibt es manchmal Probleme. Letzte Woche war der Drucker kaputt und wurde erst nach drei Tagen repariert. Das wichtigste Gerät ist für mich das Handy. Als ich ein Kind war, hatten wir noch keins.",
-   "d": [
-    "Mein Fernseher ist kaputt. Könntest du am Freitag mit mir einen neuen kaufen?",
-    "Klar! Hättest du um 12 Uhr Zeit?",
-    "Nein, von 12 bis 14 Uhr besuche ich Kunden. Und um 14 Uhr?",
-    "Da beginnt mein Englischkurs. Er dauert bis 16 Uhr.",
-    "Dann treffen wir uns um 16 Uhr. Wäre das gut für dich?",
-    "Ja, das passt. Wie lange hast du Zeit?",
-    "Bis 18 Uhr. Dann muss ich zum Elternabend.",
-    "Zwei Stunden sind genug. Bis Freitag um 16 Uhr vor dem Elektromarkt!"
-   ]
-  }
- },
- {
-  "n": 10,
-  "t": "Fit und gesund",
-  "s": "Sport, Körper, Gefühle",
-  "G": [
-   [
-    "___ ärgerst du dich? – Über das schlechte Wetter.",
-    [
-     "Worüber",
-     "Wofür",
-     "Über wen",
-     "Womit"
-    ],
-    "sich ärgern über + Sache: worüber"
-   ],
-   [
-    "___ wartest du? – Auf den Arzt.",
-    [
-     "Auf wen",
-     "Worauf",
-     "Auf wem",
-     "Wen"
-    ],
-    "warten auf + Person: auf wen"
-   ],
-   [
-    "___ interessieren Sie sich? – Für Fußball.",
-    [
-     "Wofür",
-     "Woran",
-     "Für wen",
-     "Wovon"
-    ],
-    "sich interessieren für + Sache: wofür"
-   ],
-   [
-    "___ denkst du? – An meinen Urlaub.",
-    [
-     "Woran",
-     "An wen",
-     "Worauf",
-     "Worüber"
-    ],
-    "denken an + Sache: woran"
-   ],
-   [
-    "Es ist wichtig, viel Wasser ___.",
-    [
-     "zu trinken",
-     "trinken",
-     "trinkt",
-     "getrunken"
-    ],
-    "Es ist wichtig, … + zu + Infinitiv"
-   ],
-   [
-    "Ich habe heute keine Lust, ins Fitnessstudio ___.",
-    [
-     "zu gehen",
-     "gehen",
-     "gehe",
-     "zu gegangen"
-    ],
-    "keine Lust haben + zu + Infinitiv"
-   ],
-   [
-    "Der Arzt hat mir empfohlen, mit dem Rauchen ___.",
-    [
-     "aufzuhören",
-     "zu aufhören",
-     "aufhören zu",
-     "aufgehört"
-    ],
-    "Trennbares Verb: auf-zu-hören"
-   ],
-   [
-    "Mein Bruder möchte jeden Tag ___.",
-    [
-     "joggen",
-     "zu joggen",
-     "joggt",
-     "gejoggt"
-    ],
-    "Nach Modalverben steht der Infinitiv ohne zu."
-   ],
-   [
-    "___ Tim krank ist, geht er zur Arbeit.",
-    [
-     "Obwohl",
-     "Weil",
-     "Damit",
-     "Trotzdem"
-    ],
-    "obwohl nennt einen Gegengrund."
-   ],
-   [
-    "Sie treibt keinen Sport, obwohl sie viel Zeit ___.",
-    [
-     "hat",
-     "haben",
-     "habe",
-     "hatten"
-    ],
-    "Im obwohl-Satz steht das Verb am Ende: sie hat"
-   ],
-   [
-    "Ich bleibe heute im Bett, ___ ich Fieber habe.",
-    [
-     "weil",
-     "obwohl",
-     "denn",
-     "damit"
-    ],
-    "weil nennt den Grund, das Verb steht am Ende."
-   ],
-   [
-    "Mein ___ tut weh. Ich kann den Kopf nicht drehen.",
-    [
-     "Hals",
-     "Knie",
-     "Fuß",
-     "Finger"
-    ],
-    "Den Kopf dreht man mit dem Hals."
-   ],
-   [
-    "Wir haben vor, im Sommer einen Marathon ___.",
-    [
-     "zu laufen",
-     "laufen",
-     "gelaufen",
-     "lauft"
-    ],
-    "vorhaben + zu + Infinitiv"
-   ],
-   [
-    "Der Arzt ___ mir ein Medikament verschrieben.",
-    [
-     "hat",
-     "ist",
-     "wird",
-     "hatte sich"
-    ],
-    "verschreiben bildet das Perfekt mit haben."
-   ],
-   [
-    "Wenn man gesund bleiben will, ___.",
-    [
-     "sollte man sich bewegen",
-     "man sollte sich bewegen",
-     "sollte sich bewegen man",
-     "man sich bewegen sollte"
-    ],
-    "Nach dem Nebensatz kommt zuerst das Verb."
-   ]
-  ],
-  "L1": {
-   "h": "Laufen mit 80",
-   "x": [
-    "Jeden Morgen um sechs zieht Erna Kolb ihre roten Laufschuhe an. Dann läuft sie fünf Kilometer durch den Wald bei Passau, auch im Winter. Das Besondere: Erna Kolb ist 80 Jahre alt.",
-    "Mit dem Sport hat sie erst mit 62 angefangen. „Ich hatte Rückenschmerzen und war immer müde“, sagt sie. Ihr Arzt wollte ihr Tabletten geben. Sie hatte aber keine Lust, jeden Tag Medikamente zu nehmen. Also ging sie zuerst spazieren, dann lief sie langsam, und nach zwei Jahren machte sie ihren ersten Halbmarathon.",
-    "Ihr Mann findet Sport langweilig. Er fährt manchmal mit dem Fahrrad neben ihr und bringt Wasser mit. Zweimal im Monat besucht Frau Kolb eine Schule und läuft mit den Kindern. „Viele sind schneller als ich“, lacht sie, „aber sie machen auch schneller eine Pause.“ Ihr Tipp: Nicht zu viel wollen und Spaß haben."
-   ],
-   "Q": [
-    [
-     "Warum begann Erna Kolb mit dem Sport?",
-     [
-      "Es ging ihr nicht gut.",
-      "Ihr Mann wollte laufen.",
-      "Sie hatte viel Zeit."
-     ]
-    ],
-    [
-     "Was wollte sie nicht?",
-     [
-      "Medikamente nehmen",
-      "Zum Arzt gehen",
-      "Spazieren gehen"
-     ]
-    ],
-    [
-     "Was machte sie zuerst?",
-     [
-      "Sie ging zu Fuß.",
-      "Sie lief fünf Kilometer.",
-      "Sie fuhr Rad."
-     ]
-    ],
-    [
-     "Wie hilft ihr Mann?",
-     [
-      "Er bringt etwas zu trinken.",
-      "Er läuft mit ihr.",
-      "Er kocht gesund."
-     ]
-    ],
-    [
-     "Was sagt sie über die Kinder?",
-     [
-      "Sie werden früher müde.",
-      "Sie sind langsamer als sie.",
-      "Sie haben keinen Spaß."
-     ]
+     "Wer wird vom Partner kritisiert?",
+     3
     ]
    ]
   },
   "L2": {
-   "h": "Gesundheitszentrum Am Park",
-   "b": [
-    [
-     "4. Stock",
-     "Zahnarzt, Augenarzt"
-    ],
-    [
-     "3. Stock",
-     "Kinderarzt, Hausärztin Dr. Bock"
-    ],
-    [
-     "2. Stock",
-     "Physiotherapie, Massage"
-    ],
-    [
-     "1. Stock",
-     "Fitnessraum, Rückenkurse, Umkleideräume"
-    ],
-    [
-     "Erdgeschoss",
-     "Anmeldung, Apotheke, Bistro"
-    ]
+   "h": "Das Institut für unerfüllte Wünsche",
+   "x": [
+    "Der Raum ist kaum größer als eine Garage, und über der Tür hängt eine alte Lampe. {1} Bei der Künstlerin Merle Hansen kann man seine unerfüllten Wünsche abgeben, wie einen vergessenen Schirm im Fundbüro.",
+    "Man setzt sich an einen Holztisch und bekommt eine gelbe Karte. {2} Wer nicht schreiben möchte, darf seinen Wunsch auch erzählen, dann notiert ihn die Künstlerin selbst.",
+    "Über siebentausend Karten hat sie inzwischen gesammelt. {3} Ein Junge wünscht sich ein Pferd, eine alte Dame hätte gern noch einmal mit ihrem Bruder gesprochen, bevor er starb.",
+    "Manchmal geschieht etwas Unerwartetes. {4} Eine Besucherin las, dass jemand seit Jahren ein bestimmtes Kinderbuch suchte. Sie hatte es zu Hause im Regal stehen und brachte es am nächsten Tag vorbei.",
+    "Hansen selbst versteht sich nicht als Therapeutin. {5} Trotzdem erzählen ihr viele Menschen Dinge, die sie nicht einmal ihrer Familie gesagt haben.",
+    "Im Herbst zieht das Institut in die nächste Stadt weiter. {6} Er liegt noch in ihrer Schürzentasche, denn sie ist sich nicht sicher, ob er unerfüllt bleiben muss."
    ],
-   "Q": [
-    [
-     "Sie sehen nicht mehr gut und brauchen eine Brille.",
-     "4. Stock",
-     "3. Stock",
-     0
-    ],
-    [
-     "Sie möchten Ihre Medikamente abholen.",
-     "2. Stock",
-     "4. Stock",
-     2
-    ],
-    [
-     "Ihre kleine Tochter hat Fieber.",
-     "4. Stock",
-     "3. Stock",
-     1
-    ],
-    [
-     "Sie möchten eine Massage.",
-     "2. Stock",
-     "1. Stock",
-     0
-    ],
-    [
-     "Sie möchten mit Geräten trainieren.",
-     "2. Stock",
-     "Erdgeschoss",
-     2
-    ]
+   "S": [
+    "Dahinter verbirgt sich ein ungewöhnliches Projekt.",
+    "Darauf notiert man ohne Namen, was im Leben nicht geklappt hat.",
+    "Einige davon sind lustig, andere machen traurig.",
+    "Dann hilft ein Gast einem anderen, den er gar nicht kennt.",
+    "Sie höre nur zu und stelle keine Fragen, betont sie.",
+    "Ihren eigenen Zettel hat die Künstlerin bisher nicht aufgehängt.",
+    "Deshalb kostet eine Karte seit Januar doppelt so viel.",
+    "Der Junge reitet seitdem jeden Tag zur Schule."
    ]
   },
   "L3": {
-   "b": "Mein Unfall",
+   "h": "Der Mann, der Achterbahnen in den Garten baut",
    "x": [
-    "Liebe Vanessa,",
-    "entschuldige, dass ich erst heute schreibe. Ich hatte vor zwei Wochen einen Unfall beim Skifahren. Mein Bein ist gebrochen! Drei Tage war ich im Krankenhaus, jetzt bin ich zu Hause und liege auf dem Sofa. Schmerzen habe ich fast keine mehr, aber mir ist so langweilig.",
-    "Meine Mutter kommt jeden Tag und kocht für mich. Das ist lieb, aber sie redet den ganzen Tag über meine Wohnung und meine Haare! Ich lese viel und habe angefangen, Gitarre zu lernen. Die Nachbarn sind nicht so begeistert.",
-    "In vier Wochen darf ich wieder laufen. Unsere Wanderung im Mai können wir leider nicht machen. Hast du Lust, mich am Wochenende zu besuchen? Bring bitte ein paar gute Filme mit. Kuchen haben wir genug, meine Mutter backt jeden Tag!",
-    "Deine Tina"
+    "Wer bei Familie Rademacher zum Kaffee eingeladen ist, sollte vorher nicht zu viel essen. Hinter dem Haus, zwischen Apfelbäumen und Gemüsebeet, erhebt sich eine hölzerne Achterbahn, vierundsechzig Meter lang und an der höchsten Stelle fast vier Meter hoch. Gebaut hat sie Wolfram Rademacher, 59, von Beruf Busmechaniker.",
+    "Als Zehnjähriger hatte er eine Zeichnung an sein Fenster geklebt: eine Bahn, die vom Kinderzimmer bis zur Schule führte. „Mein Vater sagte, das sei Unsinn, und da hatte er natürlich recht“, erzählt Rademacher. Vergessen hat er die Idee trotzdem nie. Als seine Kinder auszogen und der Garten plötzlich leer wirkte, kaufte er Holz.",
+    "Ohne Pannen ging es nicht ab. Der erste Wagen blieb mitten in der Kurve stehen, der zweite war zu schnell und landete samt einem Sandsack im Kompost. Rademacher bestellte Fachbücher, besuchte abends einen Mathematikkurs und rechnete alles neu. „In der Schule fand ich Mathematik schrecklich“, sagt er. „Hätte man mir damals gesagt, wozu man sie braucht, wäre ich vielleicht Ingenieur geworden.“",
+    "Nach zwei Jahren stand der Prüfer vor der Tür. Ein Nachbar hatte die Behörde informiert, weil er um die Sicherheit der Kinder fürchtete. Der Beamte maß, klopfte, schüttelte den Kopf und fuhr schließlich selbst eine Runde. Er verlangte einen höheren Zaun und stärkere Schrauben, dann gab er die Bahn frei. Der Nachbar, so heißt es, fahre inzwischen auch gern mit.",
+    "Geld verlangt Rademacher nicht, obwohl er es könnte. Ein Freizeitpark wollte ihm die Konstruktion abkaufen und bot eine beachtliche Summe. Er lehnte ab. Einmal im Monat öffnet er den Garten für Kinder aus dem nahen Heim. Dort war er früher selbst zwei Jahre lang, als seine Mutter krank war. Das erzählt er aber nur, wenn man danach fragt.",
+    "Und was kommt als Nächstes? Seine Frau Elke hat vorsorglich einen Zettel an die Werkstatt gehängt: „Kein Riesenrad!“ Rademacher grinst. Ein Riesenrad plane er wirklich nicht. An seinem Fenster klebt jedoch wieder eine Zeichnung, und sie hat verdächtig viel mit Wasser zu tun."
    ],
    "Q": [
     [
-     "Tina hat sich verletzt, als sie",
+     "Wann entstand die Idee zu der Bahn?",
      [
-      "Ski gefahren ist.",
-      "gewandert ist.",
-      "Gitarre gespielt hat."
+      "In seiner Kindheit",
+      "Nach der Geburt seiner Kinder",
+      "Während seiner Ausbildung"
      ]
     ],
     [
-     "Im Moment",
+     "Was sagt er heute über Mathematik?",
      [
-      "hat Tina wenig Schmerzen.",
-      "ist Tina im Krankenhaus.",
-      "arbeitet Tina."
+      "Er hätte ihren Nutzen gern früher verstanden.",
+      "Er findet sie noch immer schrecklich.",
+      "Er hat sie schon als Schüler geliebt."
      ]
     ],
     [
-     "Tinas Mutter",
+     "Warum kam ein Beamter zu Rademacher?",
      [
-      "hilft ihr jeden Tag.",
-      "wohnt weit weg.",
-      "spielt Gitarre."
+      "Jemand hatte sich Sorgen gemacht.",
+      "Rademacher hatte ihn um Hilfe gebeten.",
+      "Es war ein Unfall mit Kindern passiert."
      ]
     ],
     [
-     "Im Mai kann Tina nicht",
+     "Was entschied der Beamte?",
      [
-      "wandern.",
-      "lesen.",
-      "kochen."
+      "Die Bahn durfte mit Verbesserungen bleiben.",
+      "Die Bahn durfte nur von Erwachsenen benutzt werden.",
+      "Die Bahn musste langsamer fahren."
      ]
     ],
     [
-     "Vanessa soll",
+     "Warum lädt er Kinder aus dem Heim ein?",
      [
-      "Filme mitbringen.",
-      "Kuchen backen.",
-      "Tinas Haare schneiden."
+      "Weil er selbst einmal dort gelebt hat",
+      "Weil ein Freizeitpark ihn dafür bezahlt",
+      "Weil seine Mutter dort gearbeitet hat"
+     ]
+    ],
+    [
+     "Was erfährt man am Ende des Textes?",
+     [
+      "Er denkt über ein neues Projekt nach.",
+      "Er baut für seine Frau ein Riesenrad.",
+      "Er möchte die Werkstatt schließen."
      ]
     ]
    ]
   },
   "L4": {
-   "i": "Sechs Personen suchen im Internet nach Angeboten für ihre Gesundheit.",
-   "A": [
-    [
-     "www.rauchfrei-jetzt.de",
-     "Hören Sie mit dem Rauchen auf! Gruppe für Männer und Frauen, jeden Montag."
-    ],
-    [
-     "www.apotheke-nacht.de",
-     "Welche Apotheke hat heute Nacht geöffnet? Suchen Sie nach Ihrer Stadt."
-    ],
-    [
-     "www.yoga-am-meer.de",
-     "Eine Woche Yoga und Ruhe an der Ostsee, mit gesundem Essen."
-    ],
-    [
-     "www.fussball-frauen.de",
-     "Unsere Frauenmannschaft sucht neue Spielerinnen. Training: Dienstag, 19 Uhr."
-    ],
-    [
-     "www.laufschuhe-test.de",
-     "Welcher Schuh passt zu Ihnen? Kommen Sie zum kostenlosen Test in unser Geschäft."
-    ],
-    [
-     "www.gesund-kochen.de",
-     "500 leichte Rezepte mit wenig Fett und Zucker."
-    ]
+   "i": "Eine Zeitschrift fragt: Macht Geld glücklich?",
+   "T": [
+    "Drei Jahre lang wusste ich nie, ob ich die Stromrechnung bezahlen kann. Wer sagt, dass Geld unwichtig ist, hat immer genug davon gehabt. Ohne eine gewisse Sicherheit kann man sich über gar nichts freuen.",
+    "Als ich mein Gehalt verdoppelt hatte, war ich vier Wochen lang begeistert. Dann war alles wieder normal, und ich wollte das nächste Auto. Der Mensch gewöhnt sich leider an jeden Luxus.",
+    "Ich lag im Krankenhaus neben einem sehr reichen Mann. Er hätte alles gegeben, um mit dem jungen Pfleger zu tauschen. Solange man gesund ist, vergisst man, was wirklich zählt.",
+    "Die schönsten Stunden der Woche verbringe ich mit meinen drei besten Freunden beim Kartenspielen. Der Einsatz beträgt zehn Cent. Menschen, auf die man sich verlassen kann, gibt es in keinem Laden.",
+    "Es kommt darauf an, wofür man es ausgibt. Über eine teure Uhr freut man sich kurz. Als ich aber meiner Schwester die Reise zu unserer Tante bezahlt habe, war ich wochenlang glücklich.",
+    "Unglücklich wird man erst, wenn man über den Zaun schaut. In meinem Dorf waren alle gleich arm und zufrieden. Dann kaufte einer einen Traktor, und plötzlich fehlte jedem etwas.",
+    "An den Automaten in unserem Bahnhof kann man nur noch mit Karte zahlen. Letzte Woche habe ich deshalb den Zug verpasst. Eine Beschwerde habe ich schon geschrieben.",
+    "Mein Onkel sammelt Münzen aus der ganzen Welt. Die älteste stammt aus dem Jahr 1620. Verkaufen würde er sie niemals, obwohl ihm schon viel geboten wurde."
    ],
-   "Q": [
-    [
-     "Es ist 23 Uhr, und Frau Adam braucht ein Medikament.",
-     1
-    ],
-    [
-     "Sabine hat viel Stress und möchte Urlaub machen.",
-     2
-    ],
-    [
-     "Herr Nowak möchte besser essen, weil er zu dick ist.",
-     5
-    ],
-    [
-     "Der kleine Jan möchte Fußball spielen.",
-     -1
-    ],
-    [
-     "Olaf möchte joggen und braucht noch die richtigen Schuhe.",
-     4
-    ]
+   "H": [
+    "Wer Sorgen hat, sieht es anders",
+    "Die Freude hält nicht lange an",
+    "Gesundheit ist unbezahlbar",
+    "Freundschaft kann man nicht kaufen",
+    "Schenken macht am meisten Spaß",
+    "Der Vergleich ist das Problem"
+   ]
+  },
+  "L5": {
+   "h": "Teilnahmebedingungen der Stiftung Sternenflug",
+   "i": "Sie möchten sich bei einer Stiftung um Geld für ein Projekt bewerben und lesen die Bedingungen.",
+   "H": [
+    "Wer sich bewerben kann",
+    "Verwendung des Geldes",
+    "Bericht nach Projektende",
+    "Zusammensetzung der Jury",
+    "Geschichte der Stiftung",
+    "Bewerbungsfrist",
+    "Spenden an die Stiftung",
+    "Rechte an Fotos"
+   ],
+   "P": [
+    "Gefördert werden Einzelpersonen und Gruppen ab 16 Jahren, die ihren Wohnsitz in Deutschland, Österreich oder der Schweiz haben. Bei Minderjährigen ist die Zustimmung der Eltern erforderlich. Mitarbeiterinnen und Mitarbeiter der Stiftung sowie deren Angehörige sind ausgeschlossen.",
+    "Die bewilligte Summe darf ausschließlich für die im Antrag genannten Zwecke ausgegeben werden. Anschaffungen über 500 Euro sind vorher zu genehmigen. Beträge, die nicht benötigt wurden, sind innerhalb von vier Wochen zurückzuzahlen.",
+    "Spätestens drei Monate nach dem Abschluss ist schriftlich darzustellen, was erreicht wurde und welche Schwierigkeiten aufgetreten sind. Alle Rechnungen sind in Kopie beizulegen. Wer diese Pflicht nicht erfüllt, kann keine weiteren Mittel beantragen."
    ]
   },
   "H1": [
    {
     "D": [
      [
-      "K",
-      "Guten Tag, Herr Busch, hier ist die Praxis Doktor Sommer. Sie haben morgen um neun Uhr einen Termin zur Blutuntersuchung. Bitte denken Sie daran: Sie dürfen vorher nichts essen. Wasser trinken ist erlaubt."
+      "E",
+      "Musikschule Allegro, Winkler, guten Tag."
+     ],
+     [
+      "A",
+      "Guten Tag, mein Name ist Roth. Ich bin sechzig und möchte Klavier lernen. Ist das zu spät?"
+     ],
+     [
+      "E",
+      "Überhaupt nicht! Unser ältester Schüler ist neunundsiebzig. Haben Sie denn ein Instrument zu Hause?"
+     ],
+     [
+      "A",
+      "Noch nicht. Ich wollte erst sehen, ob es mir liegt."
+     ],
+     [
+      "E",
+      "Das ist vernünftig. Sie können bei uns ein Klavier zum Üben mieten. Kommen Sie doch zu einer Probestunde, die ist kostenlos. Ginge es am Dienstag um elf?"
+     ],
+     [
+      "A",
+      "Dienstag passt mir ausgezeichnet."
      ]
     ],
+    "rf": [
+     "Herr Roth besitzt schon ein Klavier.",
+     0
+    ],
     "q": [
-     "Was darf Herr Busch vor dem Termin nicht?",
+     "Was macht Herr Roth am Dienstag?",
      [
-      "Essen",
-      "Wasser trinken",
-      "Sport machen"
+      "Er nimmt an einer Probestunde teil.",
+      "Er mietet ein Klavier für zu Hause.",
+      "Er trifft den ältesten Schüler."
      ]
     ]
    },
@@ -7526,47 +7938,35 @@ const DATA=[
     "D": [
      [
       "T",
-      "Liebe Sportfreunde, der Fitnessraum ist heute ab achtzehn Uhr geschlossen, weil wir neue Geräte bekommen. Das Schwimmbad bleibt wie immer bis zweiundzwanzig Uhr geöffnet."
-     ]
-    ],
-    "q": [
-     "Was kann man um zwanzig Uhr machen?",
-     [
-      "Schwimmen",
-      "An Geräten trainieren",
-      "Neue Geräte kaufen"
-     ]
-    ]
-   },
-   {
-    "D": [
+      "Sag mal, Greta, wenn du im Lotto gewinnen würdest, was tätest du zuerst?"
+     ],
      [
       "E",
-      "Hallo Max, hier ist Lea. Ich kann heute nicht Tennis spielen, mein Arm tut weh. Aber ich möchte dich trotzdem sehen. Wollen wir spazieren gehen? Ich warte um fünf am Park auf dich."
+      "Ich würde ausschlafen! Nein, im Ernst: Ich würde mir ein Jahr freinehmen und ein Boot bauen."
+     ],
+     [
+      "T",
+      "Ein Boot? Du wirst doch schon in der Badewanne seekrank!"
+     ],
+     [
+      "E",
+      "Man kann es ja auch nur anschauen. Mein Großvater hat Boote gebaut, und ich habe noch seine Werkzeuge. Und du?"
+     ],
+     [
+      "T",
+      "Ich würde wahrscheinlich genauso weiterleben. Nur mit besserem Kaffee."
      ]
     ],
-    "q": [
-     "Was möchte Lea heute machen?",
-     [
-      "Spazieren gehen",
-      "Tennis spielen",
-      "Zum Arzt gehen"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "A",
-      "Und nun unser Gesundheitstipp: Sie sitzen den ganzen Tag im Büro? Stehen Sie jede Stunde einmal auf, und gehen Sie ein paar Schritte. Schon zwei Minuten helfen Ihrem Rücken. Kaffee hilft übrigens nicht!"
-     ]
+    "rf": [
+     "Greta fährt gern mit dem Boot.",
+     0
     ],
     "q": [
-     "Was soll man jede Stunde tun?",
+     "Was sagt der Mann über sein Leben?",
      [
-      "Sich kurz bewegen",
-      "Einen Kaffee trinken",
-      "Zwanzig Minuten laufen"
+      "Er würde kaum etwas ändern.",
+      "Er möchte weniger arbeiten.",
+      "Er hat schon im Lotto gewonnen."
      ]
     ]
    },
@@ -7574,724 +7974,768 @@ const DATA=[
     "D": [
      [
       "K",
-      "Hier ist die Apotheke am Markt. Frau Lenz, Ihr Medikament ist erst morgen da, weil wir es bestellen mussten. Sie können es ab zehn Uhr abholen. Das Rezept haben wir schon, Sie brauchen nur Ihren Namen zu sagen."
+      "Haben Sie einen Traum, für den bisher das Geld gefehlt hat? Dann hören Sie jetzt gut zu! Unser Sender verlost zum zehnten Geburtstag dreimal zweitausend Euro. Erzählen Sie uns Ihren Wunsch in höchstens einer Minute, und zwar als Sprachnachricht. Die Nummer finden Sie auf unserer Internetseite. Einsendeschluss ist der dreißigste April. Welche drei Träume erfüllt werden, entscheiden nicht wir, sondern die Hörerinnen und Hörer. Die Abstimmung läuft in der ersten Maiwoche."
      ]
     ],
+    "rf": [
+     "Man muss seinen Wunsch als Brief schicken.",
+     0
+    ],
     "q": [
-     "Wann ist das Medikament da?",
+     "Wer wählt die Gewinner aus?",
      [
-      "Morgen",
-      "Heute um zehn Uhr",
-      "Nächste Woche"
+      "Das Publikum",
+      "Die Mitarbeiter des Senders",
+      "Der Zufall"
+     ]
+    ]
+   },
+   {
+    "D": [
+     [
+      "A",
+      "Frau Jansen, ich habe Ihren Antrag auf ein Jahr Auszeit gelesen. Sie wollen wirklich um die Welt segeln?"
+     ],
+     [
+      "K",
+      "Ja, mit meinem Mann. Wir sparen seit neun Jahren darauf."
+     ],
+     [
+      "A",
+      "Ich gebe zu, ich bin ein bisschen neidisch. Aber wer leitet inzwischen Ihre Abteilung?"
+     ],
+     [
+      "K",
+      "Herr Petrov wäre bereit. Ich würde ihn drei Monate lang einarbeiten."
+     ],
+     [
+      "A",
+      "Gut, dann stimme ich zu. Unter einer Bedingung: Sie schicken uns aus jedem Hafen eine Karte!"
+     ],
+     [
+      "K",
+      "Versprochen!"
+     ]
+    ],
+    "rf": [
+     "Der Chef erlaubt die Auszeit.",
+     1
+    ],
+    "q": [
+     "Was macht Herr Petrov?",
+     [
+      "Er übernimmt die Aufgaben von Frau Jansen.",
+      "Er segelt ein Jahr lang um die Welt.",
+      "Er schreibt Karten an die Abteilung."
+     ]
+    ]
+   },
+   {
+    "D": [
+     [
+      "E",
+      "Hallo Paul, hier ist Mama. Ich habe gerade deinen Brief gelesen. Du willst also dein Studium wechseln, von Chemie zu Philosophie. Papa ist noch etwas erschrocken, aber mach dir keine Sorgen, der beruhigt sich wieder. Mir ist nur wichtig, dass du vorher mit jemandem sprichst, der das Fach schon studiert hat. Die Tochter von Frau Reuter hat gerade ihren Abschluss gemacht, ich habe dir ihre Nummer geschickt. Komm am Sonntag zum Essen, dann reden wir in Ruhe."
+     ]
+    ],
+    "rf": [
+     "Die Mutter ist gegen den Plan ihres Sohnes.",
+     0
+    ],
+    "q": [
+     "Was soll Paul zuerst tun?",
+     [
+      "Sich bei einer Absolventin informieren",
+      "Seinem Vater einen Brief schreiben",
+      "Sein Studium in Chemie beenden"
      ]
     ]
    }
   ],
   "H2": {
-   "i": "Sie hören ein Gespräch über eine Familie. Wer macht welchen Sport?",
-   "l": [
-    "Peter",
-    "Susanne",
-    "Tochter Lara",
-    "Sohn Nico",
-    "Großvater"
-   ],
-   "o": [
-    "Radfahren",
-    "Schwimmen",
-    "Tanzen",
-    "Klettern",
-    "Wandern",
-    "Fußball",
-    "Tennis",
-    "Yoga"
-   ],
+   "i": "Sie hören im Radio ein Interview mit einer Frau, die beruflich Träume erforscht.",
    "D": [
     [
-     "E",
-     "Du siehst so fit aus, Peter! Was machst du?"
-    ],
-    [
-     "T",
-     "Ich fahre jeden Tag mit dem Rad ins Büro, zwanzig Kilometer!"
+     "A",
+     "Guten Abend bei „Fragen der Nacht“. Jeder von uns träumt, aber warum eigentlich? Doktor Nora Winzer erforscht das seit zwanzig Jahren. Frau Doktor Winzer, was haben Sie letzte Nacht geträumt?"
     ],
     [
      "E",
-     "Wow! Und Susanne, macht sie immer noch Yoga?"
+     "Guten Abend! Ich stand in einer Bäckerei und hatte statt Geld nur Knöpfe dabei. Ich schreibe jeden Morgen alles auf. Mein Mann bringt mir erst danach den Kaffee, sonst ist der Traum weg."
     ],
     [
-     "T",
-     "Nein, dafür hat sie keine Zeit mehr. Sie geht jetzt vor der Arbeit schwimmen."
-    ],
-    [
-     "E",
-     "Und eure Kinder? Lara hat doch getanzt."
-    ],
-    [
-     "T",
-     "Das macht Lara immer noch gern, dreimal in der Woche. Unser Sohn Nico wollte nie Fußball spielen. Er liebt Klettern, ich kann gar nicht hinsehen!"
+     "A",
+     "Manche Hörer sagen, sie träumen nie."
     ],
     [
      "E",
-     "Und dein Vater?"
+     "Das stimmt nicht. Sie erinnern sich nur nicht daran. Wenn wir solche Menschen im Labor zur richtigen Zeit wecken, erzählen sie uns ganze Romane. Jeder träumt mehrmals pro Nacht."
     ],
     [
-     "T",
-     "Der ist achtundsiebzig und geht jeden Sonntag in den Bergen wandern."
+     "A",
+     "Und wozu ist das gut?"
     ],
     [
      "E",
-     "Ihr seid ja eine richtige Sportfamilie!"
-    ]
-   ]
-  },
-  "H3": [
-   {
-    "D": [
-     [
-      "K",
-      "Was fehlt Ihnen denn, Herr Maier?"
-     ],
-     [
-      "T",
-      "Ich habe seit drei Tagen Husten und Halsschmerzen."
-     ],
-     [
-      "K",
-      "Haben Sie auch Fieber?"
-     ],
-     [
-      "T",
-      "Nein, zum Glück nicht."
-     ]
-    ],
-    "q": [
-     "Was hat der Mann nicht?",
-     [
-      "Fieber",
-      "Husten",
-      "Halsschmerzen"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "A",
-      "Wie oft soll ich die Tabletten nehmen?"
-     ],
-     [
-      "E",
-      "Dreimal am Tag, immer nach dem Essen. Und das fünf Tage lang."
-     ]
-    ],
-    "q": [
-     "Wie oft am Tag nimmt der Mann die Tabletten?",
-     [
-      "Dreimal",
-      "Einmal",
-      "Fünfmal"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "K",
-      "Kommst du mit ins Fitnessstudio, Ole?"
-     ],
-     [
-      "T",
-      "Ach nein, das ist mir zu teuer. Ich laufe lieber im Park."
-     ],
-     [
-      "K",
-      "Aber es regnet doch!"
-     ],
-     [
-      "T",
-      "Das macht mir nichts."
-     ]
-    ],
-    "q": [
-     "Warum geht Ole nicht ins Fitnessstudio?",
-     [
-      "Es kostet zu viel.",
-      "Es regnet.",
-      "Er mag keinen Sport."
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "E",
-      "Wie hat deine Mannschaft gespielt? Habt ihr gewonnen?"
-     ],
-     [
-      "A",
-      "Leider nicht. Bis zur letzten Minute stand es zwei zu zwei, und dann haben die anderen noch ein Tor geschossen."
-     ]
-    ],
-    "q": [
-     "Wie war das Ergebnis für die Mannschaft?",
-     [
-      "Sie hat verloren.",
-      "Sie hat gewonnen.",
-      "Es stand am Ende zwei zu zwei."
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "K",
-      "Du bist ja so glücklich heute! Hast du Urlaub?"
-     ],
-     [
-      "T",
-      "Nein, noch besser: Der Arzt hat gesagt, dass mein Knie wieder gesund ist. Ich darf wieder tanzen!"
-     ]
-    ],
-    "q": [
-     "Warum freut sich der Mann?",
-     [
-      "Sein Knie ist gesund.",
-      "Er hat Urlaub.",
-      "Er hat tanzen gelernt."
-     ]
-    ]
-   }
-  ],
-  "H4": {
-   "i": "Sie hören im Radio ein Interview mit dem Arzt Dr. Henning Vogel.",
-   "D": [
-    [
-     "K",
-     "Herr Doktor Vogel, Sie schreiben Ihren Patienten manchmal ein besonderes Rezept: Lachen. Meinen Sie das ernst?"
+     "Ganz sicher wissen wir es nicht, das muss ich ehrlich sagen. Vieles spricht dafür, dass das Gehirn aufräumt und Gefühle verarbeitet. Wer Schwieriges erlebt hat, träumt oft davon, und mit der Zeit werden diese Träume dann harmloser. Das ist wie eine kostenlose Behandlung über Nacht."
     ],
     [
-     "T",
-     "Natürlich! Lachen ist gut für das Herz und hilft gegen Stress. Ich habe sogar eine Lachgruppe gegründet."
+     "A",
+     "Was halten Sie von Büchern, die Träume erklären? Ein verlorener Zahn bedeutet zum Beispiel einen Todesfall."
     ],
     [
-     "K",
-     "Was passiert in dieser Gruppe?"
+     "E",
+     "Davon halte ich gar nichts. Ein Hund ist für Sie vielleicht ein Freund, für mich bedeutet er Gefahr, weil ich als Kind gebissen wurde. Es gibt kein Wörterbuch für Träume. Fragen Sie sich lieber: Welches Gefühl hatte ich dabei? Das ist die wichtigste Spur."
     ],
     [
-     "T",
-     "Wir treffen uns jeden Donnerstag und machen Übungen. Zuerst ist das Lachen nicht echt, aber nach zwei Minuten lachen alle wirklich."
+     "A",
+     "Gibt es Träume, die fast alle kennen?"
     ],
     [
-     "K",
-     "Kommen nur kranke Menschen?"
+     "E",
+     "Ja, erstaunlich viele. Wir fallen, wir werden verfolgt, oder wir sitzen in einer Prüfung und wissen nichts. Diesen Traum haben sogar Siebzigjährige noch. In den letzten Jahren kommt etwas Neues hinzu: Das Handy geht nicht, wenn man dringend Hilfe rufen will."
     ],
     [
-     "T",
-     "Nein, jeder kann kommen. Unser jüngster Teilnehmer ist neunzehn, die älteste ist einundneunzig."
+     "A",
+     "Kann man lernen, seine Träume zu steuern?"
     ],
     [
-     "K",
-     "Brauchen die Leute dann keine Medikamente mehr?"
+     "E",
+     "Zum Teil. Bei Kindern mit schlimmen Albträumen lassen wir den Traum tagsüber malen und dann ein neues Ende erfinden. Das Monster bekommt zum Beispiel eine rosa Schleife. Sie üben das zwei Wochen lang, und bei den meisten wird es deutlich besser."
     ],
     [
-     "T",
-     "Doch, wenn man krank ist, braucht man natürlich Medizin. Lachen ist nur eine Hilfe."
+     "A",
+     "Haben Sie selbst einen unerfüllten Traum, einen bei Tag?"
     ],
     [
-     "K",
-     "Lachen Sie zu Hause auch viel?"
+     "E",
+     "Ich würde gern einmal ein Kinderbuch schreiben. Den Titel habe ich schon, geträumt natürlich! Mir fehlt nur noch die Geschichte dazu."
     ],
     [
-     "T",
-     "Meine Kinder sagen, dass meine Witze schlecht sind. Aber sie lachen trotzdem!"
+     "A",
+     "Dann wünsche ich Ihnen eine gute Nacht mit vielen Ideen. Danke, Frau Doktor Winzer!"
     ]
    ],
    "Q": [
     [
-     "Doktor Vogel findet Lachen gesund.",
+     "Was macht Frau Winzer jeden Morgen zuerst?",
+     [
+      "Sie notiert ihre Träume.",
+      "Sie trinkt mit ihrem Mann Kaffee.",
+      "Sie geht in eine Bäckerei."
+     ]
+    ],
+    [
+     "Was sagt sie über Menschen, die angeblich nicht träumen?",
+     [
+      "Sie vergessen ihre Träume.",
+      "Sie schlafen nicht tief genug.",
+      "Sie sollten ins Labor kommen."
+     ]
+    ],
+    [
+     "Welche Aufgabe haben Träume wahrscheinlich?",
+     [
+      "Sie helfen, Gefühle zu verarbeiten.",
+      "Sie zeigen, was in Zukunft passiert.",
+      "Sie machen den Körper stärker."
+     ]
+    ],
+    [
+     "Was hält sie von Büchern über die Bedeutung von Träumen?",
+     [
+      "Sie lehnt sie ab.",
+      "Sie findet sie nützlich.",
+      "Sie schreibt selbst eines."
+     ]
+    ],
+    [
+     "Welcher Traum ist erst seit einiger Zeit verbreitet?",
+     [
+      "Dass ein Gerät nicht funktioniert",
+      "Dass man eine Prüfung nicht besteht",
+      "Dass man verfolgt wird"
+     ]
+    ],
+    [
+     "Wie hilft man Kindern mit Albträumen?",
+     [
+      "Sie denken sich einen anderen Schluss aus.",
+      "Sie werden in der Nacht geweckt.",
+      "Sie lesen vor dem Schlafen ein Buch."
+     ]
+    ]
+   ]
+  },
+  "H3": {
+   "i": "Sie hören im Radio ein Gespräch zum Thema „Sollte man den Traumberuf suchen oder den sicheren Beruf?“.",
+   "s": [
+    "Moderator",
+    "Frau Vollmer, Berufsberaterin",
+    "Herr Danz, Musiker"
+   ],
+   "D": [
+    [
+     "A",
+     "Sicherheit oder Leidenschaft? Vor dieser Frage stehen jedes Jahr Tausende Schulabgänger. Ich spreche mit Frau Vollmer, die junge Leute berät, und mit Herrn Danz, der als Musiker lebt. Ich wollte übrigens Astronaut werden und bin beim Radio gelandet. Frau Vollmer, was raten Sie?"
+    ],
+    [
+     "K",
+     "Ich rate zuerst, das Wort Traumberuf zu streichen. Es macht nur Druck. Viele junge Menschen glauben, irgendwo warte die eine perfekte Stelle auf sie, und wenn sie die nicht finden, sei das Leben verpfuscht."
+    ],
+    [
+     "T",
+     "Bei mir war es aber genau so. Mit sechs habe ich ein Cello gehört und wusste: Das ist es. Hätte ich auf meine Tante gehört, wäre ich heute unglücklich in einer Bank."
+    ],
+    [
+     "K",
+     "Das freut mich für Sie. Nur sind Sie die Ausnahme. Die meisten entdecken erst beim Arbeiten, was ihnen liegt. Begeisterung kommt oft mit dem Können und nicht umgekehrt."
+    ],
+    [
+     "A",
+     "Kann man denn von der Musik leben, Herr Danz?"
+    ],
+    [
+     "T",
+     "Mal besser, mal schlechter. In manchen Monaten spiele ich auf fünf Hochzeiten, in anderen esse ich viel Reis. Ich unterrichte deshalb zusätzlich zwei Tage pro Woche. Das sollte man wissen, bevor man anfängt."
+    ],
+    [
+     "K",
+     "Sehen Sie, Sie haben sich ein zweites Standbein aufgebaut. Genau das empfehle ich allen, die einen künstlerischen Beruf wollen."
+    ],
+    [
+     "A",
+     "Meine Tochter ist siebzehn und möchte Schauspielerin werden. Ich liege nachts wach, das gebe ich zu."
+    ],
+    [
+     "T",
+     "Lassen Sie sie! Verbote machen den Wunsch nur größer. Mein Vater hat damals gesagt: Du hast drei Jahre, dann sehen wir weiter. Dieses Vertrauen hat mir mehr geholfen als jedes Geld."
+    ],
+    [
+     "K",
+     "Eine zeitliche Grenze finde ich klug. Und man sollte Praktika machen. Wer eine Woche hinter der Bühne gearbeitet hat, sieht den Beruf mit anderen Augen."
+    ],
+    [
+     "T",
+     "Stimmt. Applaus gibt es zehn Minuten am Tag. Den Rest der Zeit schleppt man Kisten."
+    ],
+    [
+     "A",
+     "Das werde ich heute Abend zu Hause erzählen. Ich danke Ihnen beiden!"
+    ]
+   ],
+   "Q": [
+    [
+     "Die Suche nach dem perfekten Beruf setzt Menschen unter Druck.",
      1
     ],
     [
-     "In der Gruppe ist das Lachen von Anfang an echt.",
+     "Ich wusste schon als Kind, was ich werden will.",
+     2
+    ],
+    [
+     "Die Freude an der Arbeit entsteht häufig erst mit der Zeit.",
+     1
+    ],
+    [
+     "Mein Einkommen ist nicht regelmäßig.",
+     2
+    ],
+    [
+     "Ich mache mir Sorgen um die Zukunft meines Kindes.",
      0
     ],
     [
-     "Auch gesunde Menschen dürfen in die Gruppe kommen.",
-     1
+     "Das Vertrauen der Eltern ist sehr wichtig.",
+     2
+    ]
+   ]
+  },
+  "H4": {
+   "i": "Sie hören einen Vortrag zum Thema „Wie man Vorsätze in die Tat umsetzt“.",
+   "D": [
+    [
+     "E",
+     "Einen schönen guten Abend! Ich freue mich, dass Sie im Januar so zahlreich gekommen sind. Im März wäre der Saal vermutlich halb leer. Mein Name ist Gesa Petri. Ich war Lehrerin für Sport und bilde heute Trainerinnen und Trainer aus. Heute Abend geht es darum, warum aus guten Vorsätzen so selten etwas wird."
     ],
     [
-     "Der Arzt findet Medikamente unwichtig.",
-     0
+     "E",
+     "Ein typischer Vorsatz lautet: Ich will gesünder leben. Klingt gut, ist aber nutzlos. Unser Kopf weiß nicht, was er damit anfangen soll. Sagen Sie lieber: Dienstags nach der Arbeit gehe ich zwanzig Minuten schwimmen. Je genauer Zeit und Ort feststehen, desto größer ist die Chance, dass Sie es tun."
     ],
     [
-     "Seine Kinder lachen über seine Witze.",
-     1
+     "E",
+     "Mein zweiter Punkt überrascht viele: Erzählen Sie nicht jedem von Ihren Plänen! Wer überall verkündet, dass er einen Roman schreibt, wird schon dafür bewundert. Das fühlt sich an, als hätte man es bereits geschafft. Weihen Sie nur eine einzige Person ein, die regelmäßig nachfragt."
+    ],
+    [
+     "E",
+     "Drittens sollten Sie mit Hindernissen rechnen. Stellen Sie sich nicht nur vor, wie schön es am Ziel ist. Überlegen Sie: Was könnte dazwischenkommen? Bei mir ist es der Regen. Also habe ich beschlossen: Wenn es regnet, mache ich Übungen im Wohnzimmer. Dieses Wenn-dann hat mir schon oft geholfen."
+    ],
+    [
+     "E",
+     "Viele geben auf, sobald sie einmal gescheitert sind. Sie haben am Freitag geraucht und denken: Jetzt ist alles egal. Das ist, als würden Sie wegen eines platten Reifens auch die anderen drei zerstechen. Ein Ausrutscher ist nur ein Ausrutscher. Machen Sie am nächsten Tag einfach weiter."
+    ],
+    [
+     "E",
+     "Wie lange dauert es, bis etwas zur Gewohnheit wird? Oft liest man einundzwanzig Tage. Das ist leider zu optimistisch. Im Durchschnitt sind es ungefähr zwei Monate, bei manchen dauert es noch viel länger. Seien Sie also geduldig mit sich."
+    ],
+    [
+     "E",
+     "Und noch ein ungewöhnlicher Rat: Streichen Sie Wünsche, die gar nicht Ihre eigenen sind. Ich habe jahrelang versucht, Geige zu lernen, weil meine Mutter davon träumte. Als ich das Instrument verschenkt hatte, fühlte ich mich zehn Kilo leichter. Seitdem singe ich, falsch, aber mit Begeisterung."
+    ],
+    [
+     "E",
+     "Auf Ihren Plätzen liegt eine Postkarte. Schreiben Sie bitte einen einzigen Vorsatz darauf und dazu Ihre Adresse. Ich sammle die Karten am Ende ein und schicke sie Ihnen im Juni zu. Dann können Sie selbst sehen, was daraus geworden ist. Ich wünsche Ihnen viel Erfolg!"
+    ]
+   ],
+   "Q": [
+    [
+     "Was macht Frau Petri heute beruflich?",
+     [
+      "Sie bildet andere Trainer aus.",
+      "Sie unterrichtet Sport an einer Schule.",
+      "Sie trainiert Schwimmer."
+     ]
+    ],
+    [
+     "Wie sollte ein Vorsatz formuliert sein?",
+     [
+      "Mit einer genauen Angabe von Zeit und Ort",
+      "So allgemein wie möglich",
+      "Mit einem weit entfernten Ziel"
+     ]
+    ],
+    [
+     "Wem soll man von seinen Plänen erzählen?",
+     [
+      "Nur einem Menschen",
+      "Möglichst vielen Menschen",
+      "Überhaupt niemandem"
+     ]
+    ],
+    [
+     "Was tut sie, wenn es regnet?",
+     [
+      "Sie trainiert zu Hause.",
+      "Sie geht trotzdem hinaus.",
+      "Sie verschiebt ihr Training."
+     ]
+    ],
+    [
+     "Was will sie mit dem Beispiel vom Reifen sagen?",
+     [
+      "Man soll nach einem Fehler nicht aufgeben.",
+      "Man soll sein Auto regelmäßig prüfen.",
+      "Man soll lieber zu Fuß gehen."
+     ]
+    ],
+    [
+     "Was sagt sie über Gewohnheiten?",
+     [
+      "Es dauert länger, als viele denken.",
+      "Nach drei Wochen ist es geschafft.",
+      "Bei allen dauert es gleich lange."
+     ]
+    ],
+    [
+     "Warum hat sie die Geige verschenkt?",
+     [
+      "Es war nicht ihr eigener Wunsch.",
+      "Sie wollte lieber Klavier spielen.",
+      "Das Instrument war ihr zu schwer."
+     ]
+    ],
+    [
+     "Was geschieht mit den Postkarten?",
+     [
+      "Die Teilnehmer bekommen sie im Sommer zurück.",
+      "Sie werden im Saal laut vorgelesen.",
+      "Frau Petri behält sie als Erinnerung."
+     ]
     ]
    ]
   },
   "S1": {
-   "i": "Sie waren heute mit Ihrem Freund Tarek zum Sport verabredet, aber Sie sind krank. Schreiben Sie ihm eine SMS.",
+   "t": "Träume verwirklichen",
+   "i": "Sie schreiben einen Forumsbeitrag zum Thema „Den sicheren Beruf für einen Traum aufgeben“.",
    "p": [
-    "Sagen Sie das Treffen ab.",
-    "Schreiben Sie, was Ihnen fehlt.",
-    "Schreiben Sie, wann Sie wieder Sport machen können."
+    "Äußern Sie Ihre Meinung dazu, für einen Traum die Stelle zu kündigen.",
+    "Nennen Sie Gründe, warum manche Menschen diesen Schritt machen.",
+    "Nennen Sie andere Möglichkeiten, sich einen Traum zu erfüllen.",
+    "Nennen Sie Vorteile dieser Möglichkeiten."
    ],
-   "m": "Hallo Tarek, ich kann heute leider nicht zum Sport kommen. Ich habe Fieber und Halsschmerzen. Der Arzt sagt, dass ich nächste Woche wieder trainieren darf. Bis bald! …"
+   "m": "Immer wieder liest man von Menschen, die ihre Stelle kündigen, um ein Café zu eröffnen oder um die Welt zu reisen. Ich bewundere ihren Mut, halte einen so großen Schritt aber für riskant.\n\nFür diese Entscheidung gibt es viele Gründe. Manche sind mit ihrer Arbeit unzufrieden, andere haben eine Krankheit überstanden und wollen keine Zeit mehr verlieren. Wieder andere haben das Gefühl, als hätten sie bisher nur für die Wünsche anderer gelebt.\n\nEs gibt aber auch vorsichtigere Wege. Man könnte zunächst in Teilzeit arbeiten und den Traum nebenbei ausprobieren. Möglich wäre auch eine Auszeit von einigen Monaten oder ein neues Hobby.\n\nSo behält man ein festes Einkommen und merkt schnell, ob die Idee im Alltag funktioniert. Wenn es nicht klappt, hat man nichts verloren, sondern eine Erfahrung gewonnen.\n\nWenn ich selbst vor dieser Frage stünde, würde ich langsam anfangen. Meiner Meinung nach sollte man seine Träume ernst nehmen, dabei aber die Wirklichkeit nicht vergessen."
   },
   "S2": {
-   "i": "Sie möchten im Fitnessstudio „Aktiv“ Sport machen. Schreiben Sie eine E-Mail an Frau Hahn.",
+   "i": "Sie singen in einem Chor. Nächsten Monat ist das große Jubiläumskonzert, aber an diesem Tag haben Sie eine wichtige Aufnahmeprüfung für Ihre Traumausbildung. Schreiben Sie eine Nachricht an den Leiter des Chors, Herrn Professor Wieland.",
    "p": [
-    "Schreiben Sie, welchen Sport Sie machen möchten.",
-    "Fragen Sie nach dem Preis.",
-    "Fragen Sie nach einer kostenlosen Probestunde."
+    "Zeigen Sie Verständnis dafür, dass das Konzert für alle wichtig ist.",
+    "Beschreiben Sie Ihre Situation.",
+    "Machen Sie einen Vorschlag für eine Lösung.",
+    "Bitten Sie um eine Antwort."
    ],
-   "m": "Sehr geehrte Frau Hahn,\nich interessiere mich für Ihr Fitnessstudio. Ich habe oft Rückenschmerzen und möchte gern einen Yogakurs machen. Wie viel kostet das im Monat? Ist es möglich, eine kostenlose Probestunde zu bekommen?\nMit freundlichen Grüßen\n…"
+   "m": "Sehr geehrter Herr Professor Wieland,\n\nseit fast einem Jahr üben wir für das Jubiläumskonzert am 12. Mai. Ich weiß, wie viel Arbeit Sie und alle anderen hineingesteckt haben und dass jede Stimme gebraucht wird.\n\nUmso schwerer fällt mir diese Nachricht: Gestern habe ich die Einladung zur Aufnahmeprüfung an der Schauspielschule in Leipzig bekommen, und sie findet genau an diesem Tag statt. Hätte ich eine andere Möglichkeit, würde ich den Termin verschieben. Leider gibt es nur diesen einen im Jahr.\n\nMeinen kurzen Soloteil könnte Frau Lindemann übernehmen. Sie kennt das Lied gut, und ich würde in den nächsten Wochen gern mit ihr üben. Außerdem könnte ich am Vorabend beim Aufbau der Bühne helfen.\n\nWäre das für Sie eine akzeptable Lösung? Über eine kurze Rückmeldung wäre ich Ihnen sehr dankbar.\n\nMit freundlichen Grüßen\n[Ihr Name]"
   },
   "P1": [
-   "Sport?",
-   "Krank?",
-   "Gesund essen?",
-   "Schlafen?"
+   [
+    "Sich einen Traum erfüllen",
+    [
+     "Beschreiben Sie mehrere Möglichkeiten (zum Beispiel sparen, eine Auszeit nehmen, den Beruf wechseln).",
+     "Beschreiben Sie eine Möglichkeit genauer.",
+     "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+    ]
+   ],
+   [
+    "Was Menschen glücklich macht",
+    [
+     "Beschreiben Sie mehrere Dinge (zum Beispiel Familie, Erfolg im Beruf, Hobbys).",
+     "Beschreiben Sie eines davon genauer.",
+     "Nennen Sie positive und negative Seiten und bewerten Sie diese."
+    ]
+   ]
   ],
   "P2": {
-   "q": "Was machen Sie für Ihre Gesundheit?",
+   "q": "Sollten junge Menschen nach der Schule ein freies Jahr machen?",
    "p": [
-    "Sport?",
-    "Essen?",
-    "Schlafen?",
-    "Arzt?"
-   ]
-  },
-  "P3": {
-   "i": "Sie möchten am Samstag zusammen schwimmen gehen. Finden Sie einen Termin.",
-   "A": [
-    [
-     "8–10 Uhr",
-     "Hausputz"
-    ],
-    [
-     "13–15 Uhr",
-     "Kindergeburtstag"
-    ],
-    [
-     "18–20 Uhr",
-     "Essen mit Freunden"
-    ]
-   ],
-   "B": [
-    [
-     "10–12 Uhr",
-     "Markt und Einkaufen"
-    ],
-    [
-     "12–13 Uhr",
-     "Mittagessen"
-    ],
-    [
-     "17–18 Uhr",
-     "Telefontermin"
-    ]
-   ],
-   "r": "Zum Beispiel um 15 Uhr: Dann haben beide Zeit bis 17 Uhr."
-  },
-  "M": {
-   "q": [
-    [
-     "Welchen Sport machen Sie?",
-     "Ich gehe zweimal in der Woche schwimmen."
-    ],
-    [
-     "Wann waren Sie zuletzt krank?",
-     "Im Winter. Ich hatte Husten und Fieber."
-    ],
-    [
-     "Ist es für Sie wichtig, gesund zu essen?",
-     "Ja, ich esse jeden Tag Obst und wenig Zucker."
-    ],
-    [
-     "Wie lange schlafen Sie?",
-     "Meistens sieben Stunden, am Wochenende länger."
-    ]
-   ],
-   "t": "Gesundheit ist für mich sehr wichtig. Ich versuche, jeden Tag ein bisschen Sport zu machen. Morgens gehe ich zu Fuß zur Arbeit, das sind ungefähr dreißig Minuten. Am Wochenende spiele ich mit Freunden Volleyball. Ich esse viel Gemüse und trinke viel Wasser, obwohl ich Cola sehr gern mag. Ich finde es auch wichtig, genug zu schlafen. Deshalb gehe ich um elf Uhr ins Bett. Zum Arzt gehe ich einmal im Jahr. Letztes Jahr hatte ich oft Rückenschmerzen. Seitdem mache ich jeden Abend Übungen, und jetzt geht es mir besser.",
-   "d": [
-    "Hast du Lust, am Samstag schwimmen zu gehen?",
-    "Ja, gern! Wie ist es um 10 Uhr?",
-    "Um 10 Uhr bin ich mit dem Putzen fertig. Das passt.",
-    "Ach, Entschuldigung! Da muss ich ja auf den Markt. Und um 12 Uhr esse ich zu Mittag. Geht es um 13 Uhr?",
-    "Da feiert mein Sohn Geburtstag, bis 15 Uhr.",
-    "Dann gehen wir um 15 Uhr. Um 17 Uhr habe ich einen Telefontermin.",
-    "Gut, zwei Stunden Schwimmen sind genug.",
-    "Prima. Wir treffen uns um 15 Uhr vor dem Schwimmbad. Vergiss dein Handtuch nicht!"
+    "Erfahrungen und Selbstständigkeit",
+    "Verlust von Zeit",
+    "Kosten für die Familie",
+    "Situation in Ihrem Heimatland"
    ]
   }
  },
  {
   "n": 11,
-  "t": "Städte und Wohnungen",
-  "s": "Wohnen, Nachbarn, Stadtreisen",
+  "t": "Mensch und Natur",
   "G": [
    [
-    "Hier ist ___. Das Haus ist leer.",
+    "In den nächsten Jahrzehnten ___ die Temperaturen weiter steigen.",
     [
-     "niemand",
-     "jemand",
-     "man",
-     "alle"
+     "werden",
+     "wurden",
+     "wird",
+     "geworden"
     ],
-    "niemand = keine Person"
+    "Futur I: werden + Infinitiv; das Subjekt steht im Plural."
    ],
    [
-    "Hat ___ angerufen, als ich weg war?",
+    "Bis zum Jahr 2050 werden viele Gletscher ___.",
     [
-     "jemand",
-     "man",
-     "alle",
-     "etwas"
+     "verschwunden sein",
+     "verschwunden haben",
+     "verschwinden sein",
+     "verschwunden werden"
     ],
-    "jemand = eine Person, man weiß nicht, wer"
+    "Futur II: werden + Partizip II + sein; verschwinden bildet das Perfekt mit sein."
    ],
    [
-    "Ich habe Hunger. Haben wir noch ___ im Kühlschrank?",
+    "In zwei Stunden werden die Helfer den Strand ___.",
     [
-     "etwas",
-     "jemanden",
-     "niemanden",
-     "nichts mehr"
+     "gereinigt haben",
+     "reinigen haben",
+     "gereinigt sein",
+     "gereinigt worden"
     ],
-    "etwas = eine Sache"
+    "Futur II: Etwas wird in der Zukunft abgeschlossen sein."
    ],
    [
-    "Das ist der Nachbar, ___ immer so laut Musik hört.",
+    "Tom ist noch nicht da. Er wird wohl den Bus ___.",
     [
-     "der",
-     "den",
-     "dem",
-     "das"
+     "verpasst haben",
+     "verpasst sein",
+     "verpassen haben",
+     "verpasst werden"
     ],
-    "Relativpronomen Nominativ maskulin: der"
+    "Futur II drückt hier eine Vermutung über die Vergangenheit aus."
    ],
    [
-    "Die Wohnung, ___ wir gemietet haben, liegt im dritten Stock.",
+    "Der Wald wurde 1990 unter Schutz gestellt. Seitdem ___ er für Autos gesperrt.",
     [
-     "die",
-     "der",
-     "den",
-     "das"
-    ],
-    "Relativpronomen Akkusativ feminin: die"
-   ],
-   [
-    "Der Schrank, ___ ich gekauft habe, passt nicht ins Zimmer.",
-    [
-     "den",
-     "der",
-     "dem",
-     "das"
-    ],
-    "Relativpronomen Akkusativ maskulin: den"
-   ],
-   [
-    "Das ist das Haus, ___ mein Großvater gebaut hat.",
-    [
-     "das",
-     "den",
-     "der",
-     "die"
-    ],
-    "Relativpronomen Akkusativ neutral: das"
-   ],
-   [
-    "Stell die Lampe bitte ___ Tisch.",
-    [
-     "auf den",
-     "auf dem",
-     "auf das",
-     "auf der"
-    ],
-    "Wohin? stellen + Akkusativ: auf den Tisch"
-   ],
-   [
-    "Das Bild hängt ___ Wand.",
-    [
-     "an der",
-     "an die",
-     "an den",
-     "an dem"
-    ],
-    "Wo? hängen + Dativ: an der Wand"
-   ],
-   [
-    "Ich habe den Schlüssel in die Tasche ___.",
-    [
-     "gelegt",
-     "gelegen",
-     "legte",
-     "legen"
-    ],
-    "Wohin? legen – hat gelegt"
-   ],
-   [
-    "Deine Jacke ___ über dem Stuhl.",
-    [
-     "hängt",
-     "legt",
-     "stellt",
-     "setzt"
-    ],
-    "Wo? hängen; legen, stellen und setzen fragen nach Wohin."
-   ],
-   [
-    "Der Teppich ___ vor dem Sofa.",
-    [
-     "liegt",
-     "legt",
-     "stellt",
-     "setzt"
-    ],
-    "Wo? liegen"
-   ],
-   [
-    "Wir ___ am Wochenende nach Dresden fahren. Was meinst du?",
-    [
-     "könnten",
-     "konnten",
-     "könntet",
-     "könnte"
-    ],
-    "Höflicher Vorschlag: wir könnten"
-   ],
-   [
-    "Es ___ schön, wenn du mir beim Umzug hilfst.",
-    [
+     "ist",
+     "hat",
      "wäre",
-     "hätte",
-     "würde",
-     "wurde"
+     "worden"
     ],
-    "Es wäre schön, wenn …"
+    "Zustandspassiv: sein + Partizip II beschreibt das Ergebnis."
    ],
    [
-    "Die Leute, ___ über uns wohnen, sind sehr nett.",
+    "Als die Feuerwehr eintraf, ___ das Feuer bereits gelöscht.",
     [
-     "die",
-     "der",
-     "den",
-     "denen"
+     "war",
+     "hatte",
+     "wird",
+     "ist"
     ],
-    "Relativpronomen Nominativ Plural: die"
+    "Zustandspassiv in der Vergangenheit: war + Partizip II"
+   ],
+   [
+    "Die Straße ist seit gestern ___. Niemand kann hier durchfahren.",
+    [
+     "überschwemmt",
+     "überschwemmen",
+     "überschwemmend",
+     "überschwemmte"
+    ],
+    "Zustandspassiv: sein + Partizip II"
+   ],
+   [
+    "Das Interesse ___ Umweltthemen nimmt bei jungen Leuten zu.",
+    [
+     "an",
+     "auf",
+     "über",
+     "mit"
+    ],
+    "das Interesse an + Dativ"
+   ],
+   [
+    "Viele Bürger machen sich Sorgen ___ die Zukunft des Waldes.",
+    [
+     "um",
+     "auf",
+     "an",
+     "von"
+    ],
+    "die Sorge um + Akkusativ"
+   ],
+   [
+    "Die Angst ___ Überschwemmungen ist in dieser Region groß.",
+    [
+     "vor",
+     "an",
+     "auf",
+     "zu"
+    ],
+    "die Angst vor + Dativ"
+   ],
+   [
+    "Die Forscher suchen nach einer Antwort ___ diese Frage.",
+    [
+     "auf",
+     "über",
+     "zu",
+     "für"
+    ],
+    "die Antwort auf + Akkusativ"
+   ],
+   [
+    "Der Einfluss des Menschen ___ das Klima ist deutlich zu erkennen.",
+    [
+     "auf",
+     "an",
+     "für",
+     "über"
+    ],
+    "der Einfluss auf + Akkusativ"
+   ],
+   [
+    "Die Nachfrage ___ Strom aus Sonne und Wind steigt.",
+    [
+     "nach",
+     "auf",
+     "an",
+     "für"
+    ],
+    "die Nachfrage nach + Dativ"
+   ],
+   [
+    "Morgen ___ die neue Solaranlage in Betrieb genommen werden.",
+    [
+     "wird",
+     "wurde",
+     "ist",
+     "worden"
+    ],
+    "Futur I im Passiv: werden + Partizip II + werden"
+   ],
+   [
+    "Der Grund ___ das Fischsterben ist noch unbekannt.",
+    [
+     "für",
+     "nach",
+     "an",
+     "zu"
+    ],
+    "der Grund für + Akkusativ"
    ]
   ],
   "L1": {
-   "h": "Ein Haus für alle",
-   "x": [
-    "Im Haus Nummer 9 in der Bremer Kastanienstraße wohnen 31 Personen: Familien, Studenten und Rentner. Jede Wohnung hat eine eigene Küche und ein Bad. Im Erdgeschoss gibt es aber noch eine große Küche, die alle benutzen dürfen.",
-    "Die Idee hatte das Ehepaar Yildiz. „Früher haben wir in einem Hochhaus gewohnt und nach zehn Jahren niemanden gekannt“, erzählt Herr Yildiz. Zusammen mit acht anderen Familien kaufte das Paar ein altes Schulgebäude. Der Umbau dauerte drei Jahre und war teurer als geplant.",
-    "Heute passt die Rentnerin Elli Baum auf die Kinder auf, wenn die Eltern arbeiten. Dafür bringen die Studenten ihr die Einkäufe nach oben. Jeden Freitag wird zusammen gekocht. Streit gibt es natürlich auch, meistens über die Waschmaschinen: Es gibt nur drei. Deshalb hängt jetzt eine Liste an der Kellertür. Wenn eine Wohnung frei wird, melden sich mehr als hundert Leute."
+   "i": "Sie lesen in einem Forum, welche Beziehung Menschen zur Natur haben.",
+   "P": [
+    [
+     "Elfriede",
+     "Seit dreißig Jahren zähle ich Schmetterlinge, jeden Samstag auf derselben Wiese. Früher kam ich auf vierzig verschiedene Arten, letzten Sommer waren es noch elf. Meine Listen schicke ich an die Universität, dort werden sie ausgewertet. Mein Knie macht nicht mehr richtig mit, deshalb begleitet mich jetzt meine Enkelin. Sie erkennt die Tiere inzwischen schneller als ich. Dass sie weitermachen wird, ist für mich das Schönste."
+    ],
+    [
+     "Dragan",
+     "Ehrlich gesagt konnte ich mit Natur nie viel anfangen. Ich bin im neunten Stock aufgewachsen, der einzige Baum stand auf dem Parkplatz. Dann hat meine Frau einen Hund mitgebracht. Seitdem gehe ich bei jedem Wetter zweimal am Tag durch den Stadtwald. Ich weiß jetzt, wo der Fuchs wohnt und wann die Kastanien blühen. Meine alten Freunde glauben mir kein Wort."
+    ],
+    [
+     "Birte",
+     "Ich lebe auf einer Hallig in der Nordsee. Wenn im Winter das Wasser kommt, sind wir manchmal tagelang vom Festland abgeschnitten. Früher passierte das ein paarmal im Jahr, heute viel öfter. Mein Haus wurde letztes Jahr um einen Meter erhöht. Viele fragen, warum wir nicht wegziehen. Aber meine Familie wohnt hier seit neun Generationen, und ich möchte nicht die Erste sein, die aufgibt."
+    ],
+    [
+     "Ludwig",
+     "Ich bin Bauer in der fünften Generation. Vor sechs Jahren habe ich aufgehört, Gift zu spritzen. Die Ernte war im ersten Jahr katastrophal, und mein Vater hat drei Wochen nicht mit mir gesprochen. Ich musste alles neu lernen. Heute verdiene ich ungefähr so viel wie vorher, denn meine Kunden zahlen mehr. Und die Lerchen sind zurück, ich höre sie jeden Morgen."
+    ]
    ],
    "Q": [
     [
-     "Was gibt es im Erdgeschoss?",
-     [
-      "Eine gemeinsame Küche",
-      "Drei Waschmaschinen",
-      "Einen Kindergarten"
-     ]
+     "Wer erlebt die Folgen des Klimawandels am eigenen Haus?",
+     2
     ],
     [
-     "Warum wollte das Ehepaar Yildiz anders wohnen?",
-     [
-      "Es hatte keinen Kontakt zu den Nachbarn.",
-      "Es hatte zu wenig Platz.",
-      "Das Hochhaus war zu teuer."
-     ]
+     "Wer unterstützt die Wissenschaft?",
+     0
     ],
     [
-     "Was war das Haus früher?",
-     [
-      "Eine Schule",
-      "Ein Hochhaus",
-      "Ein Hotel"
-     ]
+     "Wer hat durch ein Tier die Natur entdeckt?",
+     1
     ],
     [
-     "Was macht Elli Baum?",
-     [
-      "Sie hilft den Familien.",
-      "Sie kocht jeden Tag.",
-      "Sie kauft für die Studenten ein."
-     ]
+     "Wer hat seine Arbeitsweise völlig geändert?",
+     3
     ],
     [
-     "Worüber streiten die Bewohner?",
-     [
-      "Über das Wäschewaschen",
-      "Über die laute Musik",
-      "Über das Essen am Freitag"
-     ]
+     "Wer gibt sein Wissen an die nächste Generation weiter?",
+     0
+    ],
+    [
+     "Wer möchte die Heimat trotz Gefahr nicht verlassen?",
+     2
+    ],
+    [
+     "Wer hatte wegen einer Entscheidung Streit in der Familie?",
+     3
+    ],
+    [
+     "Wer kommt aus einer Umgebung ohne viel Grün?",
+     1
+    ],
+    [
+     "Wer kann sich über die Rückkehr einer Tierart freuen?",
+     3
     ]
    ]
   },
   "L2": {
-   "h": "Möbelhaus Wohnfein",
-   "b": [
-    [
-     "4. Stock",
-     "Küchen, Restaurant"
-    ],
-    [
-     "3. Stock",
-     "Schlafzimmer: Betten, Schränke, Bettwäsche"
-    ],
-    [
-     "2. Stock",
-     "Wohnzimmer: Sofas, Regale, Teppiche"
-    ],
-    [
-     "1. Stock",
-     "Badezimmer, Kinderzimmer, Büromöbel"
-    ],
-    [
-     "Erdgeschoss",
-     "Lampen, Bilder, Pflanzen, Kundendienst"
-    ]
+   "h": "Wenn der Wolf wieder da ist",
+   "x": [
+    "Am Rand der Lausitz steht Schäferin Antje Kirsten vor ihrer Weide und zählt. {1} Vor zwei Jahren fehlten nach einer einzigen Nacht achtzehn Tiere.",
+    "Über hundertfünfzig Jahre lang gab es in Deutschland keine frei lebenden Wölfe. {2} Seit der Jahrtausendwende sind sie aus Polen zurückgekehrt und haben sich in vielen Regionen ausgebreitet.",
+    "Naturfreunde freuen sich über diese Entwicklung. {3} Er jagt nämlich vor allem kranke und schwache Rehe, was dem Wald guttut.",
+    "Kirsten hasst den Wolf nicht, das ist ihr wichtig. {4} Nach dem Angriff schaffte sie zwei große Hunde an, die Tag und Nacht bei den Schafen leben.",
+    "Die Hunde haben sich bewährt, sind aber teuer. {5} Den Rest muss sie selbst aufbringen, und Futter und Tierarzt werden jedes Jahr teurer.",
+    "Wie es weitergeht, wird vielerorts diskutiert. {6} Dort streitet sie sich mit dem Förster und trinkt danach mit ihm ein Bier. Eine einfache Lösung, sagt sie, gebe es eben nicht."
    ],
-   "Q": [
-    [
-     "Sie haben ein Baby und suchen ein Kinderbett.",
-     "3. Stock",
-     "1. Stock",
-     1
-    ],
-    [
-     "Ihr Wohnzimmer ist zu dunkel.",
-     "2. Stock",
-     "4. Stock",
-     2
-    ],
-    [
-     "Sie brauchen einen Schreibtisch.",
-     "1. Stock",
-     "2. Stock",
-     0
-    ],
-    [
-     "Sie möchten ein neues Sofa.",
-     "3. Stock",
-     "2. Stock",
-     1
-    ],
-    [
-     "Sie haben Durst und möchten eine Pause machen.",
-     "1. Stock",
-     "Erdgeschoss",
-     2
-    ]
+   "S": [
+    "Dreihundertzwölf Schafe, heute ist also keines verschwunden.",
+    "Man hatte sie im neunzehnten Jahrhundert ausgerottet.",
+    "Für sie erfüllt das Raubtier eine wichtige Aufgabe.",
+    "Sie wünsche sich nur, dass man ihre Sorgen ernst nehme.",
+    "Der Staat übernimmt nur einen Teil der Kosten.",
+    "Auch Kirsten geht zu fast jeder Versammlung.",
+    "Seitdem verkauft sie nur noch Gemüse auf dem Markt.",
+    "Aus diesem Grund ist das Jagen von Rehen verboten."
    ]
   },
   "L3": {
-   "b": "Endlich eine Wohnung!",
+   "h": "Der Fluss, der seine Kurven zurückbekam",
    "x": [
-    "Hallo Ben,",
-    "ich habe endlich eine Wohnung gefunden! Sie liegt im Westen von Leipzig, in einem Altbau aus dem Jahr 1905. Es sind zwei Zimmer mit Küche und Bad, zusammen 54 Quadratmeter. Die Wohnung ist hell, und von der Küche sieht man in einen grünen Hof. Einen Balkon gibt es leider nicht.",
-    "Die Vermieterin wohnt auch im Haus. Sie ist sehr freundlich, aber sie möchte, dass man die Treppe jede Woche putzt. Die Wohnung liegt im vierten Stock ohne Aufzug, da brauche ich kein Fitnessstudio mehr!",
-    "Am nächsten Samstag ziehe ich um. Hättest du Zeit, mir zu helfen? Mein Bruder kommt mit einem großen Auto, aber er hat Rückenschmerzen und darf nichts tragen. Ich mache danach für alle Pizza. Die Lampe, die du mir geschenkt hast, hänge ich ins Wohnzimmer!",
-    "Bis bald",
-    "Jana"
+    "Auf alten Karten sieht die Schwarze Laab aus wie eine Schlange, die sich durch die Wiesen windet. Auf den Karten der Siebzigerjahre ist sie ein Strich. Damals hatte man den kleinen Fluss begradigt, damit die Bauern größere Felder bekamen und das Wasser schneller abfloss. Niemand dachte an die Fische, und an die Dörfer weiter unten dachte offenbar auch keiner.",
+    "Dort kam das Hochwasser nun mit doppelter Geschwindigkeit an. Viermal innerhalb von zehn Jahren standen in Unterlaab die Keller voll. Nach der letzten Überschwemmung machte der Wasserbauer Tilman Reich einen Vorschlag, den viele zuerst für einen Witz hielten: Statt höhere Mauern zu bauen, wollte er dem Fluss seine Kurven zurückgeben.",
+    "Der Widerstand war heftig. Elf Landwirte hätten Land abgeben müssen, einer drohte mit dem Anwalt. Reich zog für ein halbes Jahr in ein Gästezimmer im Dorf, half beim Heumachen und saß abends in fremden Küchen. Schließlich fand sich eine Lösung: Die Bauern erhielten andere Flächen, die der Gemeinde gehörten. Unterschrieben haben am Ende alle, der letzte allerdings erst um Mitternacht.",
+    "Die Bagger arbeiteten nur sieben Monate. Den Rest erledigte das Wasser selbst. Es schuf kleine Inseln, tiefe Stellen und Sandbänke, die in keinem Plan standen. „Wir haben nur die Tür geöffnet“, sagt Reich. Schon im zweiten Frühling zählten Biologen dreimal so viele Fischarten wie vorher. Auch der Biber kehrte zurück, was nicht jeden freut, denn er fällt mit Vorliebe Obstbäume.",
+    "Die eigentliche Prüfung kam im vergangenen Juli. Zwei Tage lang regnete es ohne Pause. In Unterlaab trugen die Menschen schon ihre Möbel nach oben. Doch der Fluss breitete sich auf den Wiesen aus, genau wie berechnet, und die Keller blieben trocken. In der Nachbargemeinde, die sich für Mauern entschieden hatte, entstand dagegen ein Schaden in Millionenhöhe.",
+    "Seither führt Reich fast jede Woche Besucher durch das Tal. Er warnt sie allerdings vor falschen Hoffnungen. Gegen extreme Unwetter helfe auf Dauer auch der schönste Fluss nicht, wenn sich das Klima weiter erwärme. Und noch etwas lasse sich nicht mit dem Bagger herstellen: das Vertrauen der Leute."
    ],
    "Q": [
     [
-     "Janas neue Wohnung",
+     "Warum wurde der Fluss früher begradigt?",
      [
-      "ist in einem alten Haus.",
-      "ist sehr dunkel.",
-      "hat einen Balkon."
+      "Um mehr Platz für die Landwirtschaft zu haben",
+      "Um die Dörfer vor Hochwasser zu schützen",
+      "Um mehr Fische fangen zu können"
      ]
     ],
     [
-     "Die Vermieterin",
+     "Was schlug Tilman Reich vor?",
      [
-      "wohnt im selben Haus.",
-      "putzt die Treppe.",
-      "ist unfreundlich."
+      "Den alten Verlauf wiederherzustellen",
+      "Höhere Mauern am Ufer zu bauen",
+      "Die Keller besser abzudichten"
      ]
     ],
     [
-     "Im Haus gibt es",
+     "Wie überzeugte er die Landwirte?",
      [
-      "keinen Aufzug.",
-      "ein Fitnessstudio.",
-      "nur drei Stockwerke."
+      "Durch persönlichen Kontakt und einen Tausch",
+      "Durch hohe Geldbeträge und Verträge",
+      "Durch die Drohung mit einem Anwalt"
      ]
     ],
     [
-     "Ben soll",
+     "Was sagt der Text über die Bauarbeiten?",
      [
-      "beim Umzug helfen.",
-      "Pizza machen.",
-      "ein Auto mitbringen."
+      "Vieles hat die Natur selbst gestaltet.",
+      "Alles entstand genau nach dem Plan.",
+      "Sie dauerten länger als erwartet."
      ]
     ],
     [
-     "Janas Bruder kann",
+     "Was geschah bei dem starken Regen im Juli?",
      [
-      "keine Möbel tragen.",
-      "nicht kommen.",
-      "nicht Auto fahren."
+      "Unterlaab blieb von Schäden verschont.",
+      "Unterlaab musste geräumt werden.",
+      "Die Nachbargemeinde hatte mehr Glück."
+     ]
+    ],
+    [
+     "Wovor warnt Reich die Besucher?",
+     [
+      "Davor, das Projekt für die Lösung aller Probleme zu halten",
+      "Davor, den Biber in ihre Gemeinde zu lassen",
+      "Davor, den Bauern zu viel Vertrauen zu schenken"
      ]
     ]
    ]
   },
   "L4": {
-   "i": "Sechs Personen suchen im Internet nach Angeboten zum Thema Wohnen.",
-   "A": [
-    [
-     "www.wg-zimmer.de",
-     "Zimmer in Wohngemeinschaften, ideal für Studenten, ab 280 Euro."
-    ],
-    [
-     "www.umzug-leicht.de",
-     "Wir packen und transportieren Ihre Möbel in ganz Deutschland."
-    ],
-    [
-     "www.ferienhaus-daenemark.de",
-     "Häuser direkt am Strand, für zwei bis zehn Personen."
-    ],
-    [
-     "www.garten-freund.de",
-     "Alles für Balkon und Garten: Blumen, Erde und Gartenmöbel."
-    ],
-    [
-     "www.maler-bunt.de",
-     "Neue Farbe für Ihre Wände! Unsere Maler kommen auch am Samstag."
-    ],
-    [
-     "www.senioren-wohnen.de",
-     "Moderne Wohnungen für ältere Menschen, mit Aufzug und Hilfe im Alltag."
-    ]
+   "i": "Eine Zeitschrift fragt: Sind Zoos heute noch richtig?",
+   "T": [
+    "Ein Elefant läuft in der Wildnis bis zu fünfzig Kilometer am Tag. Im Gehege dreht er Kreise. Man kann es noch so schön gestalten, es bleibt ein Gefängnis.",
+    "Manche Arten gäbe es ohne Zoos gar nicht mehr. Das Przewalski-Pferd war in der Natur ausgestorben und lebt heute wieder in der Mongolei. Solche Erfolge vergisst man leicht.",
+    "Meine Kinder haben Dutzende Tierfilme gesehen. Aber als sie zum ersten Mal vor einem Nashorn standen, waren sie ganz still. Nur was man wirklich erlebt hat, will man auch schützen.",
+    "Wenn man das Geld für einen neuen Affenpalast nähme und damit ein Stück Regenwald kaufte, wäre viel mehr Tieren geholfen. Man sollte sie dort schützen, wo sie hingehören.",
+    "Ich bin nicht gegen Zoos, aber gegen Eisbären in Stuttgart. Man sollte sich auf Tiere beschränken, die mit unserem Klima und mit wenig Platz zurechtkommen. Dann wäre ich einverstanden.",
+    "In kleinen privaten Tierparks habe ich schreckliche Zustände gesehen. Es müsste viel öfter und ohne Ankündigung geprüft werden. Wer die Regeln verletzt, muss schließen.",
+    "Unser Kater ist sechzehn und schläft fast den ganzen Tag. Nachts läuft er dann über mein Gesicht. Trotzdem würde ich ihn nie hergeben.",
+    "Der Eintritt kostet für uns fünf inzwischen achtzig Euro, und ein Eis kommt noch dazu. Letzten Sonntag sind wir deshalb lieber an den See gefahren."
    ],
-   "Q": [
-    [
-     "Kevin beginnt sein Studium und sucht ein billiges Zimmer.",
-     0
-    ],
-    [
-     "Frau Alt ist 82 und kann nicht mehr gut Treppen steigen.",
-     5
-    ],
-    [
-     "Die Wände bei Familie Groß sind schmutzig.",
-     4
-    ],
-    [
-     "Tanja möchte ein Haus auf dem Land kaufen.",
-     -1
-    ],
-    [
-     "Herr Sommer zieht von Kiel nach Ulm und hat viele Möbel.",
-     1
-    ]
+   "H": [
+    "Tiere gehören nicht hinter Gitter",
+    "Rettung für bedrohte Arten",
+    "Echte Begegnung statt Bildschirm",
+    "Lebensräume erhalten statt Gehege bauen",
+    "Nicht jedes Tier ist geeignet",
+    "Strengere Kontrollen nötig"
+   ]
+  },
+  "L5": {
+   "h": "Regeln im Nationalpark Hohe Tannen",
+   "i": "Sie möchten im Nationalpark wandern und lesen die Regeln.",
+   "H": [
+    "Feuer und Rauchen",
+    "Wege und Sperrgebiete",
+    "Sammeln von Pflanzen und Pilzen",
+    "Übernachten im Park",
+    "Führungen",
+    "Hunde",
+    "Müll",
+    "Radfahren"
+   ],
+   "P": [
+    "Offene Flammen sind im gesamten Gebiet ganzjährig untersagt. Das gilt auch für Gaskocher und Grills. Zigaretten dürfen zwischen März und Oktober nicht angezündet werden. Wer Rauch bemerkt, hat unverzüglich die Nummer 112 zu wählen.",
+    "Die markierten Pfade dürfen nicht verlassen werden. Bereiche mit roten Schildern sind während der Brutzeit der Vögel vollständig geschlossen. Nach einem Sturm können weitere Strecken gesperrt sein; aktuelle Hinweise hängen an den Eingängen aus.",
+    "Beeren dürfen in kleinen Mengen für den eigenen Verzehr mitgenommen werden, höchstens ein Kilogramm pro Person und Tag. Blumen auszugraben oder Zweige abzuschneiden, ist verboten. Für wissenschaftliche Zwecke kann eine Ausnahme beantragt werden."
    ]
   },
   "H1": [
@@ -8299,15 +8743,35 @@ const DATA=[
     "D": [
      [
       "K",
-      "Guten Tag, Herr Engel, hier ist die Hausverwaltung. Am Donnerstag gibt es von acht bis zwölf Uhr kein Wasser im ganzen Haus. Bitte füllen Sie vorher ein paar Flaschen. Danke für Ihr Verständnis."
+      "Tierheim Waldesruh, Schrader, guten Tag."
+     ],
+     [
+      "T",
+      "Guten Tag, Pohlmann. Wir haben auf unserer Terrasse einen Igel gefunden. Er ist sehr klein und läuft am Tag herum."
+     ],
+     [
+      "K",
+      "Das ist kein gutes Zeichen, Igel sind eigentlich nachts unterwegs. Haben Sie ihn gewogen?"
+     ],
+     [
+      "T",
+      "Ja, auf der Küchenwaage, zweihundertachtzig Gramm."
+     ],
+     [
+      "K",
+      "Das ist für November viel zu wenig. Setzen Sie ihn in einen Karton mit Zeitungspapier und bringen Sie ihn bitte gleich vorbei. Und geben Sie ihm auf keinen Fall Milch, nur Wasser!"
      ]
     ],
+    "rf": [
+     "Der Igel braucht Hilfe.",
+     1
+    ],
     "q": [
-     "Was gibt es am Donnerstagvormittag nicht?",
+     "Was soll Herr Pohlmann tun?",
      [
-      "Wasser",
-      "Strom",
-      "Heizung"
+      "Den Igel ins Tierheim bringen",
+      "Den Igel auf der Terrasse lassen",
+      "Dem Igel etwas Milch geben"
      ]
     ]
    },
@@ -8315,15 +8779,39 @@ const DATA=[
     "D": [
      [
       "A",
-      "Hallo Nele, hier ist dein Nachbar Jakob. Bei mir ist ein Paket für dich. Ich bin bis sieben Uhr zu Hause, danach gehe ich ins Kino. Komm einfach vorbei!"
+      "Na, wie läuft dein Garten?"
+     ],
+     [
+      "E",
+      "Frag lieber nicht! Die Schnecken haben den ganzen Salat gefressen, und die Tomaten sind braun."
+     ],
+     [
+      "A",
+      "Bei mir war es am Anfang genauso. Ich habe dann Laufenten von meinem Cousin geliehen. Die fressen jede Schnecke."
+     ],
+     [
+      "E",
+      "Enten? In einem Garten von vierzig Quadratmetern?"
+     ],
+     [
+      "A",
+      "Nur für ein Wochenende! Danach hattest du monatelang Ruhe, sagt mein Cousin immer. Soll ich ihn fragen?"
+     ],
+     [
+      "E",
+      "Na gut, die Nachbarn halten mich ohnehin für verrückt."
      ]
     ],
+    "rf": [
+     "Die Frau ist mit ihrer Ernte zufrieden.",
+     0
+    ],
     "q": [
-     "Was soll Nele tun?",
+     "Was schlägt der Mann vor?",
      [
-      "Ein Paket abholen",
-      "Mit ins Kino gehen",
-      "Jakob anrufen"
+      "Tiere für kurze Zeit auszuleihen",
+      "Nur noch Tomaten zu pflanzen",
+      "Den Cousin im Garten arbeiten zu lassen"
      ]
     ]
    },
@@ -8331,15 +8819,19 @@ const DATA=[
     "D": [
      [
       "E",
-      "Willkommen in Nürnberg! Unsere Stadtführung dauert zwei Stunden. Wir beginnen hier am Hauptmarkt, gehen dann zur Burg und essen am Ende Würstchen. Auf der Burg dürfen Sie fotografieren, in der Kirche bitte nicht."
+      "Und nun eine Wetterwarnung für den Süden des Landes. Heute Abend ziehen ab etwa neunzehn Uhr schwere Gewitter auf. Es muss mit Sturm und großen Hagelkörnern gerechnet werden. Bitte stellen Sie Ihr Auto möglichst in eine Garage und holen Sie Möbel vom Balkon herein. Meiden Sie Wälder und Parks. Das Konzert am Seeufer wurde bereits abgesagt, die Karten bleiben für den Ersatztermin am nächsten Freitag gültig. Gegen Mitternacht beruhigt sich das Wetter wieder."
      ]
     ],
+    "rf": [
+     "Das Gewitter dauert bis zum nächsten Morgen.",
+     0
+    ],
     "q": [
-     "Wo darf man nicht fotografieren?",
+     "Was gilt für das Konzert?",
      [
-      "In der Kirche",
-      "Auf der Burg",
-      "Am Hauptmarkt"
+      "Es findet eine Woche später statt.",
+      "Es beginnt schon vor neunzehn Uhr.",
+      "Es wird in einen Saal verlegt."
      ]
     ]
    },
@@ -8347,760 +8839,788 @@ const DATA=[
     "D": [
      [
       "T",
-      "Sie interessieren sich für die Dreizimmerwohnung in der Goethestraße. Sie können sie am Freitag zwischen vier und sechs Uhr ansehen. Bringen Sie bitte Informationen über Ihr Gehalt mit. Die Miete ist achthundert Euro."
+      "Frau Albers, ich möchte vorschlagen, dass wir auf dem Dach unserer Firma Bienen halten."
+     ],
+     [
+      "K",
+      "Bienen? Herr Schütte, wir sind eine Druckerei! Und was ist mit den Kollegen, die allergisch sind?"
+     ],
+     [
+      "T",
+      "Die Kästen würden ganz oben stehen, dort kommt niemand hin. Ein Imker würde sich um alles kümmern."
+     ],
+     [
+      "K",
+      "Und was kostet uns der Spaß?"
+     ],
+     [
+      "T",
+      "Fast nichts, er bekommt nur die Hälfte des Honigs. Die andere Hälfte könnten wir unseren Kunden schenken."
+     ],
+     [
+      "K",
+      "Gut, das gefällt mir. Laden Sie den Imker einmal ein, dann sehen wir weiter."
      ]
     ],
+    "rf": [
+     "Die Chefin lehnt den Vorschlag ab.",
+     0
+    ],
     "q": [
-     "Was soll man mitbringen?",
+     "Was bekommt der Imker für seine Arbeit?",
      [
-      "Informationen über das Gehalt",
-      "Achthundert Euro",
-      "Drei Fotos"
+      "Einen Teil des Honigs",
+      "Einen festen Monatslohn",
+      "Werbung bei den Kunden"
      ]
     ]
    },
    {
     "D": [
      [
-      "K",
-      "Liebe Bewohner, am Samstag machen wir im Hof ein Sommerfest. Getränke kaufen wir vom Geld der Hauskasse. Bitte bringen Sie einen Salat oder einen Kuchen mit und, ganz wichtig, einen eigenen Teller."
+      "E",
+      "Guten Tag, Herr Engel, hier spricht Kathrin vom Verein Saubere Ufer. Vielen Dank, dass Sie sich für unsere Sammelaktion am Samstag angemeldet haben! Wir treffen uns nicht wie geplant an der Brücke, sondern am Bootshaus, denn dort gibt es mehr Parkplätze. Handschuhe und Säcke bekommen Sie von uns. Bitte ziehen Sie feste Schuhe an, es ist noch sehr nass. Nach der Arbeit gibt es für alle Suppe. Fangen wir um zehn an? Ja, das bleibt so. Bis Samstag!"
      ]
     ],
+    "rf": [
+     "Der Treffpunkt hat sich geändert.",
+     1
+    ],
     "q": [
-     "Was müssen die Bewohner nicht mitbringen?",
+     "Was soll Herr Engel selbst mitbringen?",
      [
-      "Getränke",
-      "Einen Teller",
+      "Geeignete Schuhe",
+      "Säcke für den Müll",
       "Etwas zu essen"
      ]
     ]
    }
   ],
   "H2": {
-   "i": "Sie hören ein Gespräch beim Umzug. Wohin kommen die Sachen?",
-   "l": [
-    "Regal",
-    "Sofa",
-    "Schreibtisch",
-    "Fernseher",
-    "Pflanze"
-   ],
-   "o": [
-    "in den Flur",
-    "ins Wohnzimmer",
-    "ins Kinderzimmer",
-    "in den Keller",
-    "auf den Balkon",
-    "ins Schlafzimmer",
-    "in die Küche",
-    "ins Bad"
-   ],
-   "D": [
-    [
-     "T",
-     "So, Frau Winkler, wo sollen wir das Regal hinstellen? Ins Wohnzimmer?"
-    ],
-    [
-     "K",
-     "Nein, das kommt in den Flur, für die Schuhe."
-    ],
-    [
-     "T",
-     "Gut. Und das große Sofa?"
-    ],
-    [
-     "K",
-     "Das Sofa bitte ins Wohnzimmer, vor das Fenster."
-    ],
-    [
-     "T",
-     "Hier ist noch ein Schreibtisch. Auch ins Wohnzimmer?"
-    ],
-    [
-     "K",
-     "Der gehört meiner Tochter. Bringen Sie ihn bitte ins Kinderzimmer."
-    ],
-    [
-     "T",
-     "Und der alte Fernseher?"
-    ],
-    [
-     "K",
-     "Den brauchen wir nicht mehr. Stellen Sie ihn in den Keller, bitte."
-    ],
-    [
-     "T",
-     "Fast fertig! Diese schöne Pflanze?"
-    ],
-    [
-     "K",
-     "Die braucht viel Sonne. Am besten auf den Balkon."
-    ]
-   ]
-  },
-  "H3": [
-   {
-    "D": [
-     [
-      "K",
-      "In welchem Stock wohnst du jetzt, Philipp?"
-     ],
-     [
-      "T",
-      "Im zweiten. Früher habe ich im fünften gewohnt, und jeden Tag war der Aufzug kaputt!"
-     ]
-    ],
-    "q": [
-     "In welchem Stock wohnt Philipp heute?",
-     [
-      "Im 2. Stock",
-      "Im 5. Stock",
-      "Im 1. Stock"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "E",
-      "Können Sie mir vielleicht einen Hammer leihen?"
-     ],
-     [
-      "A",
-      "Einen Hammer habe ich leider nicht, aber eine Bohrmaschine."
-     ],
-     [
-      "E",
-      "Die habe ich selbst. Dann frage ich Frau Kolb."
-     ]
-    ],
-    "q": [
-     "Was sucht die Frau?",
-     [
-      "Einen Hammer",
-      "Eine Bohrmaschine",
-      "Eine Leiter"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "T",
-      "Wie findest du die Wohnung?"
-     ],
-     [
-      "K",
-      "Die Küche ist super, und das Bad auch. Aber das Schlafzimmer liegt zur Straße, da kann ich nicht schlafen."
-     ]
-    ],
-    "q": [
-     "Was gefällt der Frau nicht?",
-     [
-      "Das Schlafzimmer",
-      "Die Küche",
-      "Das Bad"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "A",
-      "Wie war die Reise nach Heidelberg?"
-     ],
-     [
-      "E",
-      "Wunderbar! Ich habe über hundert Fotos gemacht. Nur das Schloss haben wir nicht gesehen, es war geschlossen."
-     ],
-     [
-      "A",
-      "Schade! Und die alte Brücke?"
-     ],
-     [
-      "E",
-      "Dort waren wir zweimal."
-     ]
-    ],
-    "q": [
-     "Was hat die Frau nicht gesehen?",
-     [
-      "Das Schloss",
-      "Die alte Brücke",
-      "Die Stadt"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "K",
-      "Entschuldigung, könnten Sie die Musik leiser machen? Mein Baby schläft."
-     ],
-     [
-      "T",
-      "Oh, das tut mir leid. Ich feiere heute meinen Geburtstag. Ich mache sofort die Fenster zu und die Musik leiser."
-     ],
-     [
-      "K",
-      "Danke! Und alles Gute!"
-     ]
-    ],
-    "q": [
-     "Warum kommt die Nachbarin?",
-     [
-      "Es ist ihr zu laut.",
-      "Sie möchte gratulieren.",
-      "Sie sucht ihr Baby."
-     ]
-    ]
-   }
-  ],
-  "H4": {
-   "i": "Sie hören im Radio ein Interview mit dem Hausmeister Rolf Zimmer.",
+   "i": "Sie hören im Radio ein Interview mit einem Förster.",
    "D": [
     [
      "E",
-     "Herr Zimmer, Sie arbeiten seit dreißig Jahren als Hausmeister in einem Hochhaus. Wie viele Menschen wohnen dort?"
+     "Herzlich willkommen bei „Draußen“. Mein Gast hat das größte Büro der Stadt, nämlich elfhundert Hektar Wald. Ruben Ahlers ist Förster. Herr Ahlers, was macht ein Förster eigentlich den ganzen Tag? Bäume umarmen?"
     ],
     [
      "T",
-     "Ungefähr vierhundert, aus fünfundzwanzig Ländern. Ich kenne fast alle mit Namen."
+     "Hallo! Schön wäre es. Etwa die Hälfte meiner Zeit sitze ich am Computer, das hat mir vorher niemand gesagt. Ich schreibe Pläne, Rechnungen und Berichte. Aber jeden Morgen um sechs gehe ich hinaus, das lasse ich mir nicht nehmen."
     ],
     [
      "E",
-     "Was machen Sie den ganzen Tag?"
+     "Wie geht es dem Wald?"
     ],
     [
      "T",
-     "Ich repariere Lampen und Türen, und ich arbeite im Garten. Manchmal hole ich eine Katze vom Dach!"
+     "Schlecht, das muss man offen sagen. Die trockenen Sommer haben vor allem den Fichten geschadet. In meinem Revier ist jede dritte tot. Wo früher dunkler Wald war, stehen Sie heute in der Sonne. Beim ersten Mal hatte ich Tränen in den Augen."
     ],
     [
      "E",
-     "Wohnen Sie auch im Haus?"
+     "Was tun Sie dagegen?"
     ],
     [
      "T",
-     "Früher ja, aber da hat jeden Abend jemand geklingelt. Jetzt wohne ich zwei Straßen weiter."
+     "Wir pflanzen nicht mehr nur eine Sorte, sondern mischen Eichen, Ahorn und Linden, auch Bäume aus Südeuropa. Früher wollte man schnell Holz verkaufen, und Fichten wachsen eben schnell. Heute wissen wir: Ein gemischter Wald ist wie eine gute Fußballmannschaft. Wenn einer ausfällt, sind die anderen noch da."
     ],
     [
      "E",
-     "Was war Ihr schönstes Erlebnis?"
+     "Ab wann sieht man den Erfolg?"
     ],
     [
      "T",
-     "Einmal war der Aufzug kaputt, und zwei Leute saßen drei Stunden darin. Ein Jahr später haben sie geheiratet!"
+     "Die Eichen, die ich letzte Woche gepflanzt habe, wird mein Urenkel vielleicht einmal ernten. In zweihundert Jahren! Man arbeitet als Förster immer für Menschen, die man nie kennenlernen wird. Mich macht das nicht traurig, es beruhigt mich."
     ],
     [
      "E",
-     "Sie gehen bald in Rente. Freuen Sie sich?"
+     "Ärgern Sie sich manchmal über Besucher?"
     ],
     [
      "T",
-     "Ja und nein. Die Menschen werden mir fehlen. Deshalb komme ich weiter jeden Freitag zum Kartenspielen."
+     "Über Müll natürlich. Neulich habe ich eine komplette Waschmaschine gefunden. Aber die meisten sind freundlich. Schwieriger ist es mit Leuten, die nachts mit starken Lampen durch den Wald fahren. Die Tiere finden dann keine Ruhe."
+    ],
+    [
+     "E",
+     "Sie bieten auch Kurse für Manager an, stimmt das?"
+    ],
+    [
+     "T",
+     "Ja, seit drei Jahren. Sie müssen zwei Stunden allein an einem Baum sitzen, ohne Telefon. Die ersten zwanzig Minuten sind für viele eine Qual. Am Ende will keiner mehr aufstehen. Mit dem Geld kaufe ich junge Bäume."
+    ],
+    [
+     "E",
+     "Was kann jeder von uns für den Wald tun?"
+    ],
+    [
+     "T",
+     "Bleiben Sie auf den Wegen, und benutzen Sie Dinge aus Holz möglichst lange. Und nehmen Sie Ihre Kinder mit nach draußen, auch wenn sie danach schmutzig sind. Die Hose kann man waschen."
+    ],
+    [
+     "E",
+     "Das merke ich mir. Vielen Dank, Herr Ahlers!"
     ]
    ],
    "Q": [
     [
-     "Herr Zimmer kennt nur wenige Bewohner.",
-     0
+     "Was hat Herrn Ahlers an seinem Beruf überrascht?",
+     [
+      "Die viele Arbeit im Büro",
+      "Das frühe Aufstehen",
+      "Die Größe des Waldes"
+     ]
     ],
     [
-     "Er wohnt heute in dem Hochhaus.",
-     0
+     "Was sagt er über den Zustand des Waldes?",
+     [
+      "Viele Bäume sind abgestorben.",
+      "Er hat sich zuletzt gut erholt.",
+      "Es gibt zu wenig Sonne für die Bäume."
+     ]
     ],
     [
-     "Zwei Leute aus dem Aufzug haben später geheiratet.",
+     "Was macht man heute anders als früher?",
+     [
+      "Man pflanzt verschiedene Baumarten.",
+      "Man verkauft das Holz viel schneller.",
+      "Man setzt vor allem auf Fichten."
+     ]
+    ],
+    [
+     "Wie findet er es, dass er den Erfolg nicht erleben wird?",
+     [
+      "Es gibt ihm Ruhe.",
+      "Es macht ihn traurig.",
+      "Es ist ihm gleichgültig."
+     ]
+    ],
+    [
+     "Was stört die Tiere besonders?",
+     [
+      "Licht in der Nacht",
+      "Alte Geräte im Wald",
+      "Freundliche Spaziergänger"
+     ]
+    ],
+    [
+     "Wofür verwendet er das Geld aus den Kursen?",
+     [
+      "Für neue Bäume",
+      "Für bessere Wege",
+      "Für Ausflüge mit Kindern"
+     ]
+    ]
+   ]
+  },
+  "H3": {
+   "i": "Sie hören im Radio ein Gespräch zum Thema „Windräder: Fortschritt oder Störung?“.",
+   "s": [
+    "Moderatorin",
+    "Herr Friese, Bürgermeister",
+    "Frau Ott, Anwohnerin"
+   ],
+   "D": [
+    [
+     "K",
+     "Strom aus Wind ist sauber, trotzdem wird fast überall darüber gestritten. In Hohenfeld stehen seit einem Jahr acht Windräder. Bei mir sind der Bürgermeister Herr Friese und Frau Ott, die nur neunhundert Meter davon entfernt wohnt. Ich bin heute früh dort vorbeigefahren und fand es ehrlich gesagt beeindruckend. Herr Friese, sind Sie stolz darauf?"
+    ],
+    [
+     "A",
+     "Ja, das bin ich. Wir erzeugen mehr Strom, als die Gemeinde verbraucht. Und mit den Einnahmen konnten wir unser Schwimmbad renovieren, das kurz vor der Schließung stand."
+    ],
+    [
+     "E",
+     "Ich gehe gern schwimmen. Aber wenn der Wind aus Westen kommt, höre ich nachts ein Geräusch wie von einer Waschmaschine, die niemals fertig wird. Ich schlafe seitdem im Arbeitszimmer."
+    ],
+    [
+     "K",
+     "Hat man Sie denn vorher nicht gefragt?"
+    ],
+    [
+     "E",
+     "Es gab eine Versammlung. Dort wurden uns schöne Bilder gezeigt, auf denen die Räder winzig aussahen. Ich fühle mich nicht belogen, aber gut informiert hat man uns auch nicht."
+    ],
+    [
+     "A",
+     "Diese Kritik nehme ich an. Wir waren zu schnell und haben zu wenig erklärt. Heute würde ich die Leute zuerst zu einem anderen Windpark fahren, damit sie sich selbst ein Bild machen."
+    ],
+    [
+     "K",
+     "Man liest auch immer wieder, dass Vögel in die Räder fliegen."
+    ],
+    [
+     "A",
+     "Dafür haben wir jetzt Kameras. Sobald sich ein großer Vogel nähert, bleibt das Rad stehen. Seitdem haben wir keinen einzigen Unfall mehr gezählt."
+    ],
+    [
+     "E",
+     "Ich bin ja gar nicht gegen erneuerbare Energie, auf meinem Dach liegt eine Solaranlage. Mich stört nur, dass wir auf dem Land alles tragen sollen und die Städter den Strom bekommen."
+    ],
+    [
+     "A",
+     "Da spricht sie mir aus dem Herzen. Deshalb fordere ich, dass Anwohner weniger für ihren Strom bezahlen. Das wäre gerecht."
+    ],
+    [
+     "E",
+     "Und nachts zwischen zwölf und vier könnten sie langsamer laufen. Dann würde ich wieder in meinem Bett schlafen."
+    ],
+    [
+     "K",
+     "Das wäre doch eine Lösung! Ich danke Ihnen für das offene Gespräch."
+    ]
+   ],
+   "Q": [
+    [
+     "Die Anlage hat der Gemeinde finanziell geholfen.",
      1
     ],
     [
-     "Er arbeitet noch viele Jahre.",
+     "Mir hat der Anblick der Windräder gefallen.",
      0
     ],
     [
-     "Er möchte die Bewohner auch später treffen.",
+     "Der Lärm hat meinen Alltag verändert.",
+     2
+    ],
+    [
+     "Wir hätten die Bürger besser informieren müssen.",
      1
+    ],
+    [
+     "Dank neuer Technik sind die Tiere besser geschützt.",
+     1
+    ],
+    [
+     "Die Lasten zwischen Stadt und Land sind ungerecht verteilt.",
+     2
+    ]
+   ]
+  },
+  "H4": {
+   "i": "Sie hören einen Vortrag zum Thema „Die Stadt als Lebensraum für Tiere“.",
+   "D": [
+    [
+     "E",
+     "Guten Abend, liebe Naturfreunde. Mein Name ist Henrike Lotz. Ich bin Biologin und arbeite für das Umweltamt. Bevor Sie fragen: Nein, ich fahre nicht jede Woche in den Urwald. Mein Forschungsgebiet liegt zwischen dem Hauptbahnhof und dem Großmarkt, und dort ist mehr los, als Sie denken."
+    ],
+    [
+     "E",
+     "Wussten Sie, dass in unserer Stadt mehr Vogelarten leben als auf den Feldern ringsum? Das liegt nicht daran, dass die Stadt so schön wäre. Auf dem Land findet man oft kilometerweit nur Mais. Hier dagegen gibt es Parks, Friedhöfe, alte Mauern und Balkone. Viele kleine Räume sind besser als ein großer, der überall gleich aussieht."
+    ],
+    [
+     "E",
+     "Tiere passen sich erstaunlich schnell an. Amseln in der Stadt singen lauter und beginnen früher am Morgen, damit man sie trotz des Verkehrs hört. Und unsere Füchse schauen tatsächlich nach links und rechts, bevor sie die Straße überqueren. Bei manchen Fußgängern bin ich mir da nicht so sicher."
+    ],
+    [
+     "E",
+     "Es gibt aber auch Probleme. Das größte sind nicht die Autos, wie viele glauben, sondern Glasscheiben. An großen Fassaden sterben jedes Jahr sehr viele Vögel, weil sie den Himmel darin sehen. Schwarze Aufkleber in Vogelform helfen leider kaum. Besser sind Streifen, die über die ganze Scheibe gehen."
+    ],
+    [
+     "E",
+     "Ein weiteres Thema ist das Füttern. Bitte geben Sie Enten kein Brot! Sie werden davon krank, und das Wasser wird schlecht. Vögel im Garten können Sie dagegen im Winter gern unterstützen, mit Sonnenblumenkernen zum Beispiel. Achten Sie nur darauf, dass der Futterplatz sauber ist."
+    ],
+    [
+     "E",
+     "Was können Sie sonst noch tun? Am meisten hilft es, weniger zu tun. Mähen Sie den Rasen nur zweimal im Jahr. Lassen Sie im Herbst einen Haufen Blätter liegen. Der perfekte Garten ist für Tiere eine Wüste. Meine Nachbarin war zuerst entsetzt über meine Wiese, inzwischen hat sie selbst eine."
+    ],
+    [
+     "E",
+     "Oft ruft man bei uns an, weil ein Wildschwein im Vorgarten steht. Bleiben Sie dann ruhig, gehen Sie langsam zurück und machen Sie keinen Lärm. Und vor allem: Füttern Sie es nicht, auch wenn die Kleinen niedlich sind. Nur so behalten die Tiere ihre Scheu vor uns."
+    ],
+    [
+     "E",
+     "Wenn Sie Lust haben, selbst zu forschen, machen Sie bei unserer Zählung mit. An einem Sonntag im Mai notieren Sie eine Stunde lang alle Vögel, die Sie von Ihrem Fenster aus sehen. Das Blatt dafür finden Sie auf der Seite des Umweltamts. Letztes Jahr waren viertausend Menschen dabei. Herzlichen Dank!"
+    ]
+   ],
+   "Q": [
+    [
+     "Wo forscht Frau Lotz?",
+     [
+      "In der Stadt",
+      "Im Urwald",
+      "Auf den Feldern"
+     ]
+    ],
+    [
+     "Warum leben in der Stadt so viele Vogelarten?",
+     [
+      "Es gibt dort viele verschiedene Plätze.",
+      "Es gibt dort weniger Lärm als früher.",
+      "Die Menschen füttern sie regelmäßig."
+     ]
+    ],
+    [
+     "Was machen Amseln in der Stadt anders?",
+     [
+      "Sie singen lauter und früher.",
+      "Sie fliegen höher als auf dem Land.",
+      "Sie leben vor allem auf Friedhöfen."
+     ]
+    ],
+    [
+     "Was ist für Vögel in der Stadt besonders gefährlich?",
+     [
+      "Große Flächen aus Glas",
+      "Der starke Autoverkehr",
+      "Schwarze Aufkleber"
+     ]
+    ],
+    [
+     "Was sagt sie über das Füttern?",
+     [
+      "Im Winter darf man Gartenvögeln helfen.",
+      "Enten sollte man etwas Brot geben.",
+      "Man sollte Vögel niemals füttern."
+     ]
+    ],
+    [
+     "Wie sollte ein Garten für Tiere sein?",
+     [
+      "Nicht zu ordentlich",
+      "Möglichst groß",
+      "Ohne alte Blätter"
+     ]
+    ],
+    [
+     "Was soll man tun, wenn man ein Wildschwein trifft?",
+     [
+      "Sich langsam entfernen",
+      "Laut rufen und klatschen",
+      "Ihm etwas zu fressen geben"
+     ]
+    ],
+    [
+     "Was passiert an einem Sonntag im Mai?",
+     [
+      "Bürger zählen Vögel.",
+      "Das Umweltamt öffnet seine Türen.",
+      "Freiwillige putzen Fenster."
+     ]
     ]
    ]
   },
   "S1": {
-   "i": "Sie ziehen am Samstag um. Schreiben Sie Ihrer Freundin Mona eine SMS.",
+   "t": "Umweltschutz im Alltag",
+   "i": "Sie schreiben einen Forumsbeitrag zum Thema „Was kann der Einzelne für die Umwelt tun?“.",
    "p": [
-    "Schreiben Sie, was Sie am Samstag machen.",
-    "Bitten Sie Mona um Hilfe.",
-    "Nennen Sie die Uhrzeit und die Adresse."
+    "Äußern Sie Ihre Meinung dazu, ob jeder Einzelne die Umwelt schützen sollte.",
+    "Nennen Sie Gründe, warum viele Menschen zu wenig tun.",
+    "Nennen Sie Möglichkeiten, im Alltag die Umwelt zu schützen.",
+    "Nennen Sie Vorteile dieser Möglichkeiten."
    ],
-   "m": "Liebe Mona, am Samstag ziehe ich um. Könntest du mir bitte helfen? Wir beginnen um 9 Uhr in der Goethestraße 12. Danach gibt es Pizza für alle! …"
+   "m": "Fast jeden Tag hören wir Nachrichten über Hitze, Stürme und schmelzende Gletscher. Ich bin davon überzeugt, dass nicht nur die Politik, sondern auch jeder Einzelne Verantwortung trägt.\n\nTrotzdem tun viele Menschen wenig. Manche glauben, dass ihr Verhalten keinen Einfluss auf das Klima hat. Anderen fehlen Zeit und Geld, oder sie möchten auf ihre Gewohnheiten nicht verzichten. Auch die Angst vor Verboten spielt eine Rolle.\n\nDabei gibt es viele einfache Möglichkeiten. Man kann öfter mit dem Fahrrad fahren, weniger Fleisch essen, Strom sparen und Dinge reparieren lassen. Wer einen Balkon hat, könnte dort Blumen für Bienen pflanzen.\n\nDas alles ist nicht nur gut für die Natur. Man spart Geld, bewegt sich mehr und lebt gesünder. Außerdem ist man ein Vorbild für Kinder und Freunde, die vielleicht auch etwas ändern werden.\n\nNatürlich müssen die Industrie und der Staat den größten Teil leisten. Wenn aber niemand anfängt, wird es in fünfzig Jahren zu spät sein. Deshalb sollte jeder tun, was er kann."
   },
   "S2": {
-   "i": "Ihre Heizung funktioniert nicht. Schreiben Sie eine E-Mail an Ihren Vermieter, Herrn Krug.",
+   "i": "Sie arbeiten in einer Gärtnerei. Am Samstag ist der Tag der offenen Tür, und alle sollen Besucher führen. Sie haben aber an diesem Tag schon einer Umweltgruppe zugesagt, bei einer Baumpflanzung zu helfen. Schreiben Sie eine Nachricht an Ihren Vorgesetzten, Herrn Grünwald.",
    "p": [
-    "Beschreiben Sie das Problem.",
-    "Schreiben Sie, seit wann es das Problem gibt.",
-    "Bitten Sie um einen Handwerker und nennen Sie einen Termin."
+    "Zeigen Sie Verständnis dafür, dass am Tag der offenen Tür alle gebraucht werden.",
+    "Beschreiben Sie Ihre Situation.",
+    "Machen Sie einen Vorschlag für eine Lösung.",
+    "Bitten Sie um eine Antwort."
    ],
-   "m": "Sehr geehrter Herr Krug,\nin meiner Wohnung funktioniert die Heizung nicht. Seit Montag ist es sehr kalt, besonders im Schlafzimmer. Könnten Sie bitte einen Handwerker schicken? Ich bin morgen ab 15 Uhr zu Hause.\nMit freundlichen Grüßen\n…"
+   "m": "Sehr geehrter Herr Grünwald,\n\nam Samstag findet in unserer Gärtnerei der Tag der offenen Tür statt. Letztes Jahr waren über dreihundert Gäste da, deshalb verstehe ich gut, dass Sie alle Mitarbeiter eingeplant haben.\n\nLeider habe ich schon im Februar zugesagt, an diesem Tag mit einer Umweltgruppe zweihundert Bäume zu pflanzen. Ich leite dort eine Gruppe von Schulkindern, und so kurzfristig wird sich kein Ersatz für mich finden.\n\nIch möchte Ihnen daher folgende Lösung vorschlagen: Die Pflanzung ist um dreizehn Uhr beendet, sodass ich ab vierzehn Uhr die Führungen übernehmen könnte. Herr Tesfaye wäre bereit, am Vormittag für mich einzuspringen. Außerdem würde ich am Freitag länger bleiben, um die Gewächshäuser vorzubereiten.\n\nWären Sie damit einverstanden? Bitte geben Sie mir bis Mittwoch kurz Bescheid.\n\nMit freundlichen Grüßen\n[Ihr Name]"
   },
   "P1": [
-   "Wohnung?",
-   "Nachbarn?",
-   "Lieblingsstadt?",
-   "Möbel?"
+   [
+    "Umweltfreundlich leben",
+    [
+     "Beschreiben Sie mehrere Möglichkeiten (zum Beispiel Energie sparen, Fahrrad fahren, Müll trennen).",
+     "Beschreiben Sie eine Möglichkeit genauer.",
+     "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+    ]
+   ],
+   [
+    "Zeit in der Natur verbringen",
+    [
+     "Beschreiben Sie mehrere Möglichkeiten (zum Beispiel wandern, einen Garten pflegen, zelten).",
+     "Beschreiben Sie eine Möglichkeit genauer.",
+     "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+    ]
+   ]
   ],
   "P2": {
-   "q": "Beschreiben Sie Ihre Wohnung.",
+   "q": "Sollte man in der Stadt Haustiere halten dürfen?",
    "p": [
-    "Wo?",
-    "Wie groß?",
-    "Lieblingszimmer?",
-    "Nachbarn?"
-   ]
-  },
-  "P3": {
-   "i": "Sie möchten am Samstag zusammen eine Wohnung streichen. Finden Sie einen Termin.",
-   "A": [
-    [
-     "8–9 Uhr",
-     "Bäcker und Frühstück"
-    ],
-    [
-     "11–13 Uhr",
-     "Klavierstunde und Einkauf"
-    ],
-    [
-     "16–18 Uhr",
-     "Familienfeier"
-    ]
-   ],
-   "B": [
-    [
-     "9–12 Uhr",
-     "arbeiten"
-    ],
-    [
-     "12–13 Uhr",
-     "Mittagspause"
-    ],
-    [
-     "17–19 Uhr",
-     "Training"
-    ]
-   ],
-   "r": "Zum Beispiel um 13 Uhr: Dann haben beide Zeit bis 16 Uhr."
-  },
-  "M": {
-   "q": [
-    [
-     "Wie groß ist Ihre Wohnung?",
-     "Sie hat drei Zimmer und ist 80 Quadratmeter groß."
-    ],
-    [
-     "Haben Sie nette Nachbarn?",
-     "Ja, wir trinken oft zusammen Tee."
-    ],
-    [
-     "Welche Stadt gefällt Ihnen am besten?",
-     "Mir gefällt Alexandria am besten, weil die Stadt am Meer liegt."
-    ],
-    [
-     "Welche Möbel stehen in Ihrem Wohnzimmer?",
-     "Dort stehen ein großes Sofa, ein Tisch und ein Regal."
-    ]
-   ],
-   "t": "Ich wohne mit meiner Familie in einer Wohnung im dritten Stock. Das Haus liegt in einer ruhigen Straße, nicht weit vom Zentrum. Die Wohnung ist ungefähr 100 Quadratmeter groß und hat drei Schlafzimmer, ein Wohnzimmer, eine Küche und ein Bad. Mein Lieblingszimmer ist das Wohnzimmer, weil es sehr hell ist. Dort steht ein Sofa, das wir letztes Jahr gekauft haben. An der Wand hängen viele Fotos. Unsere Nachbarn sind sehr freundlich. Wenn jemand Hilfe braucht, sind sie immer da. Es wäre schön, wenn wir auch einen Garten hätten.",
-   "d": [
-    "Am Samstag möchte ich die Wohnung streichen. Könntest du mir helfen?",
-    "Ja, natürlich. Ich arbeite aber bis 12 Uhr. Wann möchtest du anfangen?",
-    "Um 11 Uhr habe ich Klavierstunde, und danach kaufe ich ein. Um 13 Uhr bin ich zurück.",
-    "Das passt gut, denn von 12 bis 13 Uhr habe ich Mittagspause.",
-    "Dann beginnen wir um 13 Uhr. Wie lange kannst du bleiben?",
-    "Bis 17 Uhr. Dann habe ich Training.",
-    "Wir müssen um 16 Uhr fertig sein, dann ist unsere Familienfeier.",
-    "Drei Stunden sind genug für zwei Zimmer. Ich bringe Farbe mit!"
+    "Platz und Bewegung für die Tiere",
+    "Einsamkeit und Gesundheit der Menschen",
+    "Lärm und Schmutz",
+    "Situation in Ihrem Heimatland"
    ]
   }
  },
  {
   "n": 12,
-  "t": "Feste und Festivals",
-  "s": "Weihnachten, Volksfeste, Musik",
+  "t": "Freizeit und Medien",
   "G": [
    [
-    "Es regnet, ___ findet das Fest in der Halle statt.",
+    "Der Minister sagte, er ___ nichts von dem Problem.",
     [
-     "deshalb",
-     "weil",
-     "obwohl",
-     "denn"
+     "wisse",
+     "wissend",
+     "wüssten",
+     "wissen"
     ],
-    "deshalb nennt eine Folge, danach steht das Verb."
+    "Konjunktiv I von wissen: er wisse (indirekte Rede)"
    ],
    [
-    "Die Karten sind teuer. ___ kommen viele Besucher.",
+    "Die Sängerin erklärte, sie ___ mit dem neuen Album sehr zufrieden.",
     [
-     "Trotzdem",
-     "Deshalb",
-     "Obwohl",
-     "Weil"
+     "sei",
+     "seien",
+     "wären",
+     "sein"
     ],
-    "trotzdem: Das Ergebnis ist eine Überraschung."
+    "Konjunktiv I von sein, dritte Person Singular: sie sei"
    ],
    [
-    "Ich habe kein Geld, trotzdem ___ zum Festival.",
+    "Laut Zeitung sagte der Trainer, die Mannschaft ___ gut gespielt.",
     [
-     "fahre ich",
-     "ich fahre",
-     "fahren ich",
-     "ich fahren"
+     "habe",
+     "haben",
+     "sei",
+     "hätten"
     ],
-    "Nach trotzdem steht zuerst das Verb."
+    "Indirekte Rede in der Vergangenheit: habe + Partizip II"
    ],
    [
-    "Paul mag keine laute Musik, deshalb ___ zu Hause.",
+    "Die Journalistin berichtet, die Schauspieler ___ gestern in Berlin angekommen.",
     [
-     "bleibt er",
-     "er bleibt",
-     "bleiben er",
-     "er bleiben"
+     "seien",
+     "haben",
+     "sei",
+     "hätten"
     ],
-    "Nach deshalb steht zuerst das Verb."
+    "ankommen bildet das Perfekt mit sein; Plural: sie seien angekommen"
    ],
    [
-    "___ das Wetter schlecht war, haben wir draußen gefeiert.",
+    "Der Direktor behauptete, er habe von dem Plan nichts ___.",
     [
-     "Obwohl",
-     "Trotzdem",
-     "Weil",
-     "Deshalb"
+     "gewusst",
+     "wissen",
+     "wusste",
+     "zu wissen"
     ],
-    "obwohl + Nebensatz: Gegengrund"
+    "Indirekte Rede in der Vergangenheit: habe + Partizip II"
    ],
    [
-    "Wir schenken Oma einen Schal, ___ sie immer friert.",
+    "Die Fans erzählten, sie ___ stundenlang auf den Star gewartet.",
     [
-     "weil",
-     "deshalb",
-     "trotzdem",
-     "denn"
+     "hätten",
+     "seien",
+     "habe",
+     "wären"
     ],
-    "weil + Nebensatz: Verb am Ende"
+    "Konjunktiv I (haben) ist gleich wie der Indikativ, deshalb steht Konjunktiv II."
    ],
    [
-    "___ ich ein Kind war, glaubte ich an den Weihnachtsmann.",
+    "Die Reporterin fragte den Sportler, ___ er sich gut vorbereitet habe.",
     [
-     "Als",
-     "Wenn",
-     "Wann",
-     "Ob"
-    ],
-    "als: eine Zeit in der Vergangenheit"
-   ],
-   [
-    "Ich spare Geld, ___ ich zum Oktoberfest fahren kann.",
-    [
-     "damit",
+     "ob",
      "dass",
-     "denn",
-     "trotzdem"
+     "wenn",
+     "als"
     ],
-    "damit nennt ein Ziel."
+    "Indirekte Frage ohne Fragewort: ob"
    ],
    [
-    "Auf dem Weihnachtsmarkt ___ viele schöne Dinge verkauft.",
+    "Sie rief mir zu: „Komm bitte pünktlich!“ Sie sagte also, ich ___ pünktlich kommen.",
     [
-     "werden",
-     "wird",
-     "wurde",
-     "haben"
+     "solle",
+     "wolle",
+     "dürfe",
+     "könne"
     ],
-    "Passiv Plural: werden verkauft"
+    "Aufforderung in der indirekten Rede: sollen im Konjunktiv I"
    ],
    [
-    "Das Festival ___ 1990 zum ersten Mal gefeiert.",
-    [
-     "wurde",
-     "wird",
-     "wurden",
-     "hat"
-    ],
-    "Passiv Präteritum Singular: wurde gefeiert"
-   ],
-   [
-    "Die Band, ___ heute spielt, kommt aus Norwegen.",
-    [
-     "die",
-     "der",
-     "den",
-     "das"
-    ],
-    "Relativpronomen Nominativ feminin: die"
-   ],
-   [
-    "Wir freuen uns ___ das Fest nächste Woche.",
+    "Der Sender sollte mehr Rücksicht ___ junge Zuschauer nehmen.",
     [
      "auf",
-     "über",
+     "an",
      "für",
-     "an"
+     "über"
     ],
-    "sich freuen auf: Es kommt noch."
+    "Rücksicht nehmen auf + Akkusativ"
    ],
    [
-    "Ich habe meiner Schwester ein ___ Buch geschenkt.",
+    "Viele Zuschauer haben an der Sendung Kritik ___.",
     [
-     "interessantes",
-     "interessante",
-     "interessanten",
-     "interessanter"
+     "geübt",
+     "getan",
+     "gebracht",
+     "gestellt"
     ],
-    "ein (neutral, Akkusativ): -es"
+    "Kritik üben an + Dativ = kritisieren"
    ],
    [
-    "Weihnachten ist für viele das ___ Fest im Jahr.",
+    "Der Verein ___ den Kindern kostenlos Instrumente zur Verfügung.",
     [
-     "schönste",
-     "schöner",
-     "am schönsten",
-     "schönstes"
+     "stellt",
+     "gibt",
+     "bringt",
+     "macht"
     ],
-    "Superlativ vor dem Nomen nach das: -ste"
+    "zur Verfügung stellen = etwas anbieten, was andere benutzen können"
    ],
    [
-    "Hast du Lust, mit mir auf den Weihnachtsmarkt ___?",
+    "Über diese Frage müssen wir bald eine Entscheidung ___.",
     [
-     "zu gehen",
-     "gehen",
-     "gehst",
-     "gegangen"
+     "treffen",
+     "nehmen",
+     "geben",
+     "stellen"
     ],
-    "Lust haben + zu + Infinitiv"
+    "eine Entscheidung treffen = entscheiden"
+   ],
+   [
+    "Digitale Medien ___ im Alltag eine wichtige Rolle.",
+    [
+     "spielen",
+     "machen",
+     "nehmen",
+     "stellen"
+    ],
+    "eine Rolle spielen = wichtig sein"
+   ],
+   [
+    "Das neue Gesetz zum Datenschutz tritt am ersten Januar in ___.",
+    [
+     "Kraft",
+     "Macht",
+     "Stärke",
+     "Wirkung"
+    ],
+    "in Kraft treten = gültig werden"
+   ],
+   [
+    "Das Thema wurde erst am Ende der Diskussion zur ___ gebracht.",
+    [
+     "Sprache",
+     "Rede",
+     "Stimme",
+     "Frage"
+    ],
+    "etwas zur Sprache bringen = über etwas zu sprechen beginnen"
    ]
   ],
   "L1": {
-   "h": "Ein Dorf wird zur Bühne",
-   "x": [
-    "Das Dorf Kleinau hat 640 Einwohner, eine Kirche und eine Bäckerei. Nur an einem Wochenende im August ist alles anders: Dann kommen 8 000 Menschen zum Festival „Wiesenklang“.",
-    "Angefangen hat alles im Jahr 2009 mit einem Geburtstag. Der Bauer Henning Raabe wurde 40 und lud drei Bands auf seine Wiese ein. Es regnete den ganzen Tag, trotzdem tanzten alle bis zum Morgen. „Das machen wir wieder!“, sagten die Gäste.",
-    "Heute hilft das ganze Dorf mit. Die Feuerwehr organisiert die Parkplätze, die Bäckerin backt 5 000 Brötchen, und viele Familien vermieten ihre Zimmer. Das Geld, das übrig bleibt, bekommt jedes Jahr der Kindergarten. Nicht alle finden das Festival gut: Einige ältere Leute fahren an diesem Wochenende lieber weg, weil es ihnen zu laut ist. Henning schenkt ihnen dafür eine Übernachtung in einem Hotel."
+   "i": "Sie lesen in einem Forum, wie Menschen ihre Freizeit verbringen.",
+   "P": [
+    [
+     "Nele",
+     "Mein Handy hat mir gezeigt, dass ich fünf Stunden am Tag darauf schaue. Ich war schockiert! Seitdem liegt es abends in einer Kiste im Flur. In der ersten Woche wusste ich gar nicht, wohin mit meinen Händen. Dann habe ich angefangen zu zeichnen. Meine Bilder zeige ich niemandem, sie sind nur für mich. Das genieße ich, denn vorher habe ich jeden Teller Nudeln fotografiert."
+    ],
+    [
+     "Horst",
+     "Ich spiele leidenschaftlich gern Computerspiele, und zwar mit einundsiebzig. Mein Enkel hat es mir gezeigt, als ich nach der Hüftoperation wochenlang liegen musste. Jeden Mittwoch treffe ich mich online mit einem Bäcker aus Kanada und einer Krankenschwester aus Wien. Wir haben uns noch nie persönlich gesehen und wissen trotzdem alles voneinander. Meine Frau sagt, das sei auch nichts anderes als mein alter Stammtisch."
+    ],
+    [
+     "Amina",
+     "Freizeit? Das Wort kannte ich kaum, bis meine Freundin mich zu einem Improvisationstheater mitnahm. Ich arbeite als Juristin und muss immer genau wissen, was ich sage. Dort darf man nichts planen. Beim ersten Mal wäre ich am liebsten im Boden versunken. Heute merke ich, dass ich auch vor Gericht viel ruhiger bin, wenn etwas Unerwartetes passiert."
+    ],
+    [
+     "Florian",
+     "Ich war früher in vier Vereinen: Fußball, Feuerwehr, Musik und Schach. Jeden Abend war etwas los, und am Wochenende gab es Turniere. Irgendwann fragte meine kleine Tochter, ob ich bei uns wohne. Das hat gesessen. Ich habe alles bis auf die Feuerwehr aufgegeben. Jetzt bauen wir zusammen ein Baumhaus, und meistens bestimmt sie, was als Nächstes gemacht wird."
+    ]
    ],
    "Q": [
     [
-     "Wie hat das Festival begonnen?",
-     [
-      "Mit einer privaten Feier",
-      "Mit einem Fest der Kirche",
-      "Mit einem Konzert im Kindergarten"
-     ]
+     "Wer hat Freunde, die er nur aus dem Internet kennt?",
+     1
     ],
     [
-     "Wie war das Wetter beim ersten Mal?",
-     [
-      "Es hat geregnet.",
-      "Es war warm und sonnig.",
-      "Es hat geschneit."
-     ]
+     "Wer profitiert im Beruf von einem Hobby?",
+     2
     ],
     [
-     "Was machen die Leute im Dorf?",
-     [
-      "Sie arbeiten für das Festival.",
-      "Sie bekommen freie Karten.",
-      "Sie spielen in den Bands."
-     ]
+     "Wer hat das Hobby gewählt, um von einer Gewohnheit wegzukommen?",
+     0
     ],
     [
-     "Was passiert mit dem Geld?",
-     [
-      "Es ist für die Kinder im Dorf.",
-      "Henning behält es.",
-      "Die Feuerwehr bekommt es."
-     ]
+     "Wer nimmt sich jetzt mehr Zeit für die Familie?",
+     3
     ],
     [
-     "Was machen einige ältere Leute?",
-     [
-      "Sie verlassen das Dorf für zwei Tage.",
-      "Sie rufen die Polizei.",
-      "Sie backen Brötchen."
-     ]
+     "Wer hat das Hobby während einer Krankheit entdeckt?",
+     1
+    ],
+    [
+     "Wer möchte die eigenen Werke nicht zeigen?",
+     0
+    ],
+    [
+     "Wer fühlte sich am Anfang vor anderen sehr unwohl?",
+     2
+    ],
+    [
+     "Wer hatte früher zu viele Verpflichtungen in der Freizeit?",
+     3
+    ],
+    [
+     "Wer war über das eigene Verhalten erschrocken?",
+     0
     ]
    ]
   },
   "L2": {
-   "h": "Kulturhaus Alte Post",
-   "b": [
-    [
-     "4. Stock",
-     "Dachcafé, Terrasse"
-    ],
-    [
-     "3. Stock",
-     "Theater, Garderobe"
-    ],
-    [
-     "2. Stock",
-     "Ausstellung: Moderne Kunst"
-    ],
-    [
-     "1. Stock",
-     "Konzertsaal, Tanzsaal"
-    ],
-    [
-     "Erdgeschoss",
-     "Kartenverkauf, Museumsladen, Toiletten"
-    ]
+   "h": "Das kleinste Kino der Stadt",
+   "x": [
+    "Achtzehn Sitze, ein roter Vorhang und eine Popcornmaschine aus dem Jahr 1968: Mehr braucht Edgar Blum nicht. {1} Es liegt im Hinterhof einer ehemaligen Schreinerei und ist fast jeden Abend ausverkauft.",
+    "Dabei hatten ihm alle von der Idee abgeraten. {2} Warum sollte jemand noch das Haus verlassen, wenn er zehntausend Filme auf dem Sofa sehen kann?",
+    "Blum kannte dieses Argument und drehte es um. {3} Bei ihm läuft deshalb pro Abend nur ein einziger Film, und welcher es ist, erfahren die Gäste erst, wenn das Licht ausgeht.",
+    "Nach der Vorstellung geht niemand sofort nach Hause. {4} Man setzt sich an einen langen Tisch und redet, oft bis weit nach Mitternacht.",
+    "Nicht jeder Film kommt gut an. {5} Blum fand das großartig, denn über Langeweile könne man schließlich nicht streiten.",
+    "Verdienen kann er mit dem Kino kaum etwas. {6} Aufhören will er trotzdem nicht. Solange achtzehn Menschen gemeinsam lachen oder weinen, sagt er, lohne sich jeder Abend."
    ],
-   "Q": [
-    [
-     "Sie haben Karten für ein Klavierkonzert.",
-     "3. Stock",
-     "1. Stock",
-     1
-    ],
-    [
-     "Sie möchten moderne Bilder sehen.",
-     "2. Stock",
-     "4. Stock",
-     0
-    ],
-    [
-     "Sie haben noch keine Eintrittskarte.",
-     "1. Stock",
-     "3. Stock",
-     2
-    ],
-    [
-     "Sie möchten ein Theaterstück sehen.",
-     "3. Stock",
-     "2. Stock",
-     0
-    ],
-    [
-     "Sie möchten vor dem Konzert ein Stück Kuchen essen.",
-     "1. Stock",
-     "Erdgeschoss",
-     2
-    ]
+   "S": [
+    "Sein Kino heißt „Stern“ und ist das kleinste weit und breit.",
+    "Filme schaue man heute zu Hause, hieß es immer wieder.",
+    "Gerade die riesige Auswahl mache die Menschen müde, meint er.",
+    "Das liegt vor allem an der Suppe, die seine Schwester kocht.",
+    "Einmal verließen sieben Leute aus Protest den Saal.",
+    "Tagsüber repariert er deshalb Fahrräder.",
+    "Aus diesem Grund ist das Kino jeden Abend leer.",
+    "Seitdem zeigt er täglich zehn verschiedene Filme."
    ]
   },
   "L3": {
-   "b": "Weihnachten in Deutschland",
+   "h": "Die Zeitung, die nur gute Nachrichten druckt",
    "x": [
-    "Liebe Aylin,",
-    "frohe Weihnachten! Ich habe das Fest zum ersten Mal bei der Familie meines Freundes in Bamberg gefeiert. In Deutschland ist der Heilige Abend am wichtigsten, also der 24. Dezember. Am Nachmittag haben wir den Baum geschmückt, und dann gab es Kartoffelsalat mit Würstchen. Ich habe mich gewundert, weil ich ein großes Essen erwartet hatte!",
-    "Das große Essen kam erst am nächsten Tag: Gans mit Klößen. Ich konnte danach nicht mehr aufstehen. Jan hat mir ein Paar warme Stiefel geschenkt, denn ich friere hier immer. Seine Großmutter hat sogar einen Pullover für mich gestrickt.",
-    "Über Silvester fahren wir nach Hamburg und sehen das Feuerwerk am Hafen. Im Februar ist in Köln Karneval. Hast du Lust, mitzukommen? Du brauchst nur ein lustiges Kostüm, schlafen können wir bei einer Freundin.",
-    "Alles Liebe",
-    "Defne"
+    "Montagmorgen, halb neun, Redaktionssitzung in einer früheren Apotheke in Greifswald. Auf dem Tisch liegen Zimtschnecken und elf Vorschläge für die nächste Ausgabe. Ein Lehrer hat einen Bach gereinigt, zwei verfeindete Kleingärtner haben geheiratet, und in Dänemark gibt es ein neues Mittel gegen Einsamkeit. „Zu süß“, sagt Chefredakteurin Lotte Behrendt zum zweiten Vorschlag. „Aber prüft bitte, ob es stimmt.“",
+    "Behrendt, 52, berichtete zwanzig Jahre lang für eine große Tageszeitung über Kriege und Katastrophen. Eines Tages bat ihr Sohn sie, beim Frühstück das Radio auszuschalten. Er habe Angst vor der Welt, sagte er. Da war er neun. „In diesem Moment habe ich mich gefragt, welches Bild wir den Menschen eigentlich zeigen“, erzählt sie. Ein Jahr später gründete sie mit ihrer Abfindung den „Lichtblick“.",
+    "Mit Märchen habe das nichts zu tun, betont sie. Ihre Regel lautet: Jeder Artikel muss ein Problem benennen und zeigen, wie jemand versucht, es zu lösen. Dazu gehört auch, was nicht geklappt hat. Drei Personen überprüfen jeden Text. Als sich herausstellte, dass ein gefeierter Erfinder seine Zahlen gefälscht hatte, stand das auf der ersten Seite, mit einer Entschuldigung.",
+    "Kritiker werfen ihr trotzdem vor, die Wirklichkeit zu beschönigen. Der Medienforscher Arno Pfeil sieht es differenzierter. Wer nur schlechte Nachrichten lese, fühle sich hilflos und schalte irgendwann ganz ab, das sei gut belegt. Eine Zeitung wie der „Lichtblick“ könne deshalb eine sinnvolle Ergänzung sein. Als einzige Quelle tauge sie allerdings nicht.",
+    "Finanziell war der Weg steinig. Anzeigen gibt es keine, denn die Redaktion will unabhängig bleiben. Im dritten Jahr war das Konto leer. Behrendt schrieb einen offenen Brief an die Leser, und innerhalb von zwei Wochen schlossen viertausend Menschen ein Abonnement ab. Heute sind es einunddreißigtausend. Reich wird hier niemand, aber alle sechs Angestellten haben feste Verträge.",
+    "Am meisten freut sich Behrendt über Post. Nach einem Bericht über ein Dorf, das seinen Laden selbst betreibt, meldeten sich neunzehn Gemeinden, die es nachmachen wollten. Drei haben inzwischen eröffnet. Und ihr Sohn? Er ist siebzehn und liest den „Lichtblick“ nicht. Er finde ihn, sagt seine Mutter und lacht, ein bisschen langweilig."
    ],
    "Q": [
     [
-     "Defne war an Weihnachten",
+     "Was sagt Lotte Behrendt zu der Geschichte über die Kleingärtner?",
      [
-      "bei Jans Familie.",
-      "bei ihren Eltern.",
-      "in Hamburg."
+      "Man solle sie zuerst kontrollieren.",
+      "Man solle sie sofort drucken.",
+      "Man solle sie auf keinen Fall bringen."
      ]
     ],
     [
-     "Am 24. Dezember gab es",
+     "Warum gründete sie eine eigene Zeitung?",
      [
-      "ein einfaches Essen.",
-      "eine Gans.",
-      "nur Kuchen."
+      "Ihr Kind hatte Angst wegen der Nachrichten.",
+      "Ihre alte Zeitung wurde geschlossen.",
+      "Sie wollte keine weiten Reisen mehr machen."
      ]
     ],
     [
-     "Defne braucht warme Schuhe, weil",
+     "Wovon muss jeder Artikel handeln?",
      [
-      "ihr oft kalt ist.",
-      "sie viel wandert.",
-      "ihre alten kaputt sind."
+      "Von einer Schwierigkeit und einem Lösungsversuch",
+      "Von einem Menschen mit großem Erfolg",
+      "Von einem wissenschaftlichen Ergebnis"
      ]
     ],
     [
-     "Jans Großmutter hat",
+     "Wie beurteilt Arno Pfeil die Zeitung?",
      [
-      "ein Geschenk selbst gemacht.",
-      "Stiefel gekauft.",
-      "das Essen gekocht."
+      "Sie ist gut, wenn man auch andere Medien nutzt.",
+      "Sie zeigt ein völlig falsches Bild der Welt.",
+      "Sie ist besser als alle anderen Zeitungen."
      ]
     ],
     [
-     "Aylin soll",
+     "Wie wurde die Zeitung gerettet?",
      [
-      "zum Karneval kommen.",
-      "ein Hotel buchen.",
-      "ein Feuerwerk kaufen."
+      "Durch neue Abonnenten",
+      "Durch bezahlte Anzeigen",
+      "Durch einen Kredit der Bank"
+     ]
+    ],
+    [
+     "Was ist nach dem Bericht über das Dorf passiert?",
+     [
+      "Einige Orte haben die Idee übernommen.",
+      "Das Dorf hat seinen Laden geschlossen.",
+      "Die Redaktion hat einen Laden eröffnet."
      ]
     ]
    ]
   },
   "L4": {
-   "i": "Sechs Personen suchen im Internet nach Informationen über Feste und Kultur.",
-   "A": [
-    [
-     "www.karneval-kostueme.de",
-     "Clown, Pirat oder Prinzessin: Kostüme für Groß und Klein, kaufen oder leihen."
-    ],
-    [
-     "www.weihnachtsmarkt-info.de",
-     "Alle Weihnachtsmärkte in Deutschland: Orte, Öffnungszeiten, Tipps."
-    ],
-    [
-     "www.jazz-im-hof.de",
-     "Jeden Samstag im Juli Jazzkonzerte, Eintritt frei."
-    ],
-    [
-     "www.theater-kids.de",
-     "Theaterstücke für Kinder von vier bis zehn Jahren, immer sonntags."
-    ],
-    [
-     "www.feuerwerk-shop.de",
-     "Raketen und mehr für Silvester. Verkauf nur an Personen über 18."
-    ],
-    [
-     "www.hotel-oktoberfest.de",
-     "Günstige Zimmer in München während des Oktoberfests."
-    ]
+   "i": "Eine Zeitschrift fragt: Sollten soziale Netzwerke erst ab 16 Jahren erlaubt sein?",
+   "T": [
+    "Meine Tochter hat mit zwölf angefangen, sich mit gefilterten Fotos zu vergleichen. Sie wollte nicht mehr ins Schwimmbad. Kinder können sich gegen diesen Druck nicht wehren, also müssen wir es für sie tun.",
+    "Jeder Zwölfjährige weiß, wie man ein falsches Geburtsdatum eingibt. Mein Sohn hat es mir in zehn Sekunden gezeigt. Ein Gesetz, das niemand überprüfen kann, ist sinnlos.",
+    "Ich bin in einem kleinen Dorf aufgewachsen und war dort der einzige Junge, der Ballett tanzte. Erst im Netz habe ich andere gefunden, die so waren wie ich. Das hat mir damals sehr geholfen.",
+    "Wir lassen Kinder ja auch nicht ohne Unterricht auf die Straße. Warum gibt es keinen Führerschein für das Internet? Wer die Gefahren kennt und den Test besteht, darf hinein.",
+    "Es sind doch die Konzerne, die ihre Programme so bauen, dass man nicht aufhören kann. Seiten ohne Ende und Videos, die von allein starten, gehören verboten, und zwar für alle. Man sollte nicht immer die Nutzer bestrafen.",
+    "Ich habe meinen Kindern die Netzwerke verboten und saß dabei selbst mit dem Handy am Tisch. Sie haben mich nur angeschaut. Seitdem gelten die Regeln für die ganze Familie.",
+    "Mein Drucker funktioniert seit der letzten Aktualisierung nicht mehr. Am Telefon hing ich fünfzig Minuten in der Warteschleife. Die Musik kann ich jetzt mitsingen.",
+    "Wir haben zu Hause noch richtige Fotoalben. Wenn meine Enkel kommen, wollen sie immer das Bild sehen, auf dem ihr Vater in den Teich fällt."
    ],
-   "Q": [
-    [
-     "Lars hört gern Musik, möchte aber nichts bezahlen.",
-     2
-    ],
-    [
-     "Frau Nagel möchte im Dezember nach Dresden fahren und dort Geschenke kaufen.",
-     1
-    ],
-    [
-     "Pia ist zu einer Karnevalsparty eingeladen und hat nichts anzuziehen.",
-     0
-    ],
-    [
-     "Herr Otto möchte Karten für die Oper kaufen.",
-     -1
-    ],
-    [
-     "Zwei Freunde aus Spanien fahren im September nach München und suchen einen Schlafplatz.",
-     5
-    ]
+   "H": [
+    "Junge Menschen brauchen Schutz",
+    "Das Verbot lässt sich leicht umgehen",
+    "Hilfe für Außenseiter",
+    "Erst lernen, dann nutzen",
+    "Die Firmen sind verantwortlich",
+    "Mit gutem Beispiel vorangehen"
+   ]
+  },
+  "L5": {
+   "h": "Nutzungsbedingungen des Videodienstes Flimmerkiste",
+   "i": "Sie möchten einen Videodienst abonnieren und lesen die Nutzungsbedingungen.",
+   "H": [
+    "Weitergabe des Zugangs",
+    "Preisänderungen",
+    "Jugendschutz",
+    "Kostenloser Probemonat",
+    "Technische Voraussetzungen",
+    "Herunterladen von Filmen",
+    "Datenschutz",
+    "Kundenservice"
+   ],
+   "P": [
+    "Das Passwort ist geheim zu halten und darf nur von Personen verwendet werden, die im selben Haushalt leben. Es können höchstens zwei Geräte gleichzeitig benutzt werden. Bei einem Verstoß behält sich der Anbieter vor, das Konto zu sperren.",
+    "Eine Erhöhung der monatlichen Gebühr wird Ihnen mindestens sechs Wochen im Voraus per E-Mail mitgeteilt. Wenn Sie damit nicht einverstanden sind, können Sie den Vertrag zum Zeitpunkt der Umstellung beenden. Widersprechen Sie nicht, gilt der neue Betrag als akzeptiert.",
+    "Sendungen, die erst ab 16 oder 18 Jahren freigegeben sind, lassen sich nur nach Eingabe einer Geheimzahl öffnen. Eltern sind verpflichtet, diese nicht an ihre Kinder weiterzugeben. Für die Jüngsten steht ein eigener Bereich ohne Werbung bereit."
    ]
   },
   "H1": [
    {
     "D": [
      [
-      "T",
-      "Liebe Besucher, das Konzert auf der großen Bühne beginnt wegen des Regens erst um einundzwanzig Uhr. Auf der kleinen Bühne im Zelt spielt jetzt die Gruppe Nordlicht. Kommen Sie ins Trockene!"
+      "E",
+      "Stadttheater, Kasse, guten Tag."
+     ],
+     [
+      "A",
+      "Guten Tag, Eberle. Ich habe zwei Karten für die Premiere am Freitag, aber ich muss plötzlich verreisen. Kann ich sie zurückgeben?"
+     ],
+     [
+      "E",
+      "Das Geld können wir Ihnen leider nicht erstatten. Sie können die Karten aber gegen eine andere Vorstellung tauschen."
+     ],
+     [
+      "A",
+      "Ginge es auch im nächsten Monat?"
+     ],
+     [
+      "E",
+      "Ja, zum Beispiel am achten oder am fünfzehnten. Am achten sind allerdings nur noch Plätze im Rang frei."
+     ],
+     [
+      "A",
+      "Dann nehme ich den fünfzehnten, da sitzen wir sicher besser."
      ]
     ],
+    "rf": [
+     "Herr Eberle bekommt sein Geld zurück.",
+     0
+    ],
     "q": [
-     "Was können die Besucher jetzt tun?",
+     "Warum nimmt Herr Eberle den Fünfzehnten?",
      [
-      "Musik im Zelt hören",
-      "Zur großen Bühne gehen",
-      "Ihre Karten zurückgeben"
+      "Er möchte bessere Plätze haben.",
+      "Er ist am Achten auf Reisen.",
+      "Am Achten gibt es keine Karten mehr."
      ]
     ]
    },
@@ -9108,15 +9628,39 @@ const DATA=[
     "D": [
      [
       "K",
-      "Hallo Ralf, hier ist Mama. Am ersten Weihnachtstag kommen Oma und Opa zum Mittagessen. Bitte seid um zwölf Uhr hier. Und Ralf, bring keinen Wein mit, wir haben genug. Ein Nachtisch wäre schön!"
+      "Schau mal, ich habe mir eine Kamera gekauft. Eine richtige, mit Film!"
+     ],
+     [
+      "T",
+      "Mit Film? Jedes Handy macht doch bessere Bilder."
+     ],
+     [
+      "K",
+      "Darum geht es nicht. Ich habe nur sechsunddreißig Aufnahmen, also überlege ich mir vorher genau, was ich fotografiere. Und dann muss ich eine Woche auf die Bilder warten."
+     ],
+     [
+      "T",
+      "Und das findest du gut?"
+     ],
+     [
+      "K",
+      "Ja, es ist wie Weihnachten! Auf meinem Handy sind neuntausend Fotos, und ich schaue mir nie eines an."
+     ],
+     [
+      "T",
+      "Da hast du allerdings recht. Bei mir ist es genauso."
      ]
     ],
+    "rf": [
+     "Die Frau fotografiert jetzt bewusster.",
+     1
+    ],
     "q": [
-     "Was soll Ralf mitbringen?",
+     "Was sagt der Mann über seine Handyfotos?",
      [
-      "Einen Nachtisch",
-      "Wein",
-      "Oma und Opa"
+      "Er sieht sie sich auch nie an.",
+      "Er löscht sie jede Woche.",
+      "Er lässt sie als Bilder drucken."
      ]
     ]
    },
@@ -9124,15 +9668,59 @@ const DATA=[
     "D": [
      [
       "E",
-      "Der Weihnachtsmarkt in unserer Stadt öffnet am siebenundzwanzigsten November. Er ist täglich von elf bis einundzwanzig Uhr geöffnet. Am vierundzwanzigsten Dezember ist er geschlossen, danach kann man ihn noch bis zum dreißigsten Dezember besuchen."
+      "Guten Abend, liebe Zuschauerinnen und Zuschauer. Wegen der Verlängerung im Handballspiel verschiebt sich unser Programm. Die Nachrichten beginnen erst um zwanzig Uhr fünfunddreißig. Danach folgt wie geplant der Kriminalfilm „Kalter Hafen“. Die Dokumentation über die Alpen, die für halb elf angekündigt war, zeigen wir morgen zur gleichen Zeit. Wenn Sie nicht so lange warten möchten, können Sie sie schon jetzt in unserer Mediathek sehen. Wir bitten um Ihr Verständnis."
      ]
     ],
+    "rf": [
+     "Der Kriminalfilm fällt heute aus.",
+     0
+    ],
     "q": [
-     "Wann ist der Markt zu?",
+     "Wo kann man die Dokumentation heute noch sehen?",
      [
-      "Am 24. Dezember",
-      "Am 27. November",
-      "Am 29. Dezember"
+      "Im Internet",
+      "Gleich nach den Nachrichten",
+      "Nach dem Handballspiel"
+     ]
+    ]
+   },
+   {
+    "D": [
+     [
+      "T",
+      "Frau Dietz, spielen Sie eigentlich noch in Ihrer Band?"
+     ],
+     [
+      "E",
+      "Ja, jeden Donnerstag. Wir treten sogar im Juni auf dem Stadtfest auf."
+     ],
+     [
+      "T",
+      "Ich frage nicht ohne Grund. Unsere Firma wird fünfzig, und die Geschäftsleitung sucht Musik für die Feier."
+     ],
+     [
+      "E",
+      "Oh, vor den Kollegen? Da wäre ich nervöser als vor tausend Fremden!"
+     ],
+     [
+      "T",
+      "Überlegen Sie es sich. Es gibt auch ein ordentliches Honorar."
+     ],
+     [
+      "E",
+      "Ich bespreche es am Donnerstag mit den anderen und sage Ihnen am Freitag Bescheid."
+     ]
+    ],
+    "rf": [
+     "Frau Dietz sagt sofort zu.",
+     0
+    ],
+    "q": [
+     "Wobei wäre Frau Dietz besonders aufgeregt?",
+     [
+      "Bei einem Auftritt vor den Kollegen",
+      "Bei dem Konzert auf dem Stadtfest",
+      "Bei der Probe am Donnerstag"
      ]
     ]
    },
@@ -9140,386 +9728,373 @@ const DATA=[
     "D": [
      [
       "A",
-      "Guten Tag, hier ist die Theaterkasse. Frau Horn, das Stück am Samstag fällt leider aus, weil der Hauptdarsteller krank ist. Sie können Ihr Geld zurückbekommen oder Karten für nächste Woche nehmen. Rufen Sie uns bitte an."
+      "Hallo Vera, hier ist Kilian vom Kletterverein. Ich habe eine gute und eine schlechte Nachricht. Die schlechte: Unsere Halle hat einen Wasserschaden und bleibt den ganzen März geschlossen. Die gute: Wir dürfen solange in der Halle an der Universität trainieren, und zwar dienstags statt mittwochs, ab neunzehn Uhr. Die Seile sind dort vorhanden, aber bring bitte deinen Mitgliedsausweis mit, sonst musst du Eintritt zahlen. Gib die Nachricht bitte auch an Jonas weiter, ich habe seine neue Nummer nicht. Danke!"
      ]
     ],
-    "q": [
-     "Warum fällt das Stück aus?",
-     [
-      "Ein Schauspieler ist krank.",
-      "Es gibt zu wenige Besucher.",
-      "Das Theater wird renoviert."
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "K",
-      "Achtung, eine Durchsage: Der kleine Emil sucht seine Eltern. Er ist fünf Jahre alt und trägt eine gelbe Jacke. Er wartet beim Informationsstand neben dem Riesenrad."
-     ]
+    "rf": [
+     "Das Training findet im März an einem anderen Wochentag statt.",
+     1
     ],
     "q": [
-     "Wo ist Emil?",
+     "Was soll Vera tun?",
      [
-      "Am Informationsstand",
-      "Im Riesenrad",
-      "Bei seinen Eltern"
+      "Jonas informieren",
+      "Ein eigenes Seil kaufen",
+      "Den Eintritt für alle bezahlen"
      ]
     ]
    }
   ],
   "H2": {
-   "i": "Sie hören ein Gespräch über ein Sommerfest. Wer macht was?",
-   "l": [
-    "Frau Peters",
-    "Herr Yilmaz",
-    "Clara",
-    "Die Kinder",
-    "Herr Krause"
-   ],
-   "o": [
-    "Kuchen backen",
-    "Musik machen",
-    "Plakate malen",
-    "ein Theaterstück spielen",
-    "grillen",
-    "Getränke verkaufen",
-    "Stühle aufstellen",
-    "Fotos machen"
-   ],
+   "i": "Sie hören im Radio ein Interview mit einer Synchronsprecherin.",
    "D": [
     [
-     "K",
-     "So, Herr Krause, in zwei Wochen ist unser Straßenfest. Wer macht was?"
-    ],
-    [
      "T",
-     "Also, Frau Peters backt wieder ihre drei Kuchen."
+     "Hallo und willkommen bei „Kultur am Nachmittag“. Die Stimme meines heutigen Gastes kennen Sie alle, ihr Gesicht vermutlich nicht. Carola Mertens spricht seit dreißig Jahren die deutschen Fassungen ausländischer Filme. Frau Mertens, werden Sie auf der Straße erkannt?"
     ],
     [
      "K",
-     "Lecker! Und Herr Yilmaz grillt?"
+     "Hallo! Nein, nie, und das ist wunderbar. Nur am Telefon passiert es. Neulich wollte ich eine Pizza bestellen, und der junge Mann am anderen Ende sagte: Moment, sind Sie nicht die Piratin aus meiner Lieblingsserie? Die Pizza war dann gratis."
     ],
     [
      "T",
-     "Letztes Jahr ja. Aber diesmal möchte er Musik machen. Er hat jetzt eine Band!"
+     "Wie sind Sie zu diesem Beruf gekommen?"
     ],
     [
      "K",
-     "Toll! Und wer malt die Plakate?"
+     "Ich war Schauspielerin an einem kleinen Theater. Eine Kollegin hatte Halsschmerzen und bat mich, sie im Studio zu vertreten. Ich sollte nur schreien, zwanzig Minuten lang, in einem Horrorfilm! Offenbar habe ich überzeugend geschrien, denn man hat mich wieder angerufen."
     ],
     [
      "T",
-     "Das macht Clara, sie studiert doch Kunst."
+     "Was ist das Schwierigste daran?"
     ],
     [
      "K",
-     "Die Kinder haben auch etwas vorbereitet, oder?"
+     "Alles muss gleichzeitig stimmen: der Text, das Gefühl und die Bewegung der Lippen. Und meistens steht man allein vor dem Mikrofon. Ich mache eine Liebeserklärung an eine graue Wand. Mein Partner kommt erst drei Tage später."
     ],
     [
      "T",
-     "Ja, sie spielen ein kleines Theaterstück. Meine Enkelin ist die Königin!"
+     "Sehen Sie den ganzen Film vorher?"
     ],
     [
      "K",
-     "Und Sie selbst?"
+     "Leider nein. Aus Angst, dass etwas verraten wird, zeigt man uns oft nur unsere eigenen Szenen. Manchmal ist sogar das Bild schwarz, und man sieht nur den Mund. Wie die Geschichte ausgeht, erfahre ich dann im Kino wie alle anderen."
     ],
     [
      "T",
-     "Ich stelle mich an den Grill. Hoffentlich regnet es nicht!"
-    ]
-   ]
-  },
-  "H3": [
-   {
-    "D": [
-     [
-      "K",
-      "Was wünschst du dir zu Weihnachten, Theo? Wieder ein Buch?"
-     ],
-     [
-      "T",
-      "Nein, Oma, ich habe so viele Bücher. Ich hätte gern eine Gitarre."
-     ],
-     [
-      "K",
-      "Und keine Spielsachen?"
-     ],
-     [
-      "T",
-      "Dafür bin ich zu alt!"
-     ]
-    ],
-    "q": [
-     "Was wünscht sich Theo?",
-     [
-      "Eine Gitarre",
-      "Ein Buch",
-      "Spielsachen"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "E",
-      "Wann beginnt das Oktoberfest? Im Oktober?"
-     ],
-     [
-      "A",
-      "Nein, schon im September. Es endet am ersten Sonntag im Oktober."
-     ],
-     [
-      "E",
-      "Das ist ja komisch!"
-     ]
-    ],
-    "q": [
-     "Wann beginnt das Oktoberfest?",
-     [
-      "Im September",
-      "Im Oktober",
-      "Im August"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "K",
-      "Gehen wir am Samstag ins Museum oder ins Konzert?"
-     ],
-     [
-      "T",
-      "Das Konzert ist ausverkauft, und im Museum waren wir gerade erst. Es gibt aber ein neues Theaterstück."
-     ],
-     [
-      "K",
-      "Gut, dann das!"
-     ]
-    ],
-    "q": [
-     "Wohin gehen die beiden?",
-     [
-      "Ins Theater",
-      "Ins Museum",
-      "Ins Konzert"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "A",
-      "Wie war das Festival? Hat die Musik dir gefallen?"
-     ],
-     [
-      "E",
-      "Die Musik war toll, und die Leute waren nett. Nur im Zelt konnte ich nicht schlafen, es war eiskalt!"
-     ]
-    ],
-    "q": [
-     "Was war für die Frau schlecht?",
-     [
-      "Die kalten Nächte",
-      "Die Musik",
-      "Die Leute"
-     ]
-    ]
-   },
-   {
-    "D": [
-     [
-      "K",
-      "Als was gehst du zum Karneval? Als Cowboy wie letztes Jahr?"
-     ],
-     [
-      "T",
-      "Nein, das macht doch jeder. Ich wollte als Koch gehen, aber die Mütze passt mir nicht. Jetzt bin ich ein Pirat!"
-     ]
-    ],
-    "q": [
-     "Welches Kostüm trägt der Mann?",
-     [
-      "Pirat",
-      "Cowboy",
-      "Koch"
-     ]
-    ]
-   }
-  ],
-  "H4": {
-   "i": "Sie hören im Radio ein Interview mit Bernd Kluge, der als Weihnachtsmann arbeitet.",
-   "D": [
-    [
-     "K",
-     "Herr Kluge, was machen Sie im Dezember?"
-    ],
-    [
-     "T",
-     "Ich bin Weihnachtsmann! Am Heiligen Abend besuche ich vierzehn Familien."
+     "In vielen Ländern werden Filme mit Untertiteln gezeigt. Wäre das nicht besser?"
     ],
     [
      "K",
-     "Und was sind Sie im Rest des Jahres?"
+     "Wer die Sprache lernen will, sollte unbedingt das Original schauen, das sage ich auch meinen Kindern. Aber wer liest, sieht weniger vom Bild. Und denken Sie an Menschen, die schlecht sehen. Es sollte einfach beides geben."
     ],
     [
      "T",
-     "Busfahrer. Die Kinder im Bus erkennen mich manchmal an der Stimme."
+     "Inzwischen können Computer Stimmen nachmachen. Macht Ihnen das Sorgen?"
     ],
     [
      "K",
-     "Ist der Bart echt?"
+     "Ja, das macht mir große Sorgen. Letztes Jahr habe ich meine eigene Stimme in einer Werbung für Matratzen gehört, die ich nie gesprochen habe. Ich bin mit einem Anwalt dagegen vorgegangen und habe gewonnen. Wir brauchen klare Gesetze."
     ],
     [
      "T",
-     "Früher hatte ich einen falschen, aber ein Mädchen hat ihn heruntergezogen. Seitdem lasse ich ab August meinen eigenen Bart wachsen."
+     "Wie pflegen Sie Ihre Stimme?"
     ],
     [
      "K",
-     "Haben die Kinder Angst vor Ihnen?"
+     "Alle denken an Tee mit Honig. Das Beste ist aber viel Schlaf und an freien Tagen: schweigen. Meine Familie liebt meine freien Tage!"
     ],
     [
      "T",
-     "Die Kleinen manchmal. Dann setze ich mich auf den Boden und singe ein Lied. Das hilft immer."
-    ],
-    [
-     "K",
-     "Was bekommen Sie dafür?"
-    ],
-    [
-     "T",
-     "Fünfzig Euro pro Familie. Das Geld gebe ich dem Kinderkrankenhaus."
-    ],
-    [
-     "K",
-     "Und wann feiern Sie selbst?"
-    ],
-    [
-     "T",
-     "Um zehn Uhr abends, mit meiner Frau. Dann bin ich sehr müde, aber glücklich."
+     "Dann danke ich Ihnen, dass Sie heute für uns gesprochen haben."
     ]
    ],
    "Q": [
     [
-     "Herr Kluge ist das ganze Jahr Weihnachtsmann.",
+     "Wo wird Frau Mertens manchmal erkannt?",
+     [
+      "Beim Telefonieren",
+      "Auf der Straße",
+      "Im Kino"
+     ]
+    ],
+    [
+     "Wie kam sie zum ersten Mal ins Studio?",
+     [
+      "Sie sprang für eine Kollegin ein.",
+      "Sie bewarb sich bei einem Theater.",
+      "Sie antwortete auf eine Anzeige."
+     ]
+    ],
+    [
+     "Was erzählt sie über die Arbeit im Studio?",
+     [
+      "Man spricht oft ohne die anderen Sprecher.",
+      "Man braucht nur auf den Text zu achten.",
+      "Man arbeitet drei Tage ohne Pause."
+     ]
+    ],
+    [
+     "Warum kennt sie den Film oft nicht ganz?",
+     [
+      "Der Inhalt soll geheim bleiben.",
+      "Der Film ist noch nicht fertig.",
+      "Sie hat keine Zeit, ihn zu sehen."
+     ]
+    ],
+    [
+     "Was sagt sie über Untertitel?",
+     [
+      "Sie sind gut für Menschen, die Sprachen lernen.",
+      "Sie stören beim Verstehen der Geschichte.",
+      "Sie sollten in allen Kinos Pflicht sein."
+     ]
+    ],
+    [
+     "Was ist ihr letztes Jahr passiert?",
+     [
+      "Ihre Stimme wurde ohne Erlaubnis benutzt.",
+      "Sie hat für Matratzen geworben.",
+      "Sie hat einen Prozess verloren."
+     ]
+    ]
+   ]
+  },
+  "H3": {
+   "i": "Sie hören im Radio ein Gespräch zum Thema „Brauchen Kinder Langeweile?“.",
+   "s": [
+    "Moderatorin",
+    "Herr Wirth, Kinderpsychologe",
+    "Frau Haller, Leiterin eines Sportvereins"
+   ],
+   "D": [
+    [
+     "E",
+     "Montag Geige, Dienstag Fußball, Mittwoch Englisch: Manche Kinder haben mehr Termine als ihre Eltern. Ist das zu viel? Ich diskutiere mit dem Kinderpsychologen Herrn Wirth und mit Frau Haller, die einen großen Sportverein leitet. In meiner Kindheit haben wir stundenlang Steine in den Bach geworfen, und niemand hat uns abgeholt. Herr Wirth, war das besser?"
+    ],
+    [
+     "T",
+     "Es war zumindest gesünder für die Fantasie. Wenn ein Kind sagt, ihm sei langweilig, dann ist das kein Notfall, sondern ein Anfang. Nach zwanzig Minuten baut es eine Höhle aus Stühlen."
+    ],
+    [
+     "K",
+     "Oder es greift zum Tablet. Das ist doch die Wirklichkeit in vielen Familien! Bei uns im Verein bewegen sich die Kinder, sie gewinnen und verlieren zusammen. Das lernt man nicht allein unter einem Tisch."
+    ],
+    [
+     "T",
+     "Dagegen sage ich ja nichts. Ein oder zwei feste Termine pro Woche sind prima. In meine Praxis kommen aber Achtjährige mit Bauchschmerzen, die einen Kalender wie ein Minister haben."
+    ],
+    [
+     "E",
+     "Woran liegt das? Haben Eltern Angst, etwas zu versäumen?"
+    ],
+    [
+     "K",
+     "Ganz sicher. Mich fragen Eltern von Vierjährigen, ob ihr Kind Talent für die Nationalmannschaft habe. Ich antworte dann: Ihr Kind hat Talent, im Sand zu graben."
+    ],
+    [
+     "T",
+     "Eine schöne Antwort! Eltern meinen es gut. Sie sollten aber öfter einfach fragen: Willst du das wirklich, oder wollen wir es?"
+    ],
+    [
+     "E",
+     "Ich habe zwei Söhne und muss zugeben, dass ich sie auch schon zum Klavier überredet habe. Nach einem Jahr hat keiner mehr gespielt."
+    ],
+    [
+     "K",
+     "Bei uns kann man deshalb jede Sportart einen Monat lang ausprobieren, ohne Vertrag. Danach entscheiden die Kinder selbst. Seitdem melden sich viel weniger wieder ab."
+    ],
+    [
+     "T",
+     "Das finde ich ausgezeichnet. Und die Eltern könnten ein gutes Vorbild sein und selbst einmal nichts tun, ohne gleich das Handy in die Hand zu nehmen."
+    ],
+    [
+     "K",
+     "Damit haben die Erwachsenen vermutlich größere Schwierigkeiten als die Kinder. Mich eingeschlossen!"
+    ],
+    [
+     "E",
+     "Dann üben wir das alle am Wochenende. Vielen Dank für Ihren Besuch!"
+    ]
+   ],
+   "Q": [
+    [
+     "Früher waren Kinder mehr sich selbst überlassen.",
      0
     ],
     [
-     "Sein Bart ist heute echt.",
+     "Wer sich langweilt, wird kreativ.",
      1
     ],
     [
-     "Er hat ein Mittel, wenn Kinder Angst haben.",
+     "Ohne Angebote sitzen viele Kinder vor dem Bildschirm.",
+     2
+    ],
+    [
+     "Zu viele Termine können Kinder krank machen.",
      1
     ],
     [
-     "Er behält das Geld.",
-     0
+     "Manche Eltern haben unrealistische Erwartungen.",
+     2
     ],
     [
-     "Am Heiligen Abend feiert er erst spät.",
-     1
+     "Kinder sollen ein Angebot erst einmal testen können.",
+     2
+    ]
+   ]
+  },
+  "H4": {
+   "i": "Sie hören einen Vortrag zum Thema „Wie erkenne ich falsche Nachrichten?“.",
+   "D": [
+    [
+     "T",
+     "Guten Abend, meine Damen und Herren, willkommen in der Stadtbücherei. Mein Name ist Leonhard Zeller. Ich war Redakteur bei einer Nachrichtenagentur und gebe heute Kurse an Schulen und in Seniorenheimen. Ich beginne mit einem Geständnis: Auch ich bin schon auf eine falsche Meldung hereingefallen, und zwar im letzten Monat."
+    ],
+    [
+     "T",
+     "Es ging um ein Foto. Ein Bär saß angeblich in einem Supermarkt in unserer Region. Ich fand es lustig und schickte es sofort meiner Schwester. Das Bild war echt, es stammte aber aus Kanada und war acht Jahre alt. Das ist typisch: Die meisten Fälschungen sind gar nicht völlig erfunden. Man nimmt etwas Wahres und stellt es in einen falschen Zusammenhang."
+    ],
+    [
+     "T",
+     "Warum fallen wir darauf herein? Nicht weil wir dumm sind, sondern weil wir schnell sind. Falsche Nachrichten zielen auf starke Gefühle, vor allem auf Wut und Angst. Wer wütend ist, prüft nicht. Mein wichtigster Rat lautet deshalb: Wenn eine Nachricht Sie besonders aufregt, warten Sie zehn Minuten, bevor Sie sie weiterleiten."
+    ],
+    [
+     "T",
+     "Danach stellen Sie sich drei Fragen. Wer hat das geschrieben? Wann war das? Und berichten auch andere darüber? Wenn nur eine einzige Seite von einem großen Ereignis weiß, stimmt meistens etwas nicht. Schauen Sie auch ins Impressum. Fehlt es, dann ist Vorsicht angebracht."
+    ],
+    [
+     "T",
+     "Viele glauben, vor allem ältere Menschen hätten damit Probleme. In meinen Kursen erlebe ich etwas anderes. Die Älteren sind mit der Technik langsamer, dafür aber misstrauischer. Die Jugendlichen können alles bedienen, verlassen sich jedoch oft darauf, dass der erste Treffer schon richtig sein wird. Am besten lernen beide Gruppen zusammen."
+    ],
+    [
+     "T",
+     "Schwieriger wird es seit Kurzem durch künstlich erzeugte Bilder und Videos. Früher sagte ich: Zählen Sie die Finger! Heute reicht das nicht mehr, die Programme werden jeden Monat besser. Umso wichtiger ist die Frage, aus welcher Quelle ein Bild kommt."
+    ],
+    [
+     "T",
+     "Und was macht man, wenn der eigene Onkel beim Geburtstag Unsinn erzählt? Lachen Sie ihn nicht aus, und halten Sie ihm keinen Vortrag. Fragen Sie freundlich: Wo hast du das gelesen? Zeig es mir doch einmal. Oft merken die Leute dann selbst, dass etwas nicht passt. Meine Schwester hat es bei mir übrigens genauso gemacht."
+    ],
+    [
+     "T",
+     "Zum Schluss lade ich Sie zu einem kleinen Spiel ein. An der Wand hängen zehn Schlagzeilen, vier davon sind frei erfunden. Finden Sie heraus, welche! Die Lösung verrate ich in einer Viertelstunde. Wer alle vier findet, bekommt ein Buch aus unserer Bücherei geschenkt. Viel Vergnügen!"
+    ]
+   ],
+   "Q": [
+    [
+     "Was macht Herr Zeller heute?",
+     [
+      "Er unterrichtet Jung und Alt.",
+      "Er leitet die Stadtbücherei.",
+      "Er schreibt für eine Zeitung."
+     ]
+    ],
+    [
+     "Was war das Problem mit dem Foto?",
+     [
+      "Es stammte von einem anderen Ort.",
+      "Es war am Computer hergestellt.",
+      "Es war viel zu unscharf."
+     ]
+    ],
+    [
+     "Was soll man bei aufregenden Nachrichten tun?",
+     [
+      "Sich etwas Zeit lassen",
+      "Sie sofort an Freunde schicken",
+      "Sie gar nicht erst lesen"
+     ]
+    ],
+    [
+     "Wann sollte man misstrauisch werden?",
+     [
+      "Wenn nur eine Quelle darüber berichtet",
+      "Wenn sehr viele Seiten darüber berichten",
+      "Wenn die Nachricht sehr lang ist"
+     ]
+    ],
+    [
+     "Was sagt er über Jugendliche?",
+     [
+      "Sie vertrauen dem ersten Ergebnis zu sehr.",
+      "Sie sind vorsichtiger als ältere Menschen.",
+      "Sie kommen mit der Technik nicht zurecht."
+     ]
+    ],
+    [
+     "Was sagt er über künstliche Bilder?",
+     [
+      "Man erkennt sie kaum noch an Fehlern.",
+      "Man sieht es immer an den Fingern.",
+      "Sie werden immer seltener benutzt."
+     ]
+    ],
+    [
+     "Wie soll man mit Verwandten umgehen, die Falsches erzählen?",
+     [
+      "Freundlich nach der Quelle fragen",
+      "Einen Witz darüber machen",
+      "Ihnen alles genau erklären"
+     ]
+    ],
+    [
+     "Was sollen die Zuhörer am Ende tun?",
+     [
+      "Falsche Schlagzeilen finden",
+      "Ein Buch ausleihen",
+      "Eine eigene Schlagzeile erfinden"
+     ]
     ]
    ]
   },
   "S1": {
-   "i": "Morgen beginnt der Weihnachtsmarkt. Schreiben Sie Ihrer Freundin Rita eine SMS.",
+   "t": "Freizeit am Bildschirm",
+   "i": "Sie schreiben einen Forumsbeitrag zum Thema „Freizeit nur noch vor dem Bildschirm“.",
    "p": [
-    "Laden Sie Rita ein.",
-    "Schreiben Sie, was man dort machen kann.",
-    "Nennen Sie Treffpunkt und Uhrzeit."
+    "Äußern Sie Ihre Meinung dazu, dass viele Menschen ihre Freizeit am Bildschirm verbringen.",
+    "Nennen Sie Gründe für dieses Verhalten.",
+    "Nennen Sie andere Möglichkeiten, die Freizeit zu gestalten.",
+    "Nennen Sie Vorteile dieser Möglichkeiten."
    ],
-   "m": "Liebe Rita, hast du Lust, morgen mit mir auf den Weihnachtsmarkt zu gehen? Dort gibt es Musik und leckeres Essen. Treffen wir uns um 17 Uhr am Rathaus? …"
+   "m": "Serien, Spiele, soziale Netzwerke: Für viele Menschen findet die Freizeit fast nur noch vor dem Bildschirm statt. Ich sehe das kritisch, auch wenn ich selbst gern Filme schaue.\n\nDie Gründe liegen auf der Hand. Nach einem anstrengenden Tag ist es bequem, sich einfach auf das Sofa zu legen. Digitale Medien stehen uns außerdem jederzeit zur Verfügung und kosten wenig. Viele sagen auch, sie hätten Angst, etwas zu verpassen.\n\nDabei gibt es zahlreiche andere Möglichkeiten. Man kann in einen Verein eintreten, ein Instrument lernen, wandern gehen oder mit Freunden kochen. Wer gern liest, findet in jeder Bibliothek genug Bücher.\n\nSolche Aktivitäten spielen für unsere Gesundheit eine wichtige Rolle. Man bewegt sich, trifft echte Menschen und bekommt den Kopf frei. Vor allem hat man am Ende des Tages das Gefühl, wirklich etwas erlebt zu haben.\n\nIch bin nicht der Meinung, dass man auf digitale Medien verzichten muss. Es kommt auf das richtige Maß an. Ein Abend pro Woche ohne Bildschirm wäre schon ein guter Anfang."
   },
   "S2": {
-   "i": "Ihre Deutschlehrerin, Frau Engel, organisiert ein Sommerfest und hat Sie eingeladen. Schreiben Sie ihr eine E-Mail.",
+   "i": "Sie arbeiten in der Redaktion einer kleinen Zeitschrift. Bis Freitag sollen Sie einen langen Artikel abgeben, aber ein wichtiger Gesprächspartner hat das Interview kurzfristig verschoben. Schreiben Sie eine Nachricht an Ihre Chefin, Frau Sievers.",
    "p": [
-    "Bedanken Sie sich und sagen Sie, dass Sie kommen.",
-    "Fragen Sie, ob Sie helfen können.",
-    "Fragen Sie, ob Sie etwas mitbringen sollen."
+    "Zeigen Sie Verständnis dafür, dass der Termin für die Zeitschrift wichtig ist.",
+    "Beschreiben Sie Ihre Situation.",
+    "Machen Sie einen Vorschlag für eine Lösung.",
+    "Bitten Sie um eine Antwort."
    ],
-   "m": "Liebe Frau Engel,\nvielen Dank für die Einladung zum Sommerfest. Ich komme sehr gern! Kann ich Ihnen helfen, zum Beispiel Tische aufstellen? Soll ich etwas mitbringen? Ich könnte einen Salat aus meiner Heimat machen.\nViele Grüße\n…"
+   "m": "Sehr geehrte Frau Sievers,\n\nbis Freitag soll ich den Artikel über das neue Kulturzentrum abgeben. Mir ist klar, dass die Zeitschrift pünktlich in den Druck gehen muss und dass die ganze Redaktion von diesem Termin abhängt.\n\nLeider ist etwas dazwischengekommen: Der Leiter des Zentrums, Herr Marquard, hat unser Interview heute Morgen abgesagt. Er sagte, er sei erkrankt und könne erst am nächsten Montag mit mir sprechen. Ohne seine Aussagen wäre der Text aber nicht vollständig.\n\nIch schlage deshalb vor, dass wir zwei Artikel tauschen. Mein Beitrag über das Filmfestival ist bereits fertig und könnte in dieser Ausgabe erscheinen. Den Text über das Kulturzentrum würde ich dann für die nächste Ausgabe liefern, zusammen mit neuen Fotos.\n\nWären Sie damit einverstanden? Bitte geben Sie mir möglichst bis morgen Bescheid.\n\nMit freundlichen Grüßen\n[Ihr Name]"
   },
   "P1": [
-   "Lieblingsfest?",
-   "Musik?",
-   "Geschenke?",
-   "Konzert?"
+   [
+    "Sich über Nachrichten informieren",
+    [
+     "Beschreiben Sie mehrere Möglichkeiten (zum Beispiel Zeitung, Fernsehen, soziale Netzwerke).",
+     "Beschreiben Sie eine Möglichkeit genauer.",
+     "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+    ]
+   ],
+   [
+    "Freizeit gestalten",
+    [
+     "Beschreiben Sie mehrere Möglichkeiten (zum Beispiel Sportverein, Musik machen, Computerspiele).",
+     "Beschreiben Sie eine Möglichkeit genauer.",
+     "Nennen Sie Vor- und Nachteile und bewerten Sie diese."
+    ]
+   ]
   ],
   "P2": {
-   "q": "Erzählen Sie von einem Fest in Ihrem Heimatland.",
+   "q": "Sollten Handys in der Schule verboten werden?",
    "p": [
-    "Wann?",
-    "Mit wem?",
-    "Essen?",
-    "Was macht man?"
-   ]
-  },
-  "P3": {
-   "i": "Sie möchten am Sonntag zusammen zum Stadtfest gehen. Finden Sie einen Termin.",
-   "A": [
-    [
-     "10–11 Uhr",
-     "Kirche"
-    ],
-    [
-     "12–14 Uhr",
-     "Mittagessen bei den Eltern"
-    ],
-    [
-     "18–20 Uhr",
-     "Chor"
-    ]
-   ],
-   "B": [
-    [
-     "9–12 Uhr",
-     "ausschlafen und Frühstück"
-    ],
-    [
-     "14–15 Uhr",
-     "Spaziergang mit Oma"
-    ],
-    [
-     "17–19 Uhr",
-     "Koffer packen"
-    ]
-   ],
-   "r": "Zum Beispiel um 15 Uhr: Dann haben beide Zeit bis 17 Uhr."
-  },
-  "M": {
-   "q": [
-    [
-     "Was ist Ihr Lieblingsfest?",
-     "Mein Lieblingsfest ist das Fest nach dem Ramadan."
-    ],
-    [
-     "Welche Musik hören Sie gern?",
-     "Ich höre gern Popmusik und alte Lieder."
-    ],
-    [
-     "Was für Geschenke mögen Sie?",
-     "Ich freue mich über Bücher und Parfüm."
-    ],
-    [
-     "Waren Sie schon einmal auf einem Konzert?",
-     "Ja, letztes Jahr. Die Band war fantastisch."
-    ]
-   ],
-   "t": "In meinem Heimatland Ägypten feiern wir im Frühling ein sehr altes Fest. Es heißt Scham en-Nessim und ist immer am Montag nach dem koptischen Osterfest. An diesem Tag haben alle frei. Viele Familien gehen in den Park oder fahren ans Meer und machen dort ein Picknick. Man isst salzigen Fisch, Zwiebeln und bunte Eier. Der Fisch riecht sehr stark, trotzdem mögen ihn viele Leute. Als ich ein Kind war, habe ich die Eier mit meiner Oma bemalt. Das Fest gefällt mir, weil alle Menschen zusammen feiern.",
-   "d": [
-    "Am Sonntag ist Stadtfest! Gehen wir zusammen hin? Vielleicht um 11 Uhr?",
-    "Oh, da schlafe ich lange und frühstücke in Ruhe. Und um 12 Uhr?",
-    "Da esse ich bei meinen Eltern, bis 14 Uhr.",
-    "Um 14 Uhr gehe ich mit meiner Oma spazieren. Sie freut sich immer so darauf!",
-    "Dann treffen wir uns um 15 Uhr. Geht das?",
-    "Ja, aber nur bis 17 Uhr. Ich muss noch meinen Koffer packen.",
-    "Das ist gut, denn um 18 Uhr habe ich Chor.",
-    "Schön, dann bis Sonntag um 15 Uhr am Rathaus!"
+    "Konzentration im Unterricht",
+    "Lernen mit digitalen Medien",
+    "Kontakt mit den Eltern",
+    "Situation in Ihrem Heimatland"
    ]
   }
  }
 ];
-const AU={};
+const AU={"k1-h11":"audio/k1-h11.mp3","k1-h12":"audio/k1-h12.mp3","k1-h13":"audio/k1-h13.mp3","k1-h14":"audio/k1-h14.mp3","k1-h15":"audio/k1-h15.mp3","k1-h2":"audio/k1-h2.mp3","k1-h3":"audio/k1-h3.mp3","k1-h4":"audio/k1-h4.mp3","k2-h11":"audio/k2-h11.mp3","k2-h12":"audio/k2-h12.mp3","k2-h13":"audio/k2-h13.mp3","k2-h14":"audio/k2-h14.mp3","k2-h15":"audio/k2-h15.mp3","k2-h2":"audio/k2-h2.mp3","k2-h3":"audio/k2-h3.mp3","k2-h4":"audio/k2-h4.mp3","k3-h11":"audio/k3-h11.mp3","k3-h12":"audio/k3-h12.mp3","k3-h13":"audio/k3-h13.mp3","k3-h14":"audio/k3-h14.mp3","k3-h15":"audio/k3-h15.mp3","k3-h2":"audio/k3-h2.mp3","k3-h3":"audio/k3-h3.mp3","k3-h4":"audio/k3-h4.mp3","k4-h11":"audio/k4-h11.mp3","k4-h12":"audio/k4-h12.mp3","k4-h13":"audio/k4-h13.mp3","k4-h14":"audio/k4-h14.mp3","k4-h15":"audio/k4-h15.mp3","k4-h2":"audio/k4-h2.mp3","k4-h3":"audio/k4-h3.mp3","k4-h4":"audio/k4-h4.mp3","k5-h11":"audio/k5-h11.mp3","k5-h12":"audio/k5-h12.mp3","k5-h13":"audio/k5-h13.mp3","k5-h14":"audio/k5-h14.mp3","k5-h15":"audio/k5-h15.mp3","k5-h2":"audio/k5-h2.mp3","k5-h3":"audio/k5-h3.mp3","k5-h4":"audio/k5-h4.mp3","k6-h11":"audio/k6-h11.mp3","k6-h12":"audio/k6-h12.mp3","k6-h13":"audio/k6-h13.mp3","k6-h14":"audio/k6-h14.mp3","k6-h15":"audio/k6-h15.mp3","k6-h2":"audio/k6-h2.mp3","k6-h3":"audio/k6-h3.mp3","k6-h4":"audio/k6-h4.mp3","k7-h11":"audio/k7-h11.mp3","k7-h12":"audio/k7-h12.mp3","k7-h13":"audio/k7-h13.mp3","k7-h14":"audio/k7-h14.mp3","k7-h15":"audio/k7-h15.mp3","k7-h2":"audio/k7-h2.mp3","k7-h3":"audio/k7-h3.mp3","k7-h4":"audio/k7-h4.mp3","k8-h11":"audio/k8-h11.mp3","k8-h12":"audio/k8-h12.mp3","k8-h13":"audio/k8-h13.mp3","k8-h14":"audio/k8-h14.mp3","k8-h15":"audio/k8-h15.mp3","k8-h2":"audio/k8-h2.mp3","k8-h3":"audio/k8-h3.mp3","k8-h4":"audio/k8-h4.mp3","k9-h11":"audio/k9-h11.mp3","k9-h12":"audio/k9-h12.mp3","k9-h13":"audio/k9-h13.mp3","k9-h14":"audio/k9-h14.mp3","k9-h15":"audio/k9-h15.mp3","k9-h2":"audio/k9-h2.mp3","k9-h3":"audio/k9-h3.mp3","k9-h4":"audio/k9-h4.mp3","k10-h11":"audio/k10-h11.mp3","k10-h12":"audio/k10-h12.mp3","k10-h13":"audio/k10-h13.mp3","k10-h14":"audio/k10-h14.mp3","k10-h15":"audio/k10-h15.mp3","k10-h2":"audio/k10-h2.mp3","k10-h3":"audio/k10-h3.mp3","k10-h4":"audio/k10-h4.mp3","k11-h11":"audio/k11-h11.mp3","k11-h12":"audio/k11-h12.mp3","k11-h13":"audio/k11-h13.mp3","k11-h14":"audio/k11-h14.mp3","k11-h15":"audio/k11-h15.mp3","k11-h2":"audio/k11-h2.mp3","k11-h3":"audio/k11-h3.mp3","k11-h4":"audio/k11-h4.mp3","k12-h11":"audio/k12-h11.mp3","k12-h12":"audio/k12-h12.mp3","k12-h13":"audio/k12-h13.mp3","k12-h14":"audio/k12-h14.mp3","k12-h15":"audio/k12-h15.mp3","k12-h2":"audio/k12-h2.mp3","k12-h3":"audio/k12-h3.mp3","k12-h4":"audio/k12-h4.mp3"};
