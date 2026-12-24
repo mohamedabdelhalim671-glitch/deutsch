@@ -5,9 +5,9 @@
   const AL = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';
   const LEVELS = [
     { id: 'A1', t: 'المبتدئ', d: '12 امتحان على كتاب Spektrum A1: قواعد وقراءة واستماع وكتابة ومحادثة، بتصحيح تلقائي.', url: 'a1.html', c: '#ffcc00' },
-    { id: 'A2', t: 'ما قبل المتوسط', d: 'امتحانات Spektrum A2 كابيتل بكابيتل، بنفس نظام A1.', url: '', c: '#3ddc97' },
-    { id: 'B1', t: 'المتوسط', d: 'امتحانات Spektrum B1 والتدريب على امتحان Goethe B1.', url: '', c: '#5cb8ff' },
-    { id: 'B2', t: 'فوق المتوسط', d: 'امتحانات Spektrum B2 والتدريب على امتحان Goethe B2.', url: '', c: '#ff6b8b' }
+    { id: 'A2', t: 'ما قبل المتوسط', d: '12 امتحان على كتاب Spektrum A2: قواعد وقراءة واستماع وكتابة ومحادثة، بتصحيح تلقائي.', url: 'a2/index.html', c: '#3ddc97' },
+    { id: 'B1', t: 'المتوسط', d: '12 امتحان على كتاب Spektrum B1 بنظام Goethe B1، بالاستماع والتصحيح التلقائي، ومعاهم امتحانات نموذجية.', url: 'b1/index.html', c: '#5cb8ff' },
+    { id: 'B2', t: 'فوق المتوسط', d: '12 امتحان على كتاب Spektrum B2 بنظام Goethe B2: قواعد وقراءة واستماع وكتابة ومحادثة.', url: 'b2/index.html', c: '#ff6b8b' }
   ];
   let mem = null;
   const load = () => {
