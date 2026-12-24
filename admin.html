@@ -49,7 +49,7 @@ input:focus,select:focus{outline:0;box-shadow:inset 0 0 0 1.5px var(--gold)}sele
 <script src="auth.js"></script>
 <script>
 {
-const $=i=>document.getElementById(i),H='a08d8b417780281955746135a09a303e60dc0cb3a160928ed435eec43fe538a7',K='dmm-admin-ok';
+const $=i=>document.getElementById(i),H='978390770caf6b2843ed98241f350dd5ea823675588db94e8e319a036a748dd5',K='dmm-admin-ok';
 const sha=async s=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s)))].map(x=>x.toString(16).padStart(2,'0')).join('');
 $('ad-lv').innerHTML=DMM.LEVELS.map(l=>`<option value="${l.id}">${l.id} · ${l.t}</option>`).join('');
 const show=ok=>{$('f-lock').hidden=ok;$('f-adm').hidden=!ok};
