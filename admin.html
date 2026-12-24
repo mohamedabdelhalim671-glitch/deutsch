@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>لوحة أكواد التفعيل</title>
+<meta name="claude:search" content="لوحة خاصة بالمدرس لإصدار أكواد تفعيل مستويات منصة الألماني: يكتب إيميل الطالب ويختار المستوى فيظهر الكود ورسالة جاهزة للواتساب. محمية بكلمة سر؛ admin panel, activation codes.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#070b16;--line:rgba(255,255,255,.11);--ink:#eef1f8;--mut:#9aa3ba;--gold:#ffcc00;--ok:#3ddc97;--no:#ff7a7a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:44px 44px;min-height:100vh}
+h2,p{margin:0}button,input,select{font:inherit;color:inherit}
+.w{max-width:600px;margin:auto;padding:clamp(28px,6vw,64px) 16px}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;font:700 16px "Space Grotesk",sans-serif}.top a{color:var(--gold);font-family:"IBM Plex Sans Arabic",sans-serif;font-weight:600;text-decoration:none}
+.card{padding:30px clamp(20px,4vw,34px) 32px;border-radius:20px;background:linear-gradient(180deg,#111a30,#0b1122);box-shadow:inset 0 0 0 1px var(--line),0 30px 80px rgba(0,0,0,.45)}
+.card h2{font-size:clamp(24px,3.2vw,30px);line-height:1.3}.lead{margin-top:6px;color:var(--mut);font-size:16px}
+label{display:block;font-weight:600;margin-top:18px;font-size:16px}
+input,select{width:100%;height:52px;margin-top:6px;padding:0 16px;border:0;border-radius:12px;background:rgba(255,255,255,.05);box-shadow:inset 0 0 0 1px var(--line);font-size:17px}
+input:focus,select:focus{outline:0;box-shadow:inset 0 0 0 1.5px var(--gold)}select option{background:#0d1324}
+.ltr{direction:ltr;text-align:left;font-family:"Space Grotesk","IBM Plex Sans Arabic",sans-serif}
+.b{width:100%;min-height:50px;margin-top:22px;border:0;border-radius:10px;background:var(--gold);color:#0a0d18;font-weight:700;cursor:pointer}.b.s{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}[hidden]{display:none!important}
+.err{margin-top:14px;color:var(--no);font-weight:600;font-size:15px}.err:empty{display:none}
+.out{margin-top:22px;padding:18px 20px;border-radius:14px;background:rgba(255,204,0,.08);box-shadow:inset 0 0 0 1px rgba(255,204,0,.3)}.out p{color:var(--mut);font-size:15px}
+.cd{font:700 clamp(32px,7vw,44px) "Space Grotesk",sans-serif;letter-spacing:.08em;direction:ltr;text-align:center;margin:6px 0 4px;color:var(--gold)}
+.row{display:flex;flex-wrap:wrap;gap:10px}.row .b{flex:1 1 200px;margin-top:10px}
+.msg{margin-top:10px;color:var(--ok);font-weight:600;font-size:15px}.msg:empty{display:none}
+.note{margin-top:16px;color:var(--mut);font-size:15px}
+</style></head><body><div class="w">
+<div class="top"><span class="ltr">Herr Mohamed Abdelhalim</span><a href="index.html">الموقع ←</a></div>
+
+<form class="card" id="f-lock" novalidate>
+<h2>لوحة أكواد التفعيل</h2><p class="lead">الصفحة دي للمدرس بس. اكتب كلمة سر اللوحة.</p>
+<label for="lock-pw">كلمة سر اللوحة</label><input id="lock-pw" class="ltr" type="password" autocomplete="current-password">
+<p class="err" id="lock-err" role="alert"></p><button class="b" type="submit">افتح اللوحة</button>
+</form>
+
+<form class="card" id="f-adm" novalidate hidden>
+<h2>طلّع كود لطالب</h2><p class="lead">اكتب إيميل الطالب اللي دفع، واختار المستوى، وابعتله الرسالة على واتساب.</p>
+<label for="ad-email">إيميل الطالب</label><input id="ad-email" class="ltr" type="email" inputmode="email" autocomplete="off">
+<label for="ad-lv">المستوى</label><select id="ad-lv"></select>
+<p class="err" id="ad-err" role="alert"></p>
+<button class="b" type="submit">طلّع الكود</button>
+<div class="out" id="ad-out" hidden><p id="ad-for"></p><div class="cd" id="ad-code"></div>
+<div class="row"><button class="b" type="button" id="ad-copy">انسخ رسالة للطالب</button><button class="b s" type="button" id="ad-copy2">انسخ الكود بس</button></div><p class="msg" id="ad-msg" role="status"></p></div>
+<p class="note">نفس الإيميل ونفس المستوى بيطلّعوا دايمًا نفس الكود، فلو الطالب نسي الكود، طلّعه تاني من هنا. الكود بيشتغل بس مع الإيميل اللي اتعمل له.</p>
+<button class="b s" type="button" id="lock">اقفل اللوحة</button>
+</form>
+</div>
+<script src="auth.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),H='a08d8b417780281955746135a09a303e60dc0cb3a160928ed435eec43fe538a7',K='dmm-admin-ok';
+const sha=async s=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s)))].map(x=>x.toString(16).padStart(2,'0')).join('');
+$('ad-lv').innerHTML=DMM.LEVELS.map(l=>`<option value="${l.id}">${l.id} · ${l.t}</option>`).join('');
+const show=ok=>{$('f-lock').hidden=ok;$('f-adm').hidden=!ok};
+try{show(sessionStorage.getItem(K)===H)}catch(e){}
+$('f-lock').addEventListener('submit',async e=>{e.preventDefault();const h=await sha('adm|'+$('lock-pw').value.trim());
+ if(h!==H){$('lock-err').textContent='كلمة السر غلط.';return}
+ try{sessionStorage.setItem(K,H)}catch(x){}$('lock-pw').value='';$('lock-err').textContent='';show(true)});
+$('lock').addEventListener('click',()=>{try{sessionStorage.removeItem(K)}catch(x){}show(false)});
+$('f-adm').addEventListener('submit',async e=>{e.preventDefault();const em=DMM.normE($('ad-email').value),lv=$('ad-lv').value;
+ if(!DMM.okEmail(em)){$('ad-err').textContent='الإيميل مكتوب غلط.';$('ad-out').hidden=true;return}
+ $('ad-err').textContent='';const c=await DMM.codeFor(em,lv);
+ $('ad-for').textContent=`كود مستوى ${lv} للإيميل ${em}`;$('ad-code').textContent=c;$('ad-msg').textContent='';$('ad-out').hidden=false;
+ const site=location.href.replace(/admin\.html.*$/,'');
+ $('ad-out').dataset.msg=`أهلًا بيك في منصة الالماني مع Herr Mohamed Abdelhalim\nكود تفعيل مستوى ${lv}: ${c}\nالإيميل: ${em}\nادخل الموقع: ${site}\nاعمل حساب بنفس الإيميل ده، واكتب الكود في خانة "كود التفعيل". لو عندك حساب، اكتبه في صفحة "مستوياتي".`;
+ $('ad-out').dataset.code=c});
+const cp=async t=>{try{await navigator.clipboard.writeText(t);$('ad-msg').textContent='اتنسخ. الصقه في واتساب الطالب.'}catch(x){$('ad-msg').textContent='النسخ مش شغال هنا، اكتب الكود يدوي.'}};
+$('ad-copy').addEventListener('click',()=>cp($('ad-out').dataset.msg));
+$('ad-copy2').addEventListener('click',()=>cp($('ad-out').dataset.code));
+}
+</script>
+</body></html>
